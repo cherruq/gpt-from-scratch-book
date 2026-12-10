@@ -101,6 +101,8 @@ python -m examples.retrieval_lab --logit-gap 0
 
 第 11–14 章从交叉熵和输出权重到手写两行 MLP 的整步更新。第 22 章分别改变查询、键、值，比较权重和载荷。附录提供 M1-v2 和 M4-v3。
 
+第 32 章用 <code>python -m examples.heldout_combinations</code> 核对输入和完整窗口零重合，并在训练、换填充值和未见配对上比较 unigram、bigram 与 GPT。
+
 ## PyTorch 实验
 
 先安装适合环境的 PyTorch 2.10。已实测的 Linux CPU 包可以按以下方式安装。
@@ -110,6 +112,8 @@ python -m pip install --index-url https://download.pytorch.org/whl/cpu 'torch==2
 python -m examples.torch_alignment
 python -m examples.torch_runtime
 python -m examples.torch_runtime --gloo
+python -m examples.torch_layer_trace
+python -m examples.torch_resume_lab
 python -m src.torch_gpt.train fit --config configs/larger.json --checkpoint runs/larger.pt --sdpa
 python -m src.torch_gpt.train generate --checkpoint runs/larger.pt --prompt 今早我 --top-k 8
 ~~~

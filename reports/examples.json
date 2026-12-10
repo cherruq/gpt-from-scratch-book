@@ -1,11 +1,11 @@
 {
   "python": "3.14.4",
   "torch_cases": true,
-  "passed": 104,
+  "passed": 110,
   "cases": [
     {
       "case": "01",
-      "seconds": 0.407,
+      "seconds": 0.32,
       "command": [
         "python",
         "-m",
@@ -15,7 +15,7 @@
     },
     {
       "case": "02",
-      "seconds": 0.108,
+      "seconds": 0.13,
       "command": [
         "python",
         "-m",
@@ -26,7 +26,7 @@
     },
     {
       "case": "03",
-      "seconds": 0.114,
+      "seconds": 0.134,
       "command": [
         "python",
         "-m",
@@ -37,7 +37,7 @@
     },
     {
       "case": "04",
-      "seconds": 0.12,
+      "seconds": 0.137,
       "command": [
         "python",
         "-m",
@@ -48,7 +48,7 @@
     },
     {
       "case": "05",
-      "seconds": 0.181,
+      "seconds": 0.121,
       "command": [
         "python",
         "-m",
@@ -59,7 +59,7 @@
     },
     {
       "case": "06",
-      "seconds": 0.133,
+      "seconds": 0.12,
       "command": [
         "python",
         "-m",
@@ -70,7 +70,7 @@
     },
     {
       "case": "07",
-      "seconds": 0.124,
+      "seconds": 0.139,
       "command": [
         "python",
         "-m",
@@ -81,7 +81,7 @@
     },
     {
       "case": "08",
-      "seconds": 0.129,
+      "seconds": 0.122,
       "command": [
         "python",
         "-m",
@@ -92,7 +92,7 @@
     },
     {
       "case": "09",
-      "seconds": 0.142,
+      "seconds": 0.107,
       "command": [
         "python",
         "-m",
@@ -103,7 +103,7 @@
     },
     {
       "case": "10",
-      "seconds": 0.139,
+      "seconds": 0.099,
       "command": [
         "python",
         "-m",
@@ -114,7 +114,7 @@
     },
     {
       "case": "11",
-      "seconds": 0.142,
+      "seconds": 0.126,
       "command": [
         "python",
         "-m",
@@ -125,7 +125,7 @@
     },
     {
       "case": "12",
-      "seconds": 0.142,
+      "seconds": 0.151,
       "command": [
         "python",
         "-m",
@@ -136,7 +136,7 @@
     },
     {
       "case": "13",
-      "seconds": 0.164,
+      "seconds": 0.166,
       "command": [
         "python",
         "-m",
@@ -147,7 +147,7 @@
     },
     {
       "case": "14",
-      "seconds": 0.127,
+      "seconds": 0.14,
       "command": [
         "python",
         "-m",
@@ -158,7 +158,7 @@
     },
     {
       "case": "15",
-      "seconds": 0.125,
+      "seconds": 0.155,
       "command": [
         "python",
         "-m",
@@ -169,7 +169,7 @@
     },
     {
       "case": "16",
-      "seconds": 0.151,
+      "seconds": 0.159,
       "command": [
         "python",
         "-m",
@@ -180,7 +180,7 @@
     },
     {
       "case": "17",
-      "seconds": 0.132,
+      "seconds": 0.115,
       "command": [
         "python",
         "-m",
@@ -191,7 +191,7 @@
     },
     {
       "case": "18",
-      "seconds": 0.165,
+      "seconds": 0.15,
       "command": [
         "python",
         "-m",
@@ -202,7 +202,7 @@
     },
     {
       "case": "19",
-      "seconds": 0.156,
+      "seconds": 0.152,
       "command": [
         "python",
         "-m",
@@ -213,7 +213,7 @@
     },
     {
       "case": "20",
-      "seconds": 0.176,
+      "seconds": 0.163,
       "command": [
         "python",
         "-m",
@@ -224,7 +224,7 @@
     },
     {
       "case": "21",
-      "seconds": 0.118,
+      "seconds": 0.143,
       "command": [
         "python",
         "-m",
@@ -235,7 +235,7 @@
     },
     {
       "case": "22",
-      "seconds": 0.109,
+      "seconds": 0.126,
       "command": [
         "python",
         "-m",
@@ -246,7 +246,7 @@
     },
     {
       "case": "23",
-      "seconds": 0.111,
+      "seconds": 0.132,
       "command": [
         "python",
         "-m",
@@ -257,7 +257,7 @@
     },
     {
       "case": "24",
-      "seconds": 0.117,
+      "seconds": 0.136,
       "command": [
         "python",
         "-m",
@@ -268,7 +268,7 @@
     },
     {
       "case": "25",
-      "seconds": 0.117,
+      "seconds": 0.129,
       "command": [
         "python",
         "-m",
@@ -279,7 +279,7 @@
     },
     {
       "case": "26",
-      "seconds": 0.181,
+      "seconds": 0.121,
       "command": [
         "python",
         "-m",
@@ -290,7 +290,7 @@
     },
     {
       "case": "27",
-      "seconds": 0.225,
+      "seconds": 0.129,
       "command": [
         "python",
         "-m",
@@ -301,7 +301,7 @@
     },
     {
       "case": "28",
-      "seconds": 0.226,
+      "seconds": 0.119,
       "command": [
         "python",
         "-m",
@@ -312,7 +312,7 @@
     },
     {
       "case": "07.worked",
-      "seconds": 0.141,
+      "seconds": 0.113,
       "command": [
         "python",
         "-m",
@@ -323,7 +323,7 @@
     },
     {
       "case": "08.worked",
-      "seconds": 0.141,
+      "seconds": 0.1,
       "command": [
         "python",
         "-m",
@@ -334,7 +334,7 @@
     },
     {
       "case": "15.worked",
-      "seconds": 0.137,
+      "seconds": 0.1,
       "command": [
         "python",
         "-m",
@@ -345,7 +345,7 @@
     },
     {
       "case": "10.masked_loss",
-      "seconds": 0.138,
+      "seconds": 0.124,
       "command": [
         "python",
         "-m",
@@ -355,7 +355,7 @@
     },
     {
       "case": "11.learning_step",
-      "seconds": 0.19,
+      "seconds": 0.188,
       "command": [
         "python",
         "-m",
@@ -365,7 +365,7 @@
     },
     {
       "case": "14.step_size",
-      "seconds": 0.189,
+      "seconds": 0.168,
       "command": [
         "python",
         "-m",
@@ -377,7 +377,7 @@
     },
     {
       "case": "16.normalization",
-      "seconds": 0.137,
+      "seconds": 0.139,
       "command": [
         "python",
         "-m",
@@ -387,7 +387,7 @@
     },
     {
       "case": "17.overlap",
-      "seconds": 0.158,
+      "seconds": 0.173,
       "command": [
         "python",
         "-m",
@@ -403,7 +403,7 @@
     },
     {
       "case": "17.merge_rank",
-      "seconds": 0.156,
+      "seconds": 0.176,
       "command": [
         "python",
         "-m",
@@ -423,7 +423,7 @@
     },
     {
       "case": "18.split_bytes",
-      "seconds": 0.165,
+      "seconds": 0.254,
       "command": [
         "python",
         "-m",
@@ -435,7 +435,7 @@
     },
     {
       "case": "18.embedding",
-      "seconds": 0.158,
+      "seconds": 0.168,
       "command": [
         "python",
         "-m",
@@ -445,7 +445,7 @@
     },
     {
       "case": "19.context",
-      "seconds": 0.195,
+      "seconds": 0.175,
       "command": [
         "python",
         "-m",
@@ -457,7 +457,7 @@
     },
     {
       "case": "20.unseen",
-      "seconds": 0.199,
+      "seconds": 0.219,
       "command": [
         "python",
         "-m",
@@ -483,7 +483,7 @@
     },
     {
       "case": "21.positions",
-      "seconds": 0.177,
+      "seconds": 0.211,
       "command": [
         "python",
         "-m",
@@ -493,7 +493,7 @@
     },
     {
       "case": "22.retrieval",
-      "seconds": 0.114,
+      "seconds": 0.15,
       "command": [
         "python",
         "-m",
@@ -503,7 +503,7 @@
     },
     {
       "case": "22.uniform",
-      "seconds": 0.119,
+      "seconds": 0.139,
       "command": [
         "python",
         "-m",
@@ -515,7 +515,7 @@
     },
     {
       "case": "23.worked",
-      "seconds": 0.138,
+      "seconds": 0.166,
       "command": [
         "python",
         "-m",
@@ -526,7 +526,7 @@
     },
     {
       "case": "24.worked",
-      "seconds": 0.136,
+      "seconds": 0.146,
       "command": [
         "python",
         "-m",
@@ -537,7 +537,7 @@
     },
     {
       "case": "25.worked",
-      "seconds": 0.171,
+      "seconds": 0.157,
       "command": [
         "python",
         "-m",
@@ -548,7 +548,7 @@
     },
     {
       "case": "26.worked",
-      "seconds": 0.147,
+      "seconds": 0.132,
       "command": [
         "python",
         "-m",
@@ -559,7 +559,7 @@
     },
     {
       "case": "27.worked",
-      "seconds": 0.188,
+      "seconds": 0.198,
       "command": [
         "python",
         "-m",
@@ -570,7 +570,7 @@
     },
     {
       "case": "28.worked",
-      "seconds": 0.147,
+      "seconds": 0.129,
       "command": [
         "python",
         "-m",
@@ -581,7 +581,7 @@
     },
     {
       "case": "28.two_positions",
-      "seconds": 0.171,
+      "seconds": 0.156,
       "command": [
         "python",
         "-m",
@@ -591,7 +591,7 @@
     },
     {
       "case": "29",
-      "seconds": 0.127,
+      "seconds": 0.134,
       "command": [
         "python",
         "-m",
@@ -602,7 +602,7 @@
     },
     {
       "case": "31",
-      "seconds": 0.124,
+      "seconds": 0.12,
       "command": [
         "python",
         "-m",
@@ -613,7 +613,7 @@
     },
     {
       "case": "32",
-      "seconds": 0.136,
+      "seconds": 0.124,
       "command": [
         "python",
         "-m",
@@ -623,8 +623,18 @@
       "stdout": "{'analytic': 0.2987702252821155, 'numeric': 0.2987702252266189, 'error': 5.549660730963524e-11, 'parameter_delta': -0.0029988291355246416, 'nll_before': 2.078860104238702, 'nll_after': 2.0389365810201667, 'grad_norm': 2.423645818238681}"
     },
     {
+      "case": "32.heldout",
+      "seconds": 0.599,
+      "command": [
+        "python",
+        "-m",
+        "examples.heldout_combinations"
+      ],
+      "stdout": "{\n  \"seed\": 42,\n  \"steps\": 160,\n  \"overlap\": {\n    \"train/seen_pair_new_filler\": {\n      \"full_windows\": 0,\n      \"input_windows\": 0,\n      \"first_two_ids\": 8\n    },\n    \"train/unseen_pair\": {\n      \"full_windows\": 0,\n      \"input_windows\": 0,\n      \"first_two_ids\": 0\n    },\n    \"seen_pair_new_filler/unseen_pair\": {\n      \"full_windows\": 0,\n      \"input_windows\": 0,\n      \"first_two_ids\": 0\n    }\n  },\n  \"metrics\": {\n    \"train\": {\n      \"unigram\": {\n        \"target_count\": 32,\n        \"nll\": 2.1779843170521875,\n        \"accuracy\": 0.25,\n        \"last_count\": 8,\n        \"last_nll\": 2.1972245773362196,\n        \"last_accuracy\": 0.0\n      },\n      \"bigram\": {\n        \"target_count\": 32,\n        \"nll\": 1.672166499498992,\n        \"accuracy\": 0.625,\n        \"last_count\": 8,\n        \"last_nll\": 1.4350845252893227,\n        \"last_accuracy\": 0.5\n      },\n      \"gpt\": {\n        \"target_count\": 32,\n        \"nll\": 0.1764475030056116,\n        \"accuracy\": 0.875,\n        \"last_count\": 8,\n        \"last_nll\": 0.002317949249767951,\n        \"last_accuracy\": 1.0\n      }\n    },\n    \"seen_pair_new_filler\": {\n      \"unigram\": {\n        \"target_count\": 32,\n        \"nll\": 2.1779843170521875,\n        \"accuracy\": 0.25,\n        \"last_count\": 8,\n        \"last_nll\": 2.1972245773362196,\n        \"last_accuracy\": 0.0\n      },\n      \"bigram\": {\n        \"target_count\": 32,\n        \"nll\": 1.672166499498992,\n        \"accuracy\": 0.625,\n        \"last_count\": 8,\n        \"last_nll\": 1.4350845252893227,\n        \"last_accuracy\": 0.5\n      },\n      \"gpt\": {\n        \"target_count\": 32,\n        \"nll\": 1.9482333417715352,\n        \"accuracy\": 0.625,\n        \"last_count\": 8,\n        \"last_nll\": 0.002310627590909292,\n        \"last_accuracy\": 1.0\n      }\n    },\n    \"unseen_pair\": {\n      \"unigram\": {\n        \"target_count\": 64,\n        \"nll\": 2.1779843170521875,\n        \"accuracy\": 0.25,\n        \"last_count\": 16,\n        \"last_nll\": 2.1972245773362196,\n        \"last_accuracy\": 0.0\n      },\n      \"bigram\": {\n        \"target_count\": 64,\n        \"nll\": 1.8454532946389783,\n        \"accuracy\": 0.5,\n        \"last_count\": 16,\n        \"last_nll\": 1.4350845252893227,\n        \"last_accuracy\": 0.5\n      },\n      \"gpt\": {\n        \"target_count\": 64,\n        \"nll\": 2.5326959222149754,\n        \"accuracy\": 0.59375,\n        \"last_count\": 16,\n        \"last_nll\": 0.7591184041918414,\n        \"last_accuracy\": 0.875\n      }\n    }\n  }\n}"
+    },
+    {
       "case": "29.worked",
-      "seconds": 0.133,
+      "seconds": 0.147,
       "command": [
         "python",
         "-m",
@@ -635,7 +645,7 @@
     },
     {
       "case": "30.worked",
-      "seconds": 1.404,
+      "seconds": 1.429,
       "command": [
         "python",
         "-m",
@@ -646,7 +656,7 @@
     },
     {
       "case": "30.fit",
-      "seconds": 0.638,
+      "seconds": 0.427,
       "command": [
         "python",
         "-m",
@@ -655,7 +665,7 @@
         "--config",
         "configs/quick.json",
         "--checkpoint",
-        "/tmp/gpt-book-replay-a5snzy5n/cpu.npz",
+        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz",
         "--steps",
         "60"
       ],
@@ -663,7 +673,7 @@
     },
     {
       "case": "30.resume",
-      "seconds": 0.674,
+      "seconds": 0.426,
       "command": [
         "python",
         "-m",
@@ -672,21 +682,21 @@
         "--config",
         "configs/quick.json",
         "--checkpoint",
-        "/tmp/gpt-book-replay-a5snzy5n/cpu.npz",
+        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz",
         "--resume"
       ],
       "stdout": "{\"step\": 60, \"validation_nll\": 2.891880959370182, \"validation_ppl\": 18.02718613605048, \"parameters\": 7776, \"validation_tokens\": 1152}\n{\"step\": 90, \"train_batch_nll\": 2.0114725593109397, \"gradient_norm\": 1.8921376796584934}\n{\"step\": 90, \"validation_nll\": 2.0881497625725363, \"validation_ppl\": 8.069969982001608, \"parameters\": 7776, \"validation_tokens\": 1152}\n{\"step\": 120, \"train_batch_nll\": 1.6696332095410824, \"gradient_norm\": 1.3675897860787096}\n{\"step\": 120, \"validation_nll\": 1.530466890317098, \"validation_ppl\": 4.620333507769363, \"parameters\": 7776, \"validation_tokens\": 1152}"
     },
     {
       "case": "30.generate",
-      "seconds": 0.239,
+      "seconds": 0.179,
       "command": [
         "python",
         "-m",
         "src.numpy_gpt.train",
         "generate",
         "--checkpoint",
-        "/tmp/gpt-book-replay-a5snzy5n/cpu.npz",
+        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz",
         "--prompt",
         "今早我",
         "--top-k",
@@ -697,7 +707,7 @@
     },
     {
       "case": "33",
-      "seconds": 4.327,
+      "seconds": 2.356,
       "command": [
         "python",
         "-m",
@@ -706,8 +716,18 @@
       "stdout": "{\n  \"logits_max_abs\": 1.3877787807814457e-17,\n  \"loss_abs\": 4.440892098500626e-16,\n  \"gradient_max_abs\": 3.0531133177191805e-16,\n  \"gradient_floor\": 1e-11,\n  \"update_max_abs\": 4.982936010018739e-16\n}"
     },
     {
+      "case": "33.epsilon",
+      "seconds": 1.62,
+      "command": [
+        "python",
+        "-m",
+        "examples.torch_layer_trace"
+      ],
+      "stdout": "{\n  \"atol\": 1e-11,\n  \"aligned\": {\n    \"stages\": [\n      {\n        \"stage\": \"block.0.norm1.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          0,\n          0,\n          0\n        ],\n        \"numpy\": -0.004150512986342119,\n        \"torch\": -0.004150512986342119,\n        \"max_abs\": 0.0\n      },\n      {\n        \"stage\": \"block.0.norm1.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          0,\n          0,\n          3\n        ],\n        \"numpy\": 1.1344834676773048,\n        \"torch\": 1.1344834676773052,\n        \"max_abs\": 4.440892098500626e-16\n      },\n      {\n        \"stage\": \"block.0.norm2.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          3,\n          0\n        ],\n        \"numpy\": 0.010023491820727986,\n        \"torch\": 0.010023491820727988,\n        \"max_abs\": 1.734723475976807e-18\n      },\n      {\n        \"stage\": \"block.0.norm2.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          0,\n          3,\n          2\n        ],\n        \"numpy\": 0.9161701735114445,\n        \"torch\": 0.916170173511444,\n        \"max_abs\": 4.440892098500626e-16\n      },\n      {\n        \"stage\": \"block.1.norm1.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          3,\n          0\n        ],\n        \"numpy\": 0.010922568039600839,\n        \"torch\": 0.01092256803960084,\n        \"max_abs\": 1.734723475976807e-18\n      },\n      {\n        \"stage\": \"block.1.norm1.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          2,\n          3\n        ],\n        \"numpy\": 1.078693583056975,\n        \"torch\": 1.0786935830569746,\n        \"max_abs\": 4.440892098500626e-16\n      },\n      {\n        \"stage\": \"block.1.norm2.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          1,\n          1\n        ],\n        \"numpy\": -0.0394385878841594,\n        \"torch\": -0.03943858788415941,\n        \"max_abs\": 6.938893903907228e-18\n      },\n      {\n        \"stage\": \"block.1.norm2.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          1,\n          3\n        ],\n        \"numpy\": 1.389084660458394,\n        \"torch\": 1.3890846604583935,\n        \"max_abs\": 4.440892098500626e-16\n      },\n      {\n        \"stage\": \"final.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          1,\n          1\n        ],\n        \"numpy\": -0.03994973712026126,\n        \"torch\": -0.039949737120261265,\n        \"max_abs\": 6.938893903907228e-18\n      },\n      {\n        \"stage\": \"final.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          2,\n          3\n        ],\n        \"numpy\": 1.1504989166608004,\n        \"torch\": 1.1504989166608008,\n        \"max_abs\": 4.440892098500626e-16\n      },\n      {\n        \"stage\": \"logits\",\n        \"shape\": [\n          2,\n          4,\n          8\n        ],\n        \"index\": [\n          0,\n          1,\n          1\n        ],\n        \"numpy\": 0.0546766692064395,\n        \"torch\": 0.05467666920643949,\n        \"max_abs\": 1.3877787807814457e-17\n      }\n    ],\n    \"first_mismatch\": null\n  },\n  \"wrong_epsilon\": 0.001,\n  \"faulty\": {\n    \"stages\": [\n      {\n        \"stage\": \"block.0.norm1.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          0,\n          0,\n          0\n        ],\n        \"numpy\": -0.004150512986342119,\n        \"torch\": -0.004150512986342119,\n        \"max_abs\": 0.0\n      },\n      {\n        \"stage\": \"block.0.norm1.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          2,\n          2\n        ],\n        \"numpy\": -1.2270806478313458,\n        \"torch\": -0.23446578602098334,\n        \"max_abs\": 0.9926148618103625\n      },\n      {\n        \"stage\": \"block.0.norm2.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          0,\n          0\n        ],\n        \"numpy\": -0.004310997391416253,\n        \"torch\": -0.003779333374198392,\n        \"max_abs\": 0.0005316640172178611\n      },\n      {\n        \"stage\": \"block.0.norm2.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          2,\n          1\n        ],\n        \"numpy\": -0.06831074403213243,\n        \"torch\": -0.1199369904161585,\n        \"max_abs\": 0.051626246384026075\n      },\n      {\n        \"stage\": \"block.1.norm1.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          0,\n          0\n        ],\n        \"numpy\": -0.004346731648960813,\n        \"torch\": -0.0038158602792109715,\n        \"max_abs\": 0.0005308713697498419\n      },\n      {\n        \"stage\": \"block.1.norm1.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          2,\n          1\n        ],\n        \"numpy\": 0.1052639434542464,\n        \"torch\": 0.05705120606603942,\n        \"max_abs\": 0.048212737388206986\n      },\n      {\n        \"stage\": \"block.1.norm2.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          0,\n          0\n        ],\n        \"numpy\": -0.005226937600285712,\n        \"torch\": -0.004668036148684359,\n        \"max_abs\": 0.0005589014516013532\n      },\n      {\n        \"stage\": \"block.1.norm2.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          2,\n          1\n        ],\n        \"numpy\": 0.25185032820724873,\n        \"torch\": 0.18937713074598908,\n        \"max_abs\": 0.06247319746125965\n      },\n      {\n        \"stage\": \"final.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          0,\n          0\n        ],\n        \"numpy\": -0.003607384282506949,\n        \"torch\": -0.0030451423936633934,\n        \"max_abs\": 0.0005622418888435558\n      },\n      {\n        \"stage\": \"final.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          2,\n          1\n        ],\n        \"numpy\": 0.07637869190791237,\n        \"torch\": 0.019867269708047083,\n        \"max_abs\": 0.05651142219986528\n      },\n      {\n        \"stage\": \"logits\",\n        \"shape\": [\n          2,\n          4,\n          8\n        ],\n        \"index\": [\n          1,\n          2,\n          0\n        ],\n        \"numpy\": 0.0021883389320029468,\n        \"torch\": 0.003952758318712734,\n        \"max_abs\": 0.0017644193867097872\n      }\n    ],\n    \"first_mismatch\": {\n      \"stage\": \"block.0.norm1.output\",\n      \"shape\": [\n        2,\n        4,\n        4\n      ],\n      \"index\": [\n        1,\n        2,\n        2\n      ],\n      \"numpy\": -1.2270806478313458,\n      \"torch\": -0.23446578602098334,\n      \"max_abs\": 0.9926148618103625\n    }\n  },\n  \"worksheet\": {\n    \"input_row\": [\n      0.0062985269808067,\n      0.003820414356339308,\n      -0.0026640104347069125,\n      0.011952107748615963\n    ],\n    \"mean\": 0.004851759662763765,\n    \"variance\": 2.7514637977985065e-05,\n    \"channel\": 2,\n    \"normal\": -1.2270806478313458,\n    \"changed\": -0.23446578602098334\n  }\n}"
+    },
+    {
       "case": "33.cpu_runtime",
-      "seconds": 6.912,
+      "seconds": 5.426,
       "command": [
         "python",
         "-m",
@@ -718,7 +738,7 @@
     },
     {
       "case": "34.fit",
-      "seconds": 12.971,
+      "seconds": 15.101,
       "command": [
         "python",
         "-m",
@@ -727,21 +747,21 @@
         "--config",
         "configs/larger.json",
         "--checkpoint",
-        "/tmp/gpt-book-replay-a5snzy5n/cpu.pt",
+        "/tmp/gpt-book-replay-l3mpbijf/cpu.pt",
         "--sdpa"
       ],
       "stdout": "{\"step\": 0, \"validation_nll\": 4.823092937469482, \"validation_ppl\": 124.34910060706811, \"parameters\": 825600, \"validation_tokens\": 1024}\n{\"step\": 50, \"train_batch_nll\": 0.5195045471191406, \"gradient_norm\": 0.7683634161949158}\n{\"step\": 50, \"validation_nll\": 0.528267502784729, \"validation_ppl\": 1.6959914613653642, \"parameters\": 825600, \"validation_tokens\": 1024}\n{\"step\": 100, \"train_batch_nll\": 0.1305125206708908, \"gradient_norm\": 0.21461544930934906}\n{\"step\": 100, \"validation_nll\": 0.1693153828382492, \"validation_ppl\": 1.1844936489904476, \"parameters\": 825600, \"validation_tokens\": 1024}\n{\"step\": 150, \"train_batch_nll\": 0.12004314363002777, \"gradient_norm\": 0.22296881675720215}\n{\"step\": 150, \"validation_nll\": 0.13034414499998093, \"validation_ppl\": 1.1392203728653307, \"parameters\": 825600, \"validation_tokens\": 1024}"
     },
     {
       "case": "34.generate",
-      "seconds": 1.537,
+      "seconds": 1.785,
       "command": [
         "python",
         "-m",
         "src.torch_gpt.train",
         "generate",
         "--checkpoint",
-        "/tmp/gpt-book-replay-a5snzy5n/cpu.pt",
+        "/tmp/gpt-book-replay-l3mpbijf/cpu.pt",
         "--prompt",
         "今早我",
         "--top-k",
@@ -750,86 +770,96 @@
       "stdout": "今早我走到窗前，看见了夏风。我在纸上写下地点和天气，给"
     },
     {
+      "case": "34.resume_compare",
+      "seconds": 31.505,
+      "command": [
+        "python",
+        "-m",
+        "examples.torch_resume_lab"
+      ],
+      "stdout": "{\n  \"split_step\": 150,\n  \"final_step\": 180,\n  \"training_targets_per_update\": 512,\n  \"checkpoint_validation\": {\n    \"step\": 150,\n    \"validation_nll\": 0.13034414499998093,\n    \"validation_ppl\": 1.1392203728653307,\n    \"parameters\": 825600,\n    \"validation_tokens\": 1024\n  },\n  \"first_resume_log\": {\n    \"step\": 150,\n    \"validation_nll\": 0.13034414499998093,\n    \"validation_ppl\": 1.1392203728653307,\n    \"parameters\": 825600,\n    \"validation_tokens\": 1024\n  },\n  \"next_training_window_indices\": [\n    759,\n    959,\n    910,\n    165\n  ],\n  \"continuous_log\": [\n    {\n      \"step\": 0,\n      \"validation_nll\": 4.823092937469482,\n      \"validation_ppl\": 124.34910060706811,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 50,\n      \"train_batch_nll\": 0.5195045471191406,\n      \"gradient_norm\": 0.7683634161949158\n    },\n    {\n      \"step\": 50,\n      \"validation_nll\": 0.528267502784729,\n      \"validation_ppl\": 1.6959914613653642,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 100,\n      \"train_batch_nll\": 0.1305125206708908,\n      \"gradient_norm\": 0.21461544930934906\n    },\n    {\n      \"step\": 100,\n      \"validation_nll\": 0.1693153828382492,\n      \"validation_ppl\": 1.1844936489904476,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 150,\n      \"train_batch_nll\": 0.12004314363002777,\n      \"gradient_norm\": 0.22296881675720215\n    },\n    {\n      \"step\": 150,\n      \"validation_nll\": 0.13034414499998093,\n      \"validation_ppl\": 1.1392203728653307,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 180,\n      \"train_batch_nll\": 0.0942910686135292,\n      \"gradient_norm\": 0.18053409457206726\n    },\n    {\n      \"step\": 180,\n      \"validation_nll\": 0.1217413879930973,\n      \"validation_ppl\": 1.1294619715805674,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    }\n  ],\n  \"resumed_log\": [\n    {\n      \"step\": 150,\n      \"validation_nll\": 0.13034414499998093,\n      \"validation_ppl\": 1.1392203728653307,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 180,\n      \"train_batch_nll\": 0.0942910686135292,\n      \"gradient_norm\": 0.18053409457206726\n    },\n    {\n      \"step\": 180,\n      \"validation_nll\": 0.1217413879930973,\n      \"validation_ppl\": 1.1294619715805674,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    }\n  ],\n  \"same_state\": [\n    \"settings\",\n    \"step\",\n    \"parameters\",\n    \"optimizer\",\n    \"rng\",\n    \"tokenizer\"\n  ],\n  \"optimizer_steps\": [\n    180\n  ],\n  \"settings\": {\n    \"shape\": {\n      \"vocab\": 124,\n      \"context\": 128,\n      \"channels\": 128,\n      \"heads\": 4,\n      \"hidden\": 512,\n      \"layers\": 4\n    },\n    \"fingerprint\": \"65d85148af501de3f922b64c14803e3d527a9decec479932774eece4b2931d84\",\n    \"batch_size\": 4,\n    \"lr\": 0.001,\n    \"dtype\": \"torch.float32\",\n    \"sdpa\": true,\n    \"format\": 1\n  },\n  \"seconds\": {\n    \"continuous\": 13.335429240993108,\n    \"before_resume\": 11.869956120994175,\n    \"resume\": 2.323678656000993\n  },\n  \"prompt\": \"今早我\",\n  \"generation\": \"今早我走到街角，看见了冬雪。我在纸上写下地点和天气，给\"\n}"
+    },
+    {
       "case": "35",
-      "seconds": 0.135,
+      "seconds": 0.162,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "35",
         "--checkpoint",
-        "/tmp/gpt-book-replay-a5snzy5n/cpu.npz"
+        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz"
       ],
       "stdout": "{\n  \"cache_bytes\": 1024,\n  \"logits_max_abs\": 1.3877787807814457e-17\n}"
     },
     {
       "case": "36",
-      "seconds": 0.12,
+      "seconds": 0.186,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "36",
         "--checkpoint",
-        "/tmp/gpt-book-replay-a5snzy5n/cpu.npz"
+        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz"
       ],
       "stdout": "{\n  \"block_shape\": [\n    1,\n    2,\n    4\n  ],\n  \"block_input_gradient_finite\": true,\n  \"moe\": [\n    [\n      [\n        2.0,\n        0.0\n      ]\n    ]\n  ],\n  \"router_auxiliary\": 1.7615941559557646,\n  \"load\": [\n    1.0,\n    0.0\n  ]\n}"
     },
     {
       "case": "37",
-      "seconds": 0.232,
+      "seconds": 0.297,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "37",
         "--checkpoint",
-        "/tmp/gpt-book-replay-a5snzy5n/cpu.npz"
+        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz"
       ],
       "stdout": "{\n  \"attention\": [\n    1.5105430578904047,\n    1.519097323241473\n  ],\n  \"online_error\": 2.220446049250313e-16,\n  \"quantization_error\": 0.0015748031496062853,\n  \"decode_frequency\": [\n    0.5926,\n    0.3086,\n    0.0988\n  ],\n  \"forward_flops_config_larger\": 955777024\n}"
     },
     {
       "case": "38",
-      "seconds": 0.131,
+      "seconds": 0.198,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "38",
         "--checkpoint",
-        "/tmp/gpt-book-replay-a5snzy5n/cpu.npz"
+        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz"
       ],
       "stdout": "{\n  \"answers\": [\n    1,\n    0\n  ],\n  \"probability_of_correct\": [\n    0.9878618408739785,\n    0.9896121743736312\n  ],\n  \"dpo_zero_margin\": 0.6931471805599453,\n  \"dpo_policy_log_odds_1\": 0.6443966600735709\n}"
     },
     {
       "case": "39",
-      "seconds": 0.202,
+      "seconds": 0.267,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "39",
         "--checkpoint",
-        "/tmp/gpt-book-replay-a5snzy5n/cpu.npz"
+        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz"
       ],
       "stdout": "{\n  \"probe_accuracy\": 0.875,\n  \"probe_validation_count\": 8,\n  \"candidate\": \"春\",\n  \"original\": 0.00461917578441873,\n  \"other_context\": 0.004870654194638197,\n  \"ablation\": 0.0051338348598699984,\n  \"attention_row\": [\n    0.14621923700079117,\n    0.129789734273381,\n    0.07366986252126098,\n    0.014352334172815133,\n    0.10975292979413492,\n    0.014212973676080943,\n    0.06370329498068651,\n    0.09106050897005238,\n    0.007523542396894128,\n    0.05448801598366693,\n    0.10804626157152464,\n    0.18718130465871113\n  ],\n  \"attention_tokens\": [\n    \"BOS\",\n    \"今\",\n    \"早\",\n    \"我\",\n    \"走\",\n    \"到\",\n    \"山\",\n    \"间\",\n    \"，\",\n    \"看\",\n    \"见\",\n    \"了\"\n  ]\n}"
     },
     {
       "case": "40",
-      "seconds": 0.316,
+      "seconds": 0.421,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "40",
         "--checkpoint",
-        "/tmp/gpt-book-replay-a5snzy5n/cpu.npz"
+        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz"
       ],
       "stdout": "{\n  \"logits_shape\": [\n    2,\n    4,\n    8\n  ],\n  \"loss_before\": 2.0904280137308087,\n  \"loss_after\": 0.015276009744665926,\n  \"generated\": \"春夏秋冬春夏秋冬\",\n  \"cache_bytes\": 1024,\n  \"logits_max_abs\": 1.3877787807814457e-17\n}"
     },
     {
       "case": "39.controls",
-      "seconds": 0.662,
+      "seconds": 0.877,
       "command": [
         "python",
         "-m",
@@ -839,7 +869,7 @@
     },
     {
       "case": "38.objectives",
-      "seconds": 0.085,
+      "seconds": 0.132,
       "command": [
         "python",
         "-m",
@@ -849,7 +879,7 @@
     },
     {
       "case": "40.context",
-      "seconds": 0.515,
+      "seconds": 0.715,
       "command": [
         "python",
         "-m",
@@ -859,7 +889,7 @@
     },
     {
       "case": "40.two_positions_partial",
-      "seconds": 0.137,
+      "seconds": 0.196,
       "command": [
         "python",
         "-m",
@@ -871,7 +901,7 @@
     },
     {
       "case": "40.renamed",
-      "seconds": 0.51,
+      "seconds": 0.743,
       "command": [
         "python",
         "-m",
@@ -885,27 +915,27 @@
     },
     {
       "case": "35.latency",
-      "seconds": 0.396,
+      "seconds": 0.576,
       "command": [
         "python",
         "-m",
         "examples.benchmark"
       ],
-      "stdout": "{\n  \"recompute\": {\n    \"median_prefill_ms\": 0.8209844963857904,\n    \"median_decode_ms\": 0.8850875019561499,\n    \"p95_decode_ms\": 0.9924217942170798\n  },\n  \"cache\": {\n    \"median_prefill_ms\": 0.8250575046986341,\n    \"median_decode_ms\": 0.6929119990672916,\n    \"p95_decode_ms\": 0.7520206068875268\n  }\n}"
+      "stdout": "{\n  \"recompute\": {\n    \"median_prefill_ms\": 1.1300289988867007,\n    \"median_decode_ms\": 1.259500000742264,\n    \"p95_decode_ms\": 1.456109904393088\n  },\n  \"cache\": {\n    \"median_prefill_ms\": 1.0763219906948507,\n    \"median_decode_ms\": 0.9119309979723766,\n    \"p95_decode_ms\": 1.040545798605308\n  }\n}"
     },
     {
       "case": "35.long_context_smoke",
-      "seconds": 0.198,
+      "seconds": 0.254,
       "command": [
         "python",
         "-m",
         "examples.kv_benchmark"
       ],
-      "stdout": "{\n  \"config\": {\n    \"vocab\": 32,\n    \"context\": 35,\n    \"channels\": 32,\n    \"heads\": 4,\n    \"hidden\": 96,\n    \"layers\": 2\n  },\n  \"batch\": 1,\n  \"dtype\": \"float64\",\n  \"seed\": 42,\n  \"decode_tokens\": 3,\n  \"warmups\": 1,\n  \"repetitions\": 2,\n  \"platform\": \"Linux-7.0.0-48-generic-x86_64-with-glibc2.43\",\n  \"python\": \"3.14.4\",\n  \"numpy\": \"2.3.5\",\n  \"openblas_num_threads\": \"1\",\n  \"omp_num_threads\": \"1\",\n  \"trace_calibration\": {\n    \"array_bytes\": 1048576,\n    \"observed_bytes\": 1048672\n  },\n  \"cases\": [\n    {\n      \"prompt_tokens\": 16,\n      \"max_logit_error\": 1.6653345369377348e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 0.8716265000000001,\n            \"p95_ms\": 0.8738301500000001,\n            \"p99_ms\": 0.87402603\n          },\n          \"decode\": {\n            \"p50_ms\": 0.9037175,\n            \"p95_ms\": 0.9411765,\n            \"p99_ms\": 0.9491817\n          },\n          \"prefill_samples_ms\": [\n            0.869178,\n            0.874075\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.889703,\n              0.904768,\n              0.911157\n            ],\n            [\n              0.902667,\n              0.897293,\n              0.951183\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 102958,\n            \"decode_start_bytes\": 4022,\n            \"decode_peak_bytes\": 124177,\n            \"request_peak_bytes\": 124177,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 0.883403,\n            \"p95_ms\": 0.8929205,\n            \"p99_ms\": 0.8937665\n          },\n          \"decode\": {\n            \"p50_ms\": 0.6725129999999999,\n            \"p95_ms\": 0.69747025,\n            \"p99_ms\": 0.70241405\n          },\n          \"prefill_samples_ms\": [\n            0.893978,\n            0.872828\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.678931,\n              0.671736,\n              0.671773\n            ],\n            [\n              0.67166,\n              0.673253,\n              0.70365\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 100898,\n            \"decode_start_bytes\": 18890,\n            \"decode_peak_bytes\": 57078,\n            \"request_peak_bytes\": 100898,\n            \"prefill_kv_bytes\": 16384,\n            \"final_kv_bytes\": 19456,\n            \"transition_kv_lower_bound_bytes\": 37888\n          }\n        }\n      }\n    },\n    {\n      \"prompt_tokens\": 32,\n      \"max_logit_error\": 1.1102230246251565e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.1630485,\n            \"p95_ms\": 1.19309095,\n            \"p99_ms\": 1.19576139\n          },\n          \"decode\": {\n            \"p50_ms\": 1.2086405,\n            \"p95_ms\": 1.26622375,\n            \"p99_ms\": 1.2736919500000001\n          },\n          \"prefill_samples_ms\": [\n            1.196429,\n            1.129668\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.175078,\n              1.183416,\n              1.238218\n            ],\n            [\n              1.161512,\n              1.275559,\n              1.233865\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235109,\n            \"decode_start_bytes\": 1450,\n            \"decode_peak_bytes\": 275054,\n            \"request_peak_bytes\": 275054,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.1477515,\n            \"p95_ms\": 1.16559715,\n            \"p99_ms\": 1.1671834300000001\n          },\n          \"decode\": {\n            \"p50_ms\": 0.740262,\n            \"p95_ms\": 0.7583420000000001,\n            \"p99_ms\": 0.759258\n          },\n          \"prefill_samples_ms\": [\n            1.127923,\n            1.16758\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.744611,\n              0.754907,\n              0.735913\n            ],\n            [\n              0.759487,\n              0.694098,\n              0.686891\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235381,\n            \"decode_start_bytes\": 35274,\n            \"decode_peak_bytes\": 90131,\n            \"request_peak_bytes\": 235381,\n            \"prefill_kv_bytes\": 32768,\n            \"final_kv_bytes\": 35840,\n            \"transition_kv_lower_bound_bytes\": 70656\n          }\n        }\n      }\n    }\n  ]\n}"
+      "stdout": "{\n  \"config\": {\n    \"vocab\": 32,\n    \"context\": 35,\n    \"channels\": 32,\n    \"heads\": 4,\n    \"hidden\": 96,\n    \"layers\": 2\n  },\n  \"batch\": 1,\n  \"dtype\": \"float64\",\n  \"seed\": 42,\n  \"decode_tokens\": 3,\n  \"warmups\": 1,\n  \"repetitions\": 2,\n  \"platform\": \"Linux-7.0.0-48-generic-x86_64-with-glibc2.43\",\n  \"python\": \"3.14.4\",\n  \"numpy\": \"2.3.5\",\n  \"openblas_num_threads\": \"1\",\n  \"omp_num_threads\": \"1\",\n  \"trace_calibration\": {\n    \"array_bytes\": 1048576,\n    \"observed_bytes\": 1048672\n  },\n  \"cases\": [\n    {\n      \"prompt_tokens\": 16,\n      \"max_logit_error\": 1.6653345369377348e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.2327110000000001,\n            \"p95_ms\": 1.3133528,\n            \"p99_ms\": 1.32052096\n          },\n          \"decode\": {\n            \"p50_ms\": 1.1101255,\n            \"p95_ms\": 1.6586272499999999,\n            \"p99_ms\": 1.7199950499999999\n          },\n          \"prefill_samples_ms\": [\n            1.143109,\n            1.322313\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.1108,\n              1.428498,\n              1.735337\n            ],\n            [\n              1.087436,\n              1.095038,\n              1.109451\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 102958,\n            \"decode_start_bytes\": 4022,\n            \"decode_peak_bytes\": 124177,\n            \"request_peak_bytes\": 124177,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.133175,\n            \"p95_ms\": 1.1665398,\n            \"p99_ms\": 1.16950556\n          },\n          \"decode\": {\n            \"p50_ms\": 0.8563305,\n            \"p95_ms\": 0.874298,\n            \"p99_ms\": 0.8746036\n          },\n          \"prefill_samples_ms\": [\n            1.170247,\n            1.096103\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.873152,\n              0.868057,\n              0.837422\n            ],\n            [\n              0.844604,\n              0.823866,\n              0.87468\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 100898,\n            \"decode_start_bytes\": 18890,\n            \"decode_peak_bytes\": 56943,\n            \"request_peak_bytes\": 100898,\n            \"prefill_kv_bytes\": 16384,\n            \"final_kv_bytes\": 19456,\n            \"transition_kv_lower_bound_bytes\": 37888\n          }\n        }\n      }\n    },\n    {\n      \"prompt_tokens\": 32,\n      \"max_logit_error\": 1.1102230246251565e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.4250235,\n            \"p95_ms\": 1.4825753499999998,\n            \"p99_ms\": 1.48769107\n          },\n          \"decode\": {\n            \"p50_ms\": 1.4658924999999998,\n            \"p95_ms\": 1.722054,\n            \"p99_ms\": 1.7785819999999999\n          },\n          \"prefill_samples_ms\": [\n            1.361077,\n            1.48897\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.792714,\n              1.510074,\n              1.485736\n            ],\n            [\n              1.427437,\n              1.446049,\n              1.407695\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235109,\n            \"decode_start_bytes\": 1405,\n            \"decode_peak_bytes\": 274874,\n            \"request_peak_bytes\": 274874,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.3497795,\n            \"p95_ms\": 1.37639205,\n            \"p99_ms\": 1.3787576099999999\n          },\n          \"decode\": {\n            \"p50_ms\": 0.8576885,\n            \"p95_ms\": 0.93078275,\n            \"p99_ms\": 0.94603815\n          },\n          \"prefill_samples_ms\": [\n            1.379349,\n            1.32021\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.949852,\n              0.873575,\n              0.86118\n            ],\n            [\n              0.854197,\n              0.831831,\n              0.841401\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235381,\n            \"decode_start_bytes\": 35274,\n            \"decode_peak_bytes\": 90266,\n            \"request_peak_bytes\": 235381,\n            \"prefill_kv_bytes\": 32768,\n            \"final_kv_bytes\": 35840,\n            \"transition_kv_lower_bound_bytes\": 70656\n          }\n        }\n      }\n    }\n  ]\n}"
     },
     {
       "case": "M0-v1",
-      "seconds": 0.287,
+      "seconds": 0.338,
       "command": [
         "python",
         "-m",
@@ -915,7 +945,7 @@
     },
     {
       "case": "M0-v2",
-      "seconds": 0.104,
+      "seconds": 0.155,
       "command": [
         "python",
         "-m",
@@ -926,7 +956,7 @@
     },
     {
       "case": "M0-v3",
-      "seconds": 0.123,
+      "seconds": 0.151,
       "command": [
         "python",
         "-m",
@@ -936,7 +966,7 @@
     },
     {
       "case": "M1-v1",
-      "seconds": 0.134,
+      "seconds": 0.191,
       "command": [
         "python",
         "-m",
@@ -947,7 +977,7 @@
     },
     {
       "case": "M1-v2",
-      "seconds": 0.157,
+      "seconds": 0.235,
       "command": [
         "python",
         "-m",
@@ -957,7 +987,7 @@
     },
     {
       "case": "M2-v1",
-      "seconds": 0.097,
+      "seconds": 0.155,
       "command": [
         "python",
         "-m",
@@ -968,7 +998,7 @@
     },
     {
       "case": "M2-v2",
-      "seconds": 0.097,
+      "seconds": 0.144,
       "command": [
         "python",
         "-m",
@@ -979,7 +1009,7 @@
     },
     {
       "case": "M2-v3",
-      "seconds": 0.113,
+      "seconds": 0.165,
       "command": [
         "python",
         "-m",
@@ -989,7 +1019,7 @@
     },
     {
       "case": "M3-v1",
-      "seconds": 0.104,
+      "seconds": 0.159,
       "command": [
         "python",
         "-m",
@@ -1000,7 +1030,7 @@
     },
     {
       "case": "M3-v2",
-      "seconds": 0.123,
+      "seconds": 0.184,
       "command": [
         "python",
         "-m",
@@ -1010,7 +1040,7 @@
     },
     {
       "case": "M3-v3",
-      "seconds": 0.149,
+      "seconds": 0.218,
       "command": [
         "python",
         "-m",
@@ -1020,7 +1050,7 @@
     },
     {
       "case": "M4-v1",
-      "seconds": 0.097,
+      "seconds": 0.135,
       "command": [
         "python",
         "-m",
@@ -1031,7 +1061,7 @@
     },
     {
       "case": "M4-v2",
-      "seconds": 0.105,
+      "seconds": 0.134,
       "command": [
         "python",
         "-m",
@@ -1042,7 +1072,7 @@
     },
     {
       "case": "M4-v3",
-      "seconds": 0.092,
+      "seconds": 0.143,
       "command": [
         "python",
         "-m",
@@ -1052,7 +1082,7 @@
     },
     {
       "case": "M5-v1",
-      "seconds": 0.1,
+      "seconds": 0.159,
       "command": [
         "python",
         "-m",
@@ -1063,7 +1093,7 @@
     },
     {
       "case": "M5-v2",
-      "seconds": 0.127,
+      "seconds": 0.171,
       "command": [
         "python",
         "-m",
@@ -1074,7 +1104,7 @@
     },
     {
       "case": "M5-v3",
-      "seconds": 0.16,
+      "seconds": 0.217,
       "command": [
         "python",
         "-m",
@@ -1084,7 +1114,7 @@
     },
     {
       "case": "M6-v1",
-      "seconds": 0.202,
+      "seconds": 0.257,
       "command": [
         "python",
         "-m",
@@ -1097,7 +1127,7 @@
     },
     {
       "case": "M6-v2",
-      "seconds": 1.471,
+      "seconds": 1.806,
       "command": [
         "python",
         "-m",
@@ -1107,8 +1137,18 @@
       "stdout": "{\n  \"clipping\": {\n    \"raw_norm\": 5.0,\n    \"m\": [\n      0.06,\n      0.07999999999999999\n    ],\n    \"v\": [\n      0.0003600000000000004,\n      0.0006400000000000007\n    ],\n    \"updated\": [\n      1.8600000016666667,\n      -1.07999999875\n    ]\n  },\n  \"targets\": {\n    \"next_token\": {\n      \"initial\": 2.0904280137308087,\n      \"own_target_nll\": 0.015276009744665926,\n      \"next_token_nll\": 0.015276009744665926,\n      \"predictions\": [\n        [\n          1,\n          2,\n          3,\n          0\n        ],\n        [\n          5,\n          6,\n          7,\n          4\n        ]\n      ]\n    },\n    \"copy_input\": {\n      \"initial\": 2.0904280137308087,\n      \"own_target_nll\": 0.012340227841973223,\n      \"next_token_nll\": 9.617911118830257,\n      \"predictions\": [\n        [\n          0,\n          1,\n          2,\n          3\n        ],\n        [\n          4,\n          5,\n          6,\n          7\n        ]\n      ]\n    }\n  },\n  \"resume\": {\n    \"same_weights\": true,\n    \"same_moments\": true,\n    \"same_rng\": true,\n    \"first_restored_batch\": [\n      5521,\n      5711,\n      5383,\n      5898\n    ],\n    \"fresh_seed_batch\": [\n      669,\n      5807,\n      4911,\n      3293\n    ]\n  },\n  \"validation_groups\": {\n    \"seen_tokens\": 896,\n    \"unseen_tokens\": 256,\n    \"seen_nll\": 1.2839467844511137,\n    \"unseen_nll\": 2.3932872608480427,\n    \"overall_nll\": 1.530466890317098\n  }\n}"
     },
     {
+      "case": "M6-v3",
+      "seconds": 0.768,
+      "command": [
+        "python",
+        "-m",
+        "examples.heldout_combinations"
+      ],
+      "stdout": "{\n  \"seed\": 42,\n  \"steps\": 160,\n  \"overlap\": {\n    \"train/seen_pair_new_filler\": {\n      \"full_windows\": 0,\n      \"input_windows\": 0,\n      \"first_two_ids\": 8\n    },\n    \"train/unseen_pair\": {\n      \"full_windows\": 0,\n      \"input_windows\": 0,\n      \"first_two_ids\": 0\n    },\n    \"seen_pair_new_filler/unseen_pair\": {\n      \"full_windows\": 0,\n      \"input_windows\": 0,\n      \"first_two_ids\": 0\n    }\n  },\n  \"metrics\": {\n    \"train\": {\n      \"unigram\": {\n        \"target_count\": 32,\n        \"nll\": 2.1779843170521875,\n        \"accuracy\": 0.25,\n        \"last_count\": 8,\n        \"last_nll\": 2.1972245773362196,\n        \"last_accuracy\": 0.0\n      },\n      \"bigram\": {\n        \"target_count\": 32,\n        \"nll\": 1.672166499498992,\n        \"accuracy\": 0.625,\n        \"last_count\": 8,\n        \"last_nll\": 1.4350845252893227,\n        \"last_accuracy\": 0.5\n      },\n      \"gpt\": {\n        \"target_count\": 32,\n        \"nll\": 0.1764475030056116,\n        \"accuracy\": 0.875,\n        \"last_count\": 8,\n        \"last_nll\": 0.002317949249767951,\n        \"last_accuracy\": 1.0\n      }\n    },\n    \"seen_pair_new_filler\": {\n      \"unigram\": {\n        \"target_count\": 32,\n        \"nll\": 2.1779843170521875,\n        \"accuracy\": 0.25,\n        \"last_count\": 8,\n        \"last_nll\": 2.1972245773362196,\n        \"last_accuracy\": 0.0\n      },\n      \"bigram\": {\n        \"target_count\": 32,\n        \"nll\": 1.672166499498992,\n        \"accuracy\": 0.625,\n        \"last_count\": 8,\n        \"last_nll\": 1.4350845252893227,\n        \"last_accuracy\": 0.5\n      },\n      \"gpt\": {\n        \"target_count\": 32,\n        \"nll\": 1.9482333417715352,\n        \"accuracy\": 0.625,\n        \"last_count\": 8,\n        \"last_nll\": 0.002310627590909292,\n        \"last_accuracy\": 1.0\n      }\n    },\n    \"unseen_pair\": {\n      \"unigram\": {\n        \"target_count\": 64,\n        \"nll\": 2.1779843170521875,\n        \"accuracy\": 0.25,\n        \"last_count\": 16,\n        \"last_nll\": 2.1972245773362196,\n        \"last_accuracy\": 0.0\n      },\n      \"bigram\": {\n        \"target_count\": 64,\n        \"nll\": 1.8454532946389783,\n        \"accuracy\": 0.5,\n        \"last_count\": 16,\n        \"last_nll\": 1.4350845252893227,\n        \"last_accuracy\": 0.5\n      },\n      \"gpt\": {\n        \"target_count\": 64,\n        \"nll\": 2.5326959222149754,\n        \"accuracy\": 0.59375,\n        \"last_count\": 16,\n        \"last_nll\": 0.7591184041918414,\n        \"last_accuracy\": 0.875\n      }\n    }\n  }\n}"
+    },
+    {
       "case": "M7-v1",
-      "seconds": 2.369,
+      "seconds": 2.875,
       "command": [
         "python",
         "-m",
@@ -1118,7 +1158,7 @@
     },
     {
       "case": "M7-v2",
-      "seconds": 2.429,
+      "seconds": 2.931,
       "command": [
         "python",
         "-m",
@@ -1127,8 +1167,35 @@
       "stdout": "{\n  \"amp\": {\n    \"logits_dtype\": \"torch.bfloat16\",\n    \"loss_dtype\": \"torch.float32\",\n    \"gradient_dtype\": \"torch.float32\",\n    \"weights_dtype\": \"torch.float32\",\n    \"nll_fp32\": 2.0787811279296875,\n    \"nll_autocast\": 2.0787553787231445,\n    \"logits_max_abs\": 0.0004136711359024048,\n    \"gradient_max_abs\": 0.0018043220043182373,\n    \"weights_max_abs_after_step\": 0.002072829520329833\n  }\n}"
     },
     {
+      "case": "M7-v3",
+      "seconds": 1.783,
+      "command": [
+        "python",
+        "-m",
+        "examples.torch_layer_trace"
+      ],
+      "stdout": "{\n  \"atol\": 1e-11,\n  \"aligned\": {\n    \"stages\": [\n      {\n        \"stage\": \"block.0.norm1.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          0,\n          0,\n          0\n        ],\n        \"numpy\": -0.004150512986342119,\n        \"torch\": -0.004150512986342119,\n        \"max_abs\": 0.0\n      },\n      {\n        \"stage\": \"block.0.norm1.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          0,\n          0,\n          3\n        ],\n        \"numpy\": 1.1344834676773048,\n        \"torch\": 1.1344834676773052,\n        \"max_abs\": 4.440892098500626e-16\n      },\n      {\n        \"stage\": \"block.0.norm2.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          3,\n          0\n        ],\n        \"numpy\": 0.010023491820727986,\n        \"torch\": 0.010023491820727988,\n        \"max_abs\": 1.734723475976807e-18\n      },\n      {\n        \"stage\": \"block.0.norm2.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          0,\n          3,\n          2\n        ],\n        \"numpy\": 0.9161701735114445,\n        \"torch\": 0.916170173511444,\n        \"max_abs\": 4.440892098500626e-16\n      },\n      {\n        \"stage\": \"block.1.norm1.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          3,\n          0\n        ],\n        \"numpy\": 0.010922568039600839,\n        \"torch\": 0.01092256803960084,\n        \"max_abs\": 1.734723475976807e-18\n      },\n      {\n        \"stage\": \"block.1.norm1.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          2,\n          3\n        ],\n        \"numpy\": 1.078693583056975,\n        \"torch\": 1.0786935830569746,\n        \"max_abs\": 4.440892098500626e-16\n      },\n      {\n        \"stage\": \"block.1.norm2.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          1,\n          1\n        ],\n        \"numpy\": -0.0394385878841594,\n        \"torch\": -0.03943858788415941,\n        \"max_abs\": 6.938893903907228e-18\n      },\n      {\n        \"stage\": \"block.1.norm2.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          1,\n          3\n        ],\n        \"numpy\": 1.389084660458394,\n        \"torch\": 1.3890846604583935,\n        \"max_abs\": 4.440892098500626e-16\n      },\n      {\n        \"stage\": \"final.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          1,\n          1\n        ],\n        \"numpy\": -0.03994973712026126,\n        \"torch\": -0.039949737120261265,\n        \"max_abs\": 6.938893903907228e-18\n      },\n      {\n        \"stage\": \"final.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          2,\n          3\n        ],\n        \"numpy\": 1.1504989166608004,\n        \"torch\": 1.1504989166608008,\n        \"max_abs\": 4.440892098500626e-16\n      },\n      {\n        \"stage\": \"logits\",\n        \"shape\": [\n          2,\n          4,\n          8\n        ],\n        \"index\": [\n          0,\n          1,\n          1\n        ],\n        \"numpy\": 0.0546766692064395,\n        \"torch\": 0.05467666920643949,\n        \"max_abs\": 1.3877787807814457e-17\n      }\n    ],\n    \"first_mismatch\": null\n  },\n  \"wrong_epsilon\": 0.001,\n  \"faulty\": {\n    \"stages\": [\n      {\n        \"stage\": \"block.0.norm1.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          0,\n          0,\n          0\n        ],\n        \"numpy\": -0.004150512986342119,\n        \"torch\": -0.004150512986342119,\n        \"max_abs\": 0.0\n      },\n      {\n        \"stage\": \"block.0.norm1.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          2,\n          2\n        ],\n        \"numpy\": -1.2270806478313458,\n        \"torch\": -0.23446578602098334,\n        \"max_abs\": 0.9926148618103625\n      },\n      {\n        \"stage\": \"block.0.norm2.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          0,\n          0\n        ],\n        \"numpy\": -0.004310997391416253,\n        \"torch\": -0.003779333374198392,\n        \"max_abs\": 0.0005316640172178611\n      },\n      {\n        \"stage\": \"block.0.norm2.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          2,\n          1\n        ],\n        \"numpy\": -0.06831074403213243,\n        \"torch\": -0.1199369904161585,\n        \"max_abs\": 0.051626246384026075\n      },\n      {\n        \"stage\": \"block.1.norm1.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          0,\n          0\n        ],\n        \"numpy\": -0.004346731648960813,\n        \"torch\": -0.0038158602792109715,\n        \"max_abs\": 0.0005308713697498419\n      },\n      {\n        \"stage\": \"block.1.norm1.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          2,\n          1\n        ],\n        \"numpy\": 0.1052639434542464,\n        \"torch\": 0.05705120606603942,\n        \"max_abs\": 0.048212737388206986\n      },\n      {\n        \"stage\": \"block.1.norm2.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          0,\n          0\n        ],\n        \"numpy\": -0.005226937600285712,\n        \"torch\": -0.004668036148684359,\n        \"max_abs\": 0.0005589014516013532\n      },\n      {\n        \"stage\": \"block.1.norm2.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          2,\n          1\n        ],\n        \"numpy\": 0.25185032820724873,\n        \"torch\": 0.18937713074598908,\n        \"max_abs\": 0.06247319746125965\n      },\n      {\n        \"stage\": \"final.input\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          0,\n          0\n        ],\n        \"numpy\": -0.003607384282506949,\n        \"torch\": -0.0030451423936633934,\n        \"max_abs\": 0.0005622418888435558\n      },\n      {\n        \"stage\": \"final.output\",\n        \"shape\": [\n          2,\n          4,\n          4\n        ],\n        \"index\": [\n          1,\n          2,\n          1\n        ],\n        \"numpy\": 0.07637869190791237,\n        \"torch\": 0.019867269708047083,\n        \"max_abs\": 0.05651142219986528\n      },\n      {\n        \"stage\": \"logits\",\n        \"shape\": [\n          2,\n          4,\n          8\n        ],\n        \"index\": [\n          1,\n          2,\n          0\n        ],\n        \"numpy\": 0.0021883389320029468,\n        \"torch\": 0.003952758318712734,\n        \"max_abs\": 0.0017644193867097872\n      }\n    ],\n    \"first_mismatch\": {\n      \"stage\": \"block.0.norm1.output\",\n      \"shape\": [\n        2,\n        4,\n        4\n      ],\n      \"index\": [\n        1,\n        2,\n        2\n      ],\n      \"numpy\": -1.2270806478313458,\n      \"torch\": -0.23446578602098334,\n      \"max_abs\": 0.9926148618103625\n    }\n  },\n  \"worksheet\": {\n    \"input_row\": [\n      0.0062985269808067,\n      0.003820414356339308,\n      -0.0026640104347069125,\n      0.011952107748615963\n    ],\n    \"mean\": 0.004851759662763765,\n    \"variance\": 2.7514637977985065e-05,\n    \"channel\": 2,\n    \"normal\": -1.2270806478313458,\n    \"changed\": -0.23446578602098334\n  }\n}"
+    },
+    {
+      "case": "M7-v4",
+      "seconds": 3.171,
+      "command": [
+        "python",
+        "-m",
+        "examples.torch_resume_lab",
+        "--config",
+        "configs/quick.json",
+        "--split-step",
+        "2",
+        "--final-step",
+        "3",
+        "--skip-generation"
+      ],
+      "stdout": "{\n  \"split_step\": 2,\n  \"final_step\": 3,\n  \"training_targets_per_update\": 64,\n  \"checkpoint_validation\": {\n    \"step\": 2,\n    \"validation_nll\": 4.782809204525417,\n    \"validation_ppl\": 119.4394089280755,\n    \"parameters\": 7776,\n    \"validation_tokens\": 1152\n  },\n  \"first_resume_log\": {\n    \"step\": 2,\n    \"validation_nll\": 4.782809204525417,\n    \"validation_ppl\": 119.4394089280755,\n    \"parameters\": 7776,\n    \"validation_tokens\": 1152\n  },\n  \"next_training_window_indices\": [\n    1511,\n    706,\n    3950,\n    7321\n  ],\n  \"continuous_log\": [\n    {\n      \"step\": 0,\n      \"validation_nll\": 4.826499382654826,\n      \"validation_ppl\": 124.77341128736616,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 2,\n      \"train_batch_nll\": 4.82963752746582,\n      \"gradient_norm\": 1.014825463294983\n    },\n    {\n      \"step\": 2,\n      \"validation_nll\": 4.782809204525417,\n      \"validation_ppl\": 119.4394089280755,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 3,\n      \"train_batch_nll\": 4.749230861663818,\n      \"gradient_norm\": 1.0501949787139893\n    },\n    {\n      \"step\": 3,\n      \"validation_nll\": 4.7567155096266,\n      \"validation_ppl\": 116.36310406071516,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    }\n  ],\n  \"resumed_log\": [\n    {\n      \"step\": 2,\n      \"validation_nll\": 4.782809204525417,\n      \"validation_ppl\": 119.4394089280755,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 3,\n      \"train_batch_nll\": 4.749230861663818,\n      \"gradient_norm\": 1.0501949787139893\n    },\n    {\n      \"step\": 3,\n      \"validation_nll\": 4.7567155096266,\n      \"validation_ppl\": 116.36310406071516,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    }\n  ],\n  \"same_state\": [\n    \"settings\",\n    \"step\",\n    \"parameters\",\n    \"optimizer\",\n    \"rng\",\n    \"tokenizer\"\n  ],\n  \"optimizer_steps\": [\n    3\n  ],\n  \"settings\": {\n    \"shape\": {\n      \"vocab\": 124,\n      \"context\": 16,\n      \"channels\": 16,\n      \"heads\": 4,\n      \"hidden\": 48,\n      \"layers\": 2\n    },\n    \"fingerprint\": \"a67115e7a327878a8d138b12b978cda3bfafa97131e54bc1ffcac4b2cd722962\",\n    \"batch_size\": 4,\n    \"lr\": 0.005,\n    \"dtype\": \"torch.float32\",\n    \"sdpa\": true,\n    \"format\": 1\n  },\n  \"seconds\": {\n    \"continuous\": 0.8468423020094633,\n    \"before_resume\": 0.04678706701088231,\n    \"resume\": 0.05461912300961558\n  },\n  \"prompt\": \"今早我\",\n  \"generation\": null\n}"
+    },
+    {
       "case": "M8-v1",
-      "seconds": 0.305,
+      "seconds": 0.472,
       "command": [
         "python",
         "-m",
@@ -1139,7 +1206,7 @@
     },
     {
       "case": "M8-v2",
-      "seconds": 1.313,
+      "seconds": 1.713,
       "command": [
         "python",
         "-m",
@@ -1150,7 +1217,7 @@
     },
     {
       "case": "M8-v3",
-      "seconds": 0.732,
+      "seconds": 0.979,
       "command": [
         "python",
         "-m",
@@ -1160,17 +1227,17 @@
     },
     {
       "case": "M8-v4",
-      "seconds": 0.2,
+      "seconds": 0.26,
       "command": [
         "python",
         "-m",
         "examples.kv_benchmark"
       ],
-      "stdout": "{\n  \"config\": {\n    \"vocab\": 32,\n    \"context\": 35,\n    \"channels\": 32,\n    \"heads\": 4,\n    \"hidden\": 96,\n    \"layers\": 2\n  },\n  \"batch\": 1,\n  \"dtype\": \"float64\",\n  \"seed\": 42,\n  \"decode_tokens\": 3,\n  \"warmups\": 1,\n  \"repetitions\": 2,\n  \"platform\": \"Linux-7.0.0-48-generic-x86_64-with-glibc2.43\",\n  \"python\": \"3.14.4\",\n  \"numpy\": \"2.3.5\",\n  \"openblas_num_threads\": \"1\",\n  \"omp_num_threads\": \"1\",\n  \"trace_calibration\": {\n    \"array_bytes\": 1048576,\n    \"observed_bytes\": 1048672\n  },\n  \"cases\": [\n    {\n      \"prompt_tokens\": 16,\n      \"max_logit_error\": 1.6653345369377348e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 0.946454,\n            \"p95_ms\": 0.96602,\n            \"p99_ms\": 0.9677592\n          },\n          \"decode\": {\n            \"p50_ms\": 0.9900899999999999,\n            \"p95_ms\": 1.02274675,\n            \"p99_ms\": 1.02879175\n          },\n          \"prefill_samples_ms\": [\n            0.968194,\n            0.924714\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.946007,\n              0.982617,\n              0.997563\n            ],\n            [\n              0.956478,\n              1.030303,\n              1.000078\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 102958,\n            \"decode_start_bytes\": 4022,\n            \"decode_peak_bytes\": 124042,\n            \"request_peak_bytes\": 124042,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.0396995,\n            \"p95_ms\": 1.10283045,\n            \"p99_ms\": 1.10844209\n          },\n          \"decode\": {\n            \"p50_ms\": 0.741212,\n            \"p95_ms\": 0.76652925,\n            \"p99_ms\": 0.76896265\n          },\n          \"prefill_samples_ms\": [\n            0.969554,\n            1.109845\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.769571,\n              0.757404,\n              0.746328\n            ],\n            [\n              0.735388,\n              0.736096,\n              0.707509\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 100853,\n            \"decode_start_bytes\": 18845,\n            \"decode_peak_bytes\": 56763,\n            \"request_peak_bytes\": 100853,\n            \"prefill_kv_bytes\": 16384,\n            \"final_kv_bytes\": 19456,\n            \"transition_kv_lower_bound_bytes\": 37888\n          }\n        }\n      }\n    },\n    {\n      \"prompt_tokens\": 32,\n      \"max_logit_error\": 1.1102230246251565e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.193966,\n            \"p95_ms\": 1.2085378999999998,\n            \"p99_ms\": 1.20983318\n          },\n          \"decode\": {\n            \"p50_ms\": 1.1898369999999998,\n            \"p95_ms\": 1.3726855,\n            \"p99_ms\": 1.4075571\n          },\n          \"prefill_samples_ms\": [\n            1.210157,\n            1.177775\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.155082,\n              1.167105,\n              1.173517\n            ],\n            [\n              1.416275,\n              1.206157,\n              1.241917\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235064,\n            \"decode_start_bytes\": 1405,\n            \"decode_peak_bytes\": 274829,\n            \"request_peak_bytes\": 274829,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.2293775,\n            \"p95_ms\": 1.24338195,\n            \"p99_ms\": 1.24462679\n          },\n          \"decode\": {\n            \"p50_ms\": 0.7525495,\n            \"p95_ms\": 0.822783,\n            \"p99_ms\": 0.8259902\n          },\n          \"prefill_samples_ms\": [\n            1.213817,\n            1.244938\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.826792,\n              0.761017,\n              0.736649\n            ],\n            [\n              0.810756,\n              0.744082,\n              0.720181\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235336,\n            \"decode_start_bytes\": 35229,\n            \"decode_peak_bytes\": 89951,\n            \"request_peak_bytes\": 235336,\n            \"prefill_kv_bytes\": 32768,\n            \"final_kv_bytes\": 35840,\n            \"transition_kv_lower_bound_bytes\": 70656\n          }\n        }\n      }\n    }\n  ]\n}"
+      "stdout": "{\n  \"config\": {\n    \"vocab\": 32,\n    \"context\": 35,\n    \"channels\": 32,\n    \"heads\": 4,\n    \"hidden\": 96,\n    \"layers\": 2\n  },\n  \"batch\": 1,\n  \"dtype\": \"float64\",\n  \"seed\": 42,\n  \"decode_tokens\": 3,\n  \"warmups\": 1,\n  \"repetitions\": 2,\n  \"platform\": \"Linux-7.0.0-48-generic-x86_64-with-glibc2.43\",\n  \"python\": \"3.14.4\",\n  \"numpy\": \"2.3.5\",\n  \"openblas_num_threads\": \"1\",\n  \"omp_num_threads\": \"1\",\n  \"trace_calibration\": {\n    \"array_bytes\": 1048576,\n    \"observed_bytes\": 1048672\n  },\n  \"cases\": [\n    {\n      \"prompt_tokens\": 16,\n      \"max_logit_error\": 1.6653345369377348e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.0835195,\n            \"p95_ms\": 1.09201325,\n            \"p99_ms\": 1.09276825\n          },\n          \"decode\": {\n            \"p50_ms\": 1.1358885,\n            \"p95_ms\": 1.197362,\n            \"p99_ms\": 1.1982244\n          },\n          \"prefill_samples_ms\": [\n            1.092957,\n            1.074082\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.19844,\n              1.194128,\n              1.153429\n            ],\n            [\n              1.090558,\n              1.092192,\n              1.118348\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 102958,\n            \"decode_start_bytes\": 4022,\n            \"decode_peak_bytes\": 124087,\n            \"request_peak_bytes\": 124087,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.110909,\n            \"p95_ms\": 1.1369856,\n            \"p99_ms\": 1.13930352\n          },\n          \"decode\": {\n            \"p50_ms\": 0.849529,\n            \"p95_ms\": 0.88126125,\n            \"p99_ms\": 0.8824442499999999\n          },\n          \"prefill_samples_ms\": [\n            1.139883,\n            1.081935\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.876825,\n              0.843691,\n              0.88274\n            ],\n            [\n              0.855367,\n              0.837988,\n              0.817425\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 100853,\n            \"decode_start_bytes\": 18845,\n            \"decode_peak_bytes\": 56763,\n            \"request_peak_bytes\": 100853,\n            \"prefill_kv_bytes\": 16384,\n            \"final_kv_bytes\": 19456,\n            \"transition_kv_lower_bound_bytes\": 37888\n          }\n        }\n      }\n    },\n    {\n      \"prompt_tokens\": 32,\n      \"max_logit_error\": 1.1102230246251565e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.6203395,\n            \"p95_ms\": 1.67828645,\n            \"p99_ms\": 1.68343729\n          },\n          \"decode\": {\n            \"p50_ms\": 1.5525354999999998,\n            \"p95_ms\": 1.784697,\n            \"p99_ms\": 1.8018402\n          },\n          \"prefill_samples_ms\": [\n            1.684725,\n            1.555954\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.554563,\n              1.806126,\n              1.550508\n            ],\n            [\n              1.429037,\n              1.522596,\n              1.72041\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235064,\n            \"decode_start_bytes\": 1405,\n            \"decode_peak_bytes\": 274829,\n            \"request_peak_bytes\": 274829,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.4947300000000001,\n            \"p95_ms\": 1.6029676,\n            \"p99_ms\": 1.61258872\n          },\n          \"decode\": {\n            \"p50_ms\": 0.9189229999999999,\n            \"p95_ms\": 1.11776375,\n            \"p99_ms\": 1.1543967499999999\n          },\n          \"prefill_samples_ms\": [\n            1.374466,\n            1.614994\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.895674,\n              0.98039,\n              1.163555\n            ],\n            [\n              0.941094,\n              0.893252,\n              0.896752\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235336,\n            \"decode_start_bytes\": 35229,\n            \"decode_peak_bytes\": 89951,\n            \"request_peak_bytes\": 235336,\n            \"prefill_kv_bytes\": 32768,\n            \"final_kv_bytes\": 35840,\n            \"transition_kv_lower_bound_bytes\": 70656\n          }\n        }\n      }\n    }\n  ]\n}"
     },
     {
       "case": "M8-v5",
-      "seconds": 0.572,
+      "seconds": 0.73,
       "command": [
         "python",
         "-m",
@@ -1180,7 +1247,7 @@
     },
     {
       "case": "M8-v6",
-      "seconds": 0.094,
+      "seconds": 0.156,
       "command": [
         "python",
         "-m",
@@ -1190,7 +1257,7 @@
     },
     {
       "case": "M8-v7",
-      "seconds": 0.137,
+      "seconds": 0.224,
       "command": [
         "python",
         "-m",

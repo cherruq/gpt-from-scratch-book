@@ -225,3 +225,13 @@ Python 3.14.4、NumPy 2.3.5、PyTorch 2.10.0+cpu。使用输入 ID \([0,1]\) 和
 | 独立目录读者适配器 | 只返回查表与相加结果时通过 <code>--through embedding</code>。全量模式报告首个缺失阶段 <code>norm1</code> |
 
 114 项 pytest、104 个章节及快照入口通过。M5-v3 与 M8-v7 均从独立解压目录执行，之前的 26 个 ZIP 与上次提交逐字节一致。严格校验通过 42 个 HTML 文件和 1868 次公式渲染。Chromium 断网检查了 42 个移动页面、15 个交互和 16 张实验表，并核对第 40 章通往第 28 章 NLL 公式的链接。证据见 [pytest](pytest.txt)、[章节复跑](examples.json) 和 [Chromium](browser.json)。
+
+## 2026-12-10 · 第 32–34 章评估、对拍与续训
+
+测试环境为 i7-10700、Python 3.14.4、NumPy 2.3.5、PyTorch 2.10.0+cpu。PyTorch 实验使用单 Torch 线程。
+
+- <code>python -m examples.heldout_combinations</code> 复算训练 8、同模板换填充值 8、未见配对 16 个窗口。输入和完整窗口的三个交集均为 0。unigram、bigram 的末位 NLL 分别为 2.197225、1.435085。种子 42 的 GPT 在三个划分的末位准确率为 100%、100%、87.50%，末位 NLL 为 0.002318、0.002311、0.759118。追加实跑种子 17，未见配对末位为 15/16，NLL 0.175132。此实验覆盖固定的小型组合任务。[默认种子完整指标](heldout-combinations.json)
+- <code>python -m examples.torch_layer_trace</code> 比较 11 个真实前向检查点，使用 \(10^{-11}\) 容差。正常组最大差 \(4.44\times10^{-16}\)。改第一处 epsilon 后最先在 <code>block.0.norm1.output</code> 坐标 \([1,2,2]\) 超阈值。一项从 −1.227081 变为 −0.234466，最大绝对差 0.992615，输入完全相同。[逐层输出和手算数据](torch-layer-trace.json)
+- <code>python -m examples.torch_resume_lab</code> 比较连续 180 步和分段 150+30 步。恢复起始验证行与第 150 步日志完全相同，后续更新从 151 开始，下一批索引为 [759,959,910,165]。最终两条路线的验证 NLL 均为 0.121741388，参数、两阶矩和优化器步号、采样 RNG、分词、配置与总步号均精确相同。恢复后的检查点通过生成入口复跑。此处的精确一致性经过 CPU、float32 和 SDPA 的同环境对照。[原始日志、状态字段和耗时](torch-resume.json)
+
+119 项 pytest、110 个章节命令及快照入口通过。M6-v3、M7-v3、M7-v4 已从独立解压目录运行，其中 M7-v4 默认回放快速配置的 2+1 步，完整 150+30 步由章节入口回放。此前 28 个 ZIP 保持逐字节一致。严格校验通过 42 个 HTML 文件和 1907 次公式渲染。Chromium 断网检查 42 个移动页面、15 个交互和 21 张实验表。证据见 [pytest](pytest.txt)、[章节复跑](examples.json) 和 [Chromium](browser.json)。

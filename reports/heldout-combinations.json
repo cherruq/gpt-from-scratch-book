@@ -1,0 +1,101 @@
+{
+  "seed": 42,
+  "steps": 160,
+  "overlap": {
+    "train/seen_pair_new_filler": {
+      "full_windows": 0,
+      "input_windows": 0,
+      "first_two_ids": 8
+    },
+    "train/unseen_pair": {
+      "full_windows": 0,
+      "input_windows": 0,
+      "first_two_ids": 0
+    },
+    "seen_pair_new_filler/unseen_pair": {
+      "full_windows": 0,
+      "input_windows": 0,
+      "first_two_ids": 0
+    }
+  },
+  "metrics": {
+    "train": {
+      "unigram": {
+        "target_count": 32,
+        "nll": 2.1779843170521875,
+        "accuracy": 0.25,
+        "last_count": 8,
+        "last_nll": 2.1972245773362196,
+        "last_accuracy": 0.0
+      },
+      "bigram": {
+        "target_count": 32,
+        "nll": 1.672166499498992,
+        "accuracy": 0.625,
+        "last_count": 8,
+        "last_nll": 1.4350845252893227,
+        "last_accuracy": 0.5
+      },
+      "gpt": {
+        "target_count": 32,
+        "nll": 0.1764475030056116,
+        "accuracy": 0.875,
+        "last_count": 8,
+        "last_nll": 0.002317949249767951,
+        "last_accuracy": 1.0
+      }
+    },
+    "seen_pair_new_filler": {
+      "unigram": {
+        "target_count": 32,
+        "nll": 2.1779843170521875,
+        "accuracy": 0.25,
+        "last_count": 8,
+        "last_nll": 2.1972245773362196,
+        "last_accuracy": 0.0
+      },
+      "bigram": {
+        "target_count": 32,
+        "nll": 1.672166499498992,
+        "accuracy": 0.625,
+        "last_count": 8,
+        "last_nll": 1.4350845252893227,
+        "last_accuracy": 0.5
+      },
+      "gpt": {
+        "target_count": 32,
+        "nll": 1.9482333417715352,
+        "accuracy": 0.625,
+        "last_count": 8,
+        "last_nll": 0.002310627590909292,
+        "last_accuracy": 1.0
+      }
+    },
+    "unseen_pair": {
+      "unigram": {
+        "target_count": 64,
+        "nll": 2.1779843170521875,
+        "accuracy": 0.25,
+        "last_count": 16,
+        "last_nll": 2.1972245773362196,
+        "last_accuracy": 0.0
+      },
+      "bigram": {
+        "target_count": 64,
+        "nll": 1.8454532946389783,
+        "accuracy": 0.5,
+        "last_count": 16,
+        "last_nll": 1.4350845252893227,
+        "last_accuracy": 0.5
+      },
+      "gpt": {
+        "target_count": 64,
+        "nll": 2.5326959222149754,
+        "accuracy": 0.59375,
+        "last_count": 16,
+        "last_nll": 0.7591184041918414,
+        "last_accuracy": 0.875
+      }
+    }
+  }
+}

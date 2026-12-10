@@ -27,7 +27,7 @@ NumPy 给出可解释的教学参考。PyTorch 用独立的张量算子、归一
 3. 反向后所有命名参数的最大元素误差。
 4. 从零 AdamW 矩状态更新一次，权重衰减、学习率相同，关闭裁剪，比较更新后的整个参数集。
 
-这样逐层发现差异的起点。若 logits 已偏，先查参数转置、mask 和 epsilon；若只有一步更新不同，核对矩步号、权重衰减与梯度裁剪。
+这四项先判断差异出在前向、反向还是更新。若 logits 已偏，再逐层查参数转置、mask 和 epsilon；若只有一步更新不同，核对矩步号、权重衰减与梯度裁剪。
 
 | 指标 | 实测绝对误差（PyTorch 2.10 CPU） |
 | --- | ---: |
@@ -37,6 +37,44 @@ NumPy 给出可解释的教学参考。PyTorch 用独立的张量算子、归一
 | 单步后参数最大 | \(4.98\cdot10^{-16}\) |
 
 绝对阈值统一 \(10^{-11}\) 便于覆盖接近零的项及不同 CPU 数值路径。默认前向显式计算分数、屏蔽与乘积。可选 `sdpa` 在已对齐后将内部注意力交给 PyTorch 的优化算子。由输入、设备及后端决定具体内核，不能从函数名判断是否使用 FlashAttention。[PyTorch 2.10 SDPA 文档](https://docs.pytorch.org/docs/2.10/generated/torch.nn.functional.scaled_dot_product_attention.html)
+
+## 改错一次 epsilon，找出首个偏差
+
+使用相同的两层模型、初始参数和两条输入 \([0,1,2,3]\)、\([4,1,6,7]\)。拿到现有前向中每次 LayerNorm 的真实输入与输出，包括两层各两次、最终一次，再比较 logits。每次比较先核对形状，沿 \([B,T,C]\) 的批、位置与通道搜索最大绝对差。对照组全部使用 \(10^{-5}\)，11 个检查点中的最大差为 \(4.44\times10^{-16}\)。故障组只把 PyTorch 第 0 层第 1 次 LayerNorm 的 epsilon 改为 \(10^{-3}\)，其他调用照常执行。
+
+| 比较点 | 故障组最大绝对差 |
+| --- | ---: |
+| <code>block.0.norm1.input</code>（词与位置嵌入之和） | 0 |
+| <code>block.0.norm1.output</code> | 0.992615 |
+| <code>block.0.norm2.input</code>（注意力残差之后） | 0.000532 |
+| <code>block.0.norm2.output</code> | 0.051626 |
+| <code>block.1.norm1.input</code>（第 0 层输出） | 0.000531 |
+| <code>block.1.norm1.output</code> | 0.048213 |
+| <code>block.1.norm2.input</code> | 0.000559 |
+| <code>block.1.norm2.output</code> | 0.062473 |
+| <code>final.input</code>（第 1 层输出） | 0.000562 |
+| <code>final.output</code> | 0.056511 |
+| <code>logits</code> | 0.001764 |
+
+首个越过 \(10^{-11}\) 的检查点是 <code>block.0.norm1.output</code>，最大差所在坐标 \([1,2,2]\) 从 0 开始编号。两边的输入行均约为 \((0.00629853,0.00382041,-0.00266401,0.01195211)\)。沿四个通道取均值 \(\mu\approx0.00485176\)，平方离差取均值得 \(\sigma^2\approx2.75146\times10^{-5}\)。初始 gain 为 1、bias 为 0，因此在第 2 通道有
+
+$$ mismatched-epsilon
+\frac{x_2-\mu}{\sqrt{\sigma^2+10^{-5}}}\approx-1.227081,\qquad
+\frac{x_2-\mu}{\sqrt{\sigma^2+10^{-3}}}\approx-0.234466.
+$$
+
+改大的 epsilon 超过了这一行的方差，显著压小了通道幅度。两次残差与后续投影继续传播误差，最终 logits 的差小得多。排错时应从最早越过阈值的检查点回看这个算子的参数。修复 epsilon 后复跑对照组，再核对原来的 loss、梯度和一步 AdamW 结果。
+
+~~~bash
+python -m examples.torch_layer_trace
+python -m examples.torch_alignment
+~~~
+
+第一个入口同时跑正常和故障两组，并用上式复算出错的坐标。它在实验运行期间包装已有 LayerNorm 调用，退出包装后恢复原函数。JSON 保留所有比较点、最大差的坐标与两边数值，可从 [M7-v3](downloads/M7-v3.zip) 独立复跑。
+
+::source examples/torch_layer_trace.py capture
+
+::source examples/torch_layer_trace.py compare
 
 ## 同一批次怎样测低精度的影响
 

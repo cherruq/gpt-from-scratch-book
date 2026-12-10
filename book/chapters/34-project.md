@@ -22,16 +22,75 @@
 
 ## Python 实验
 
-M7，普通环境先按 README 装 PyTorch 后运行下列命令。较大运行在 i7-10700 单 Torch 线程上用 9.23 秒（含进程启动和验证），第 150 步验证 NLL 从 4.82309 降到 0.13034。验证使用 1024 个目标。此配置因上下文和窗口划分不同，不与 [[32|第 32 章]] 的 PPL 做同目标的严格横向比较。
+M7，先按 README 装 PyTorch。150 步的原始 CLI 运行在 i7-10700 单 Torch 线程上用 9.23 秒（含进程启动和验证）。本节另以同一较大配置连续与分段运行至第 180 步，每次验证包含 1024 个目标。[[32|第 32 章]] 的快速配置使用不同上下文和目标，解读两组 PPL 时要保留各自分母。
+
+### 1. 固定配置并保存初训日志
+
+在相同语料和分词表上设定 CPU、float32、单线程、种子 42、SDPA。下面用两个不同文件记录检查点。<code>--steps</code> 指总更新步数，两条路径的预算均为 \(180\times512=92160\) 个训练目标。<code>fit</code> 每隔 50 步和最后一步保存状态。
 
 ~~~bash
-python -m src.torch_gpt.train fit --config configs/larger.json --checkpoint runs/larger.pt --sdpa
-python -m src.torch_gpt.train generate --checkpoint runs/larger.pt --prompt 今早我 --top-k 8
-# 继续到第 180 步，需保持 sdpa、dtype 及其他训练配置
-python -m src.torch_gpt.train fit --config configs/larger.json --checkpoint runs/larger.pt --sdpa --steps 180 --resume
+mkdir -p runs
+python -m src.torch_gpt.train fit --config configs/larger.json \
+    --checkpoint runs/continuous.pt --steps 180 --sdpa > runs/continuous.jsonl
+python -m src.torch_gpt.train fit --config configs/larger.json \
+    --checkpoint runs/split.pt --steps 150 --sdpa > runs/split-first.jsonl
 ~~~
 
-生成命令把 Torch 权重转给 NumPy，复用同一采样与 KV 缓存示例。记录的生成开头为「今早我走到窗前，看见了夏风。我在纸上写下地点和天气，给」。继续到 180 步是命令示例，报告仅记录实测到第 150 步。
+### 2. 区分同一步的两行日志
+
+| 更新步 | 训练批 NLL（更新前） | 裁剪前梯度范数 | 验证 NLL（更新后） | 验证 PPL |
+| --- | ---: | ---: | ---: | ---: |
+| 0 | — | — | 4.823093 | 124.349101 |
+| 50 | 0.519505 | 0.768363 | 0.528268 | 1.695991 |
+| 100 | 0.130513 | 0.214615 | 0.169315 | 1.184494 |
+| 150 | 0.120043 | 0.222969 | 0.130344 | 1.139220 |
+| 180 | 0.094291 | 0.180534 | 0.121741 | 1.129462 |
+
+更新步 150 的 <code>train_batch_nll</code> 来自第 150 次更新前、这一步采到的 512 个训练目标。<code>gradient_norm</code> 也是这一步的值，表示裁剪前的全局范数；0.222969 小于阈值 1。下一行 <code>validation_nll</code> 则来自更新后的参数，在固定的 1024 个验证目标上聚合。用未四舍五入的 NLL 计算 \(e^{0.130344145}\approx1.139220\)。同一步的两种 NLL 既使用不同数据，测量时刻也不同。判断验证趋势应连接验证列。
+
+### 3. 恢复后先读第一行
+
+~~~bash
+python -m src.torch_gpt.train fit --config configs/larger.json \
+    --checkpoint runs/split.pt --steps 180 --sdpa --resume > runs/split-resume.jsonl
+head -n 1 runs/split-resume.jsonl
+~~~
+
+~~~json
+{"step": 150, "validation_nll": 0.13034414499998093, "validation_ppl": 1.1392203728653307, "parameters": 825600, "validation_tokens": 1024}
+~~~
+
+首行重新评估已保存的第 150 步，五个字段都与初训的最后一行一致。下一次更新是第 151 步，恢复保存的 PCG64 状态后，下一批窗口索引为 \([759,959,910,165]\)。配置每 50 步才写训练日志，第 151 步已经执行，下一条训练日志出现在指定终点 180。合并两份日志时，保留一份第 150 步验证，再按原顺序接续训记录。
+
+### 4. 逐项核对两条路径的状态
+
+~~~bash
+python -m examples.torch_resume_lab
+python -m examples.torch_resume_lab --config configs/quick.json --split-step 2 --final-step 3 --skip-generation
+~~~
+
+脚本分别跑连续训练和分段训练，从各自的文件加载最终状态并逐项比较。两条路径的日志折叠掉重复边界后也逐行相同。下表给出默认 CPU 对照在第 180 步的结果。
+
+| 检查点字段 | 本次核对结果 | 恢复时的作用 |
+| --- | --- | --- |
+| <code>parameters</code> | 全部同名张量逐元素一致 | 恢复模型参数 |
+| <code>optimizer</code> | 参数组、两个 AdamW 矩张量逐项一致，每参数步号均为 180 | 继续动量与偏差修正 |
+| <code>rng</code> | 窗口采样 PCG64 状态完全一致 | 继续抽取同一序列的训练批 |
+| <code>tokenizer</code> | 类型和 ID 映射一致 | 保留输入及输出 ID 的含义 |
+| <code>settings</code> | 形状、语料指纹、batch、学习率、dtype、SDPA 与格式版本一致 | 恢复前拒绝不匹配的配置 |
+| <code>step</code> | 都是 180 | 定位下次更新和验证记录 |
+
+比较的是加载后的状态值。相同的最终 NLL 仍可能掩盖参数、矩或随机流的差异。脚本若找到不同字段，会报告嵌套路径。实测使用同机、单 Torch 线程与 92160 个训练目标，连续 <code>fit</code> 约 10.79 秒，分段两次 <code>fit</code> 合计约 9.88 秒。计时都含验证和检查点写入，分段还含一次恢复评估，均在同一进程内测量，生成另计。单次秒数会受初始化和系统负载影响。
+
+::source examples/torch_resume_lab.py state_compare
+
+### 5. 用恢复后的检查点生成
+
+~~~bash
+python -m src.torch_gpt.train generate --checkpoint runs/split.pt --prompt 今早我 --top-k 8 --seed 42
+~~~
+
+生成命令加载 PyTorch 权重和保存的分词表，把权重转给 NumPy 以复用采样与 KV Cache。第 180 步实测生成「今早我走到街角，看见了冬雪。我在纸上写下地点和天气，给」。脚本默认也会执行该命令并记录生成文本，临时检查点随实验清理。源码可从 [M7-v4](downloads/M7-v4.zip) 独立复跑。
 
 ::source src/torch_gpt/train.py torch_fit
 

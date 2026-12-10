@@ -47,7 +47,14 @@ FOLLOWUPS = {
     ),
     "M4": ((("examples/retrieval_lab.py",), ("-m", "examples.retrieval_lab")),),
     "M5": ((("examples/two_position_check.py",), ("-m", "examples.two_position_check")),),
-    "M7": ((("examples/torch_runtime.py",), ("-m", "examples.torch_runtime")),),
+    "M6": ((("examples/heldout_combinations.py",), ("-m", "examples.heldout_combinations")),),
+    "M7": (
+        (("examples/torch_runtime.py",), ("-m", "examples.torch_runtime")),
+        (("examples/torch_layer_trace.py",), ("-m", "examples.torch_layer_trace")),
+        (("examples/torch_resume_lab.py",), ("-m", "examples.torch_resume_lab", "--config",
+                                           "configs/quick.json", "--split-step", "2",
+                                           "--final-step", "3", "--skip-generation")),
+    ),
     "M8": (
         (("examples/probe_controls.py",), ("-m", "examples.probe_controls")),
         (("examples/kv_benchmark.py",), ("-m", "examples.kv_benchmark")),

@@ -93,9 +93,24 @@ async function main() {
         assert.equal(await targetTable.getByRole('row').last().getByRole('cell').nth(4)
             .locator('annotation').textContent(), '2/7');
         assert.equal(await page.locator('#eq-two-position-nll .katex').count(), 1);
+        await open('32.html');
+        const holdoutTable = page.getByRole('table').filter({hasText: '五项完整窗口和训练的交集'});
+        assert.equal(await holdoutTable.getByRole('row').count(), 4);
+        const scoreTable = page.getByRole('table').filter({hasText: '全目标准确率'});
+        assert.equal(await scoreTable.getByRole('row').count(), 10);
+        const lastScore = scoreTable.getByRole('row').last().getByRole('cell');
+        assert.equal(await lastScore.nth(4).textContent(), '0.759118');
+        assert.equal(await lastScore.nth(5).textContent(), '87.50%');
         await open('33.html');
         const precisionTable = page.getByRole('table').filter({hasText: 'bfloat16 autocast'});
         assert.equal(await precisionTable.getByRole('row').count(), 5);
+        const epsilonTable = page.getByRole('table').filter({hasText: '故障组最大绝对差'});
+        assert.equal(await epsilonTable.getByRole('row').count(), 12);
+        await open('34.html');
+        const resumeLogTable = page.getByRole('table').filter({hasText: '裁剪前梯度范数'});
+        assert.equal(await resumeLogTable.getByRole('row').count(), 6);
+        const checkpointTable = page.getByRole('table').filter({hasText: '检查点字段'});
+        assert.equal(await checkpointTable.getByRole('row').count(), 7);
         await open('35.html');
         const tailTable = page.getByRole('table').filter({hasText: 'Decode p99（ms）'});
         assert.equal(await tailTable.getByRole('row').count(), 7);
@@ -118,7 +133,7 @@ async function main() {
         assert.equal(await traceTable.getByRole('row').count(), 9);
         await page.getByRole('link', {name: '平均 NLL', exact: true}).click();
         assert.equal(new URL(page.url()).hash, '#eq-two-position-nll');
-        reports.checkedExperimentTables = 16;
+        reports.checkedExperimentTables = 21;
         const phone = await browser.newContext({offline: true, viewport: {width: 390, height: 844},
             isMobile: true, hasTouch: true});
         const mobile = await phone.newPage();

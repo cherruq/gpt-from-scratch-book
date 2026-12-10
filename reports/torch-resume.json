@@ -1,0 +1,137 @@
+{
+  "split_step": 150,
+  "final_step": 180,
+  "training_targets_per_update": 512,
+  "checkpoint_validation": {
+    "step": 150,
+    "validation_nll": 0.13034414499998093,
+    "validation_ppl": 1.1392203728653307,
+    "parameters": 825600,
+    "validation_tokens": 1024
+  },
+  "first_resume_log": {
+    "step": 150,
+    "validation_nll": 0.13034414499998093,
+    "validation_ppl": 1.1392203728653307,
+    "parameters": 825600,
+    "validation_tokens": 1024
+  },
+  "next_training_window_indices": [
+    759,
+    959,
+    910,
+    165
+  ],
+  "continuous_log": [
+    {
+      "step": 0,
+      "validation_nll": 4.823092937469482,
+      "validation_ppl": 124.34910060706811,
+      "parameters": 825600,
+      "validation_tokens": 1024
+    },
+    {
+      "step": 50,
+      "train_batch_nll": 0.5195045471191406,
+      "gradient_norm": 0.7683634161949158
+    },
+    {
+      "step": 50,
+      "validation_nll": 0.528267502784729,
+      "validation_ppl": 1.6959914613653642,
+      "parameters": 825600,
+      "validation_tokens": 1024
+    },
+    {
+      "step": 100,
+      "train_batch_nll": 0.1305125206708908,
+      "gradient_norm": 0.21461544930934906
+    },
+    {
+      "step": 100,
+      "validation_nll": 0.1693153828382492,
+      "validation_ppl": 1.1844936489904476,
+      "parameters": 825600,
+      "validation_tokens": 1024
+    },
+    {
+      "step": 150,
+      "train_batch_nll": 0.12004314363002777,
+      "gradient_norm": 0.22296881675720215
+    },
+    {
+      "step": 150,
+      "validation_nll": 0.13034414499998093,
+      "validation_ppl": 1.1392203728653307,
+      "parameters": 825600,
+      "validation_tokens": 1024
+    },
+    {
+      "step": 180,
+      "train_batch_nll": 0.0942910686135292,
+      "gradient_norm": 0.18053409457206726
+    },
+    {
+      "step": 180,
+      "validation_nll": 0.1217413879930973,
+      "validation_ppl": 1.1294619715805674,
+      "parameters": 825600,
+      "validation_tokens": 1024
+    }
+  ],
+  "resumed_log": [
+    {
+      "step": 150,
+      "validation_nll": 0.13034414499998093,
+      "validation_ppl": 1.1392203728653307,
+      "parameters": 825600,
+      "validation_tokens": 1024
+    },
+    {
+      "step": 180,
+      "train_batch_nll": 0.0942910686135292,
+      "gradient_norm": 0.18053409457206726
+    },
+    {
+      "step": 180,
+      "validation_nll": 0.1217413879930973,
+      "validation_ppl": 1.1294619715805674,
+      "parameters": 825600,
+      "validation_tokens": 1024
+    }
+  ],
+  "same_state": [
+    "settings",
+    "step",
+    "parameters",
+    "optimizer",
+    "rng",
+    "tokenizer"
+  ],
+  "optimizer_steps": [
+    180
+  ],
+  "settings": {
+    "shape": {
+      "vocab": 124,
+      "context": 128,
+      "channels": 128,
+      "heads": 4,
+      "hidden": 512,
+      "layers": 4
+    },
+    "fingerprint": "65d85148af501de3f922b64c14803e3d527a9decec479932774eece4b2931d84",
+    "batch_size": 4,
+    "lr": 0.001,
+    "dtype": "torch.float32",
+    "sdpa": true,
+    "format": 1
+  },
+  "seconds": {
+    "continuous": 10.794302476002485,
+    "before_resume": 8.200020131000201,
+    "resume": 1.676685702012037
+  },
+  "prompt": "今早我",
+  "generation": "今早我走到街角，看见了冬雪。我在纸上写下地点和天气，给"
+}

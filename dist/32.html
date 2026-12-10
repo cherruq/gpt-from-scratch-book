@@ -37,9 +37,10 @@
 <li><a href="#_4">实际小语料结果</a></li>
 <li><a href="#_5">用成对输入测量上下文是否起作用</a></li>
 <li><a href="#python">Python 实验</a></li>
-<li><a href="#_6">常见错误</a></li>
-<li><a href="#_7">练习</a></li>
-<li><a href="#_8">小结与下一章</a></li>
+<li><a href="#_6">用未见组合测试泛化</a></li>
+<li><a href="#_7">常见错误</a></li>
+<li><a href="#_8">练习</a></li>
+<li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>
 </details>
@@ -172,13 +173,213 @@
 </pre></div>
 </figure>
 
-<h2 id="_6">常见错误</h2>
+<h2 id="_6">用未见组合测试泛化</h2>
+<p>在四行固定批之外再造一组可枚举的记录，每条为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo separator="true">,</mo><mi>f</mi><mo separator="true">,</mo><mn>10</mn><mo separator="true">,</mo><mn>11</mn><mo>+</mo><mo stretchy="false">(</mo><mi>a</mi><mtext> </mtext><mo lspace="0.22em" rspace="0.22em"><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow></mo><mtext> </mtext><mn>2</mn><mo stretchy="false">)</mo><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[a,b,f,10,11+(a\bmod 2)]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal">a</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">10</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">11</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin"><span class="mord"><span class="mord mathrm">mod</span></span></span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2</span><span class="mclose">)]</span></span></span></span>。首项 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mo stretchy="false">{</mo><mn>0</mn><mo separator="true">,</mo><mn>1</mn><mo separator="true">,</mo><mn>2</mn><mo separator="true">,</mo><mn>3</mn><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">a\in\{0,1,2,3\}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5782em;vertical-align:-0.0391em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">{</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">3</span><span class="mclose">}</span></span></span></span> 决定末位答案，第二项 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>∈</mo><mo stretchy="false">{</mo><mn>4</mn><mo separator="true">,</mo><mn>5</mn><mo separator="true">,</mo><mn>6</mn><mo separator="true">,</mo><mn>7</mn><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">b\in\{4,5,6,7\}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em;"></span><span class="mord mathnormal">b</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">{</span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">5</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">6</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">7</span><span class="mclose">}</span></span></span></span> 与填充值 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>∈</mo><mo stretchy="false">{</mo><mn>8</mn><mo separator="true">,</mo><mn>9</mn><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">f\in\{8,9\}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">{</span><span class="mord">8</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">9</span><span class="mclose">}</span></span></span></span> 都可以变。位置 3 总是收到查询 ID 10；要答 11 或 12，必须读取首项。沿用 <a href="29.html">第 29 章</a> 的窗口和右移规则，一条记录恰好提供一个长度 5 的窗口和四个目标。三组使用同一个固定的 13 项 ID 表，按 ID 直接切窗。</p>
+<p>令 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mo stretchy="false">(</mo><mi>b</mi><mo>−</mo><mn>4</mn><mo>−</mo><mi>a</mi><mo stretchy="false">)</mo><mtext> </mtext><mo lspace="0.22em" rspace="0.22em"><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow></mo><mtext> </mtext><mn>4</mn></mrow><annotation encoding="application/x-tex">d=(b-4-a)\bmod 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">b</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">a</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin"><span class="mord"><span class="mord mathrm">mod</span></span></span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span>。当 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi></mrow><annotation encoding="application/x-tex">d</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span></span></span></span> 为 0 或 1 时，训练取 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mn>8</mn><mo>+</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">f=8+d</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">8</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span></span></span></span>，同模板留出取另一个 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span></span></span></span>。当 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi></mrow><annotation encoding="application/x-tex">d</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span></span></span></span> 为 2 或 3 时，两种 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span></span></span></span> 都留出，作为未见二元组合。以 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> 为例，训练有 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mn>4</mn><mo separator="true">,</mo><mn>8</mn><mo separator="true">,</mo><mn>10</mn><mo separator="true">,</mo><mn>11</mn><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[0,4,8,10,11]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">8</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">10</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">11</span><span class="mclose">]</span></span></span></span>，同模板留出有 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mn>4</mn><mo separator="true">,</mo><mn>9</mn><mo separator="true">,</mo><mn>10</mn><mo separator="true">,</mo><mn>11</mn><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[0,4,9,10,11]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">9</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">10</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">11</span><span class="mclose">]</span></span></span></span>，而 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mn>6</mn><mo separator="true">,</mo><mn>8</mn><mo separator="true">,</mo><mn>10</mn><mo separator="true">,</mo><mn>11</mn><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[0,6,8,10,11]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">6</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">8</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">10</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">11</span><span class="mclose">]</span></span></span></span> 的前两个 ID 在训练中从未配对。每个 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span></span></span></span>、每个 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span> 和两个 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span></span></span></span> 都在训练里出现过。</p>
+<table>
+<thead>
+<tr>
+<th>划分</th>
+<th style="text-align: right;">五项窗口数</th>
+<th style="text-align: right;">四项输入和训练的交集</th>
+<th style="text-align: right;">五项完整窗口和训练的交集</th>
+<th style="text-align: right;"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(a,b)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mclose">)</span></span></span></span> 和训练的交集</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>训练</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>同模板，已见配对换填充值</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>同模板，未见配对</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>代码对三个划分两两取集合交集，同时核对含标签的五项窗口和只含可见输入的四项窗口。最后一列检查更严格的任务边界。单个 ID 和若干短片段仍会共享，这里测的是有限词表上的组合迁移。</p>
+<p>unigram 与 bigram 均只用训练窗口拟合，平滑系数为 1。训练的 32 个目标中，答案 11 和 12 各出现 4 次。unigram 给任一答案概率 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>4</mn><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><mn>32</mn><mo>+</mo><mn>13</mn><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn><mi mathvariant="normal">/</mi><mn>9</mn></mrow><annotation encoding="application/x-tex">(4+1)/(32+13)=1/9</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mclose">)</span><span class="mord">/</span><span class="mopen">(</span><span class="mord">32</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">13</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1/9</span></span></span></span>。bigram 只看位置 3 的 ID 10，该行有 8 个真实计数，所以任一正确答案概率为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>4</mn><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><mn>8</mn><mo>+</mo><mn>13</mn><mo stretchy="false">)</mo><mo>=</mo><mn>5</mn><mi mathvariant="normal">/</mi><mn>21</mn></mrow><annotation encoding="application/x-tex">(4+1)/(8+13)=5/21</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mclose">)</span><span class="mord">/</span><span class="mopen">(</span><span class="mord">8</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">13</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">5/21</span></span></span></span>。两类样本同样多，bigram 在并列时选择较小 ID 11，末位准确率 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">1/2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1/2</span></span></span></span>，末位 NLL 为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ln</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>21</mn><mi mathvariant="normal">/</mi><mn>5</mn><mo stretchy="false">)</mo><mo>≈</mo><mn>1.435085</mn></mrow><annotation encoding="application/x-tex">\ln(21/5)\approx1.435085</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">ln</span><span class="mopen">(</span><span class="mord">21/5</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1.435085</span></span></span></span>。unigram 最大概率在 ID 10，所以末位准确率为 0。</p>
+<p>使用种子 42、两层 NumPy GPT、宽度 16、4 个头、FFN 宽度 32、学习率 0.01。固定八个训练窗口更新 160 次，留出组仅前向评分。每个模型在每个划分上使用同一批目标。</p>
+<table>
+<thead>
+<tr>
+<th>划分</th>
+<th>模型</th>
+<th style="text-align: right;">全目标 NLL</th>
+<th style="text-align: right;">全目标准确率</th>
+<th style="text-align: right;">末位 NLL</th>
+<th style="text-align: right;">末位准确率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>训练</td>
+<td>unigram</td>
+<td style="text-align: right;">2.177984</td>
+<td style="text-align: right;">25.00%</td>
+<td style="text-align: right;">2.197225</td>
+<td style="text-align: right;">0.00%</td>
+</tr>
+<tr>
+<td>训练</td>
+<td>bigram</td>
+<td style="text-align: right;">1.672166</td>
+<td style="text-align: right;">62.50%</td>
+<td style="text-align: right;">1.435085</td>
+<td style="text-align: right;">50.00%</td>
+</tr>
+<tr>
+<td>训练</td>
+<td>GPT</td>
+<td style="text-align: right;">0.176448</td>
+<td style="text-align: right;">87.50%</td>
+<td style="text-align: right;">0.002318</td>
+<td style="text-align: right;">100.00%</td>
+</tr>
+<tr>
+<td>已见配对换填充值</td>
+<td>unigram</td>
+<td style="text-align: right;">2.177984</td>
+<td style="text-align: right;">25.00%</td>
+<td style="text-align: right;">2.197225</td>
+<td style="text-align: right;">0.00%</td>
+</tr>
+<tr>
+<td>已见配对换填充值</td>
+<td>bigram</td>
+<td style="text-align: right;">1.672166</td>
+<td style="text-align: right;">62.50%</td>
+<td style="text-align: right;">1.435085</td>
+<td style="text-align: right;">50.00%</td>
+</tr>
+<tr>
+<td>已见配对换填充值</td>
+<td>GPT</td>
+<td style="text-align: right;">1.948233</td>
+<td style="text-align: right;">62.50%</td>
+<td style="text-align: right;">0.002311</td>
+<td style="text-align: right;">100.00%</td>
+</tr>
+<tr>
+<td>未见配对</td>
+<td>unigram</td>
+<td style="text-align: right;">2.177984</td>
+<td style="text-align: right;">25.00%</td>
+<td style="text-align: right;">2.197225</td>
+<td style="text-align: right;">0.00%</td>
+</tr>
+<tr>
+<td>未见配对</td>
+<td>bigram</td>
+<td style="text-align: right;">1.845453</td>
+<td style="text-align: right;">50.00%</td>
+<td style="text-align: right;">1.435085</td>
+<td style="text-align: right;">50.00%</td>
+</tr>
+<tr>
+<td>未见配对</td>
+<td>GPT</td>
+<td style="text-align: right;">2.532696</td>
+<td style="text-align: right;">59.38%</td>
+<td style="text-align: right;">0.759118</td>
+<td style="text-align: right;">87.50%</td>
+</tr>
+</tbody>
+</table>
+<p>训练、已见配对和未见配对分别有 32、32、64 个全目标，对应 8、8、16 个末位目标。已见配对换填充值后，末位仍全对，但模型在预测填充值时面对训练中没有的答案。未见配对的 GPT 末位答对 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>14</mn><mi mathvariant="normal">/</mi><mn>16</mn></mrow><annotation encoding="application/x-tex">14/16</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">14/16</span></span></span></span>，平均 NLL 却高于给两个答案各一半概率时的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ln</mi><mo>⁡</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\ln 2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mop">ln</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span></span></span></span>。这是因为准确率只检查排序，NLL 还惩罚分给正确答案的低概率。全目标 NLL 较差也提示，末位学到的规律只解释序列的一部分。</p>
+<div class="codehilite"><pre><span></span><code>python<span class="w"> </span>-m<span class="w"> </span>examples.heldout_combinations
+python<span class="w"> </span>-m<span class="w"> </span>examples.heldout_combinations<span class="w"> </span>--seed<span class="w"> </span><span class="m">17</span><span class="w"> </span>--steps<span class="w"> </span><span class="m">160</span>
+</code></pre></div>
+
+<p>脚本打印三组重合计数和九组评分，附录 <a href="downloads/M6-v3.zip">M6-v3</a> 可独立复跑。换种子时，数据划分与计数基线保持相同。</p>
+<figure class="code-example"><figcaption>examples/heldout_combinations.py · splits</figcaption><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">split_combinations</span><span class="p">():</span>
+    <span class="n">records</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;train&quot;</span><span class="p">:</span> <span class="p">[],</span> <span class="s2">&quot;seen_pair_new_filler&quot;</span><span class="p">:</span> <span class="p">[],</span> <span class="s2">&quot;unseen_pair&quot;</span><span class="p">:</span> <span class="p">[]}</span>
+    <span class="k">for</span> <span class="n">start</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">):</span>
+        <span class="k">for</span> <span class="n">middle</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">):</span>
+            <span class="n">offset</span> <span class="o">=</span> <span class="p">(</span><span class="n">middle</span> <span class="o">-</span> <span class="mi">4</span> <span class="o">-</span> <span class="n">start</span><span class="p">)</span> <span class="o">%</span> <span class="mi">4</span>
+            <span class="k">for</span> <span class="n">filler</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">):</span>
+                <span class="k">if</span> <span class="n">offset</span> <span class="o">&gt;=</span> <span class="mi">2</span><span class="p">:</span>
+                    <span class="n">split</span> <span class="o">=</span> <span class="s2">&quot;unseen_pair&quot;</span>
+                <span class="k">elif</span> <span class="n">filler</span> <span class="o">==</span> <span class="mi">8</span> <span class="o">+</span> <span class="n">offset</span><span class="p">:</span>
+                    <span class="n">split</span> <span class="o">=</span> <span class="s2">&quot;train&quot;</span>
+                <span class="k">else</span><span class="p">:</span>
+                    <span class="n">split</span> <span class="o">=</span> <span class="s2">&quot;seen_pair_new_filler&quot;</span>
+                <span class="n">records</span><span class="p">[</span><span class="n">split</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">([</span><span class="n">start</span><span class="p">,</span> <span class="n">middle</span><span class="p">,</span> <span class="n">filler</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">11</span> <span class="o">+</span> <span class="n">start</span> <span class="o">%</span> <span class="mi">2</span><span class="p">])</span>
+    <span class="k">return</span> <span class="p">{</span><span class="n">name</span><span class="p">:</span> <span class="n">windows</span><span class="p">(</span><span class="n">rows</span><span class="p">,</span> <span class="n">CONTEXT</span><span class="p">)</span> <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">rows</span> <span class="ow">in</span> <span class="n">records</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">audit_splits</span><span class="p">(</span><span class="n">splits</span><span class="p">):</span>
+    <span class="n">audit</span> <span class="o">=</span> <span class="p">{}</span>
+    <span class="k">for</span> <span class="p">(</span><span class="n">left</span><span class="p">,</span> <span class="n">a</span><span class="p">),</span> <span class="p">(</span><span class="n">right</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span> <span class="ow">in</span> <span class="n">combinations</span><span class="p">(</span><span class="n">splits</span><span class="o">.</span><span class="n">items</span><span class="p">(),</span> <span class="mi">2</span><span class="p">):</span>
+        <span class="n">audit</span><span class="p">[</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">left</span><span class="si">}</span><span class="s2">/</span><span class="si">{</span><span class="n">right</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+            <span class="s2">&quot;full_windows&quot;</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">tuple</span><span class="p">,</span> <span class="n">a</span><span class="p">))</span> <span class="o">&amp;</span> <span class="nb">set</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">tuple</span><span class="p">,</span> <span class="n">b</span><span class="p">))),</span>
+            <span class="s2">&quot;input_windows&quot;</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">tuple</span><span class="p">,</span> <span class="n">a</span><span class="p">[:,</span> <span class="p">:</span><span class="o">-</span><span class="mi">1</span><span class="p">]))</span> <span class="o">&amp;</span> <span class="nb">set</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">tuple</span><span class="p">,</span> <span class="n">b</span><span class="p">[:,</span> <span class="p">:</span><span class="o">-</span><span class="mi">1</span><span class="p">]))),</span>
+            <span class="s2">&quot;first_two_ids&quot;</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">tuple</span><span class="p">,</span> <span class="n">a</span><span class="p">[:,</span> <span class="p">:</span><span class="mi">2</span><span class="p">]))</span> <span class="o">&amp;</span> <span class="nb">set</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">tuple</span><span class="p">,</span> <span class="n">b</span><span class="p">[:,</span> <span class="p">:</span><span class="mi">2</span><span class="p">]))),</span>
+        <span class="p">}</span>
+    <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="n">counts</span><span class="p">[</span><span class="s2">&quot;full_windows&quot;</span><span class="p">]</span> <span class="ow">or</span> <span class="n">counts</span><span class="p">[</span><span class="s2">&quot;input_windows&quot;</span><span class="p">]</span> <span class="k">for</span> <span class="n">counts</span> <span class="ow">in</span> <span class="n">audit</span><span class="o">.</span><span class="n">values</span><span class="p">()):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;The splits share a full or input window&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="p">(</span><span class="n">audit</span><span class="p">[</span><span class="s2">&quot;train/unseen_pair&quot;</span><span class="p">][</span><span class="s2">&quot;first_two_ids&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="mi">0</span>
+            <span class="ow">or</span> <span class="n">audit</span><span class="p">[</span><span class="s2">&quot;train/seen_pair_new_filler&quot;</span><span class="p">][</span><span class="s2">&quot;first_two_ids&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="nb">len</span><span class="p">(</span><span class="n">splits</span><span class="p">[</span><span class="s2">&quot;train&quot;</span><span class="p">])):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;The split does not match the intended pair holdout&quot;</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">audit</span>
+</pre></div>
+</figure>
+
+<figure class="code-example"><figcaption>examples/heldout_combinations.py · metrics</figcaption><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">metrics</span><span class="p">(</span><span class="n">log_probs</span><span class="p">,</span> <span class="n">targets</span><span class="p">):</span>
+    <span class="n">observed</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">take_along_axis</span><span class="p">(</span><span class="n">log_probs</span><span class="p">,</span> <span class="n">targets</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="kc">None</span><span class="p">],</span> <span class="n">axis</span><span class="o">=-</span><span class="mi">1</span><span class="p">)[</span><span class="o">...</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span>
+    <span class="n">correct</span> <span class="o">=</span> <span class="n">log_probs</span><span class="o">.</span><span class="n">argmax</span><span class="p">(</span><span class="n">axis</span><span class="o">=-</span><span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="n">targets</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;target_count&quot;</span><span class="p">:</span> <span class="n">targets</span><span class="o">.</span><span class="n">size</span><span class="p">,</span> <span class="s2">&quot;nll&quot;</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="o">-</span><span class="n">observed</span><span class="o">.</span><span class="n">mean</span><span class="p">()),</span>
+            <span class="s2">&quot;accuracy&quot;</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">correct</span><span class="o">.</span><span class="n">mean</span><span class="p">()),</span> <span class="s2">&quot;last_count&quot;</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">targets</span><span class="p">),</span>
+            <span class="s2">&quot;last_nll&quot;</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="o">-</span><span class="n">observed</span><span class="p">[:,</span> <span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()),</span> <span class="s2">&quot;last_accuracy&quot;</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">correct</span><span class="p">[:,</span> <span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">())}</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">experiment</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="mi">42</span><span class="p">,</span> <span class="n">steps</span><span class="o">=</span><span class="mi">160</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">steps</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;steps must be nonnegative&quot;</span><span class="p">)</span>
+    <span class="n">splits</span> <span class="o">=</span> <span class="n">split_combinations</span><span class="p">()</span>
+    <span class="n">overlap</span> <span class="o">=</span> <span class="n">audit_splits</span><span class="p">(</span><span class="n">splits</span><span class="p">)</span>
+    <span class="n">train</span> <span class="o">=</span> <span class="n">splits</span><span class="p">[</span><span class="s2">&quot;train&quot;</span><span class="p">]</span>
+    <span class="n">unigrams</span> <span class="o">=</span> <span class="n">unigram</span><span class="p">(</span><span class="n">train</span><span class="p">,</span> <span class="n">VOCAB</span><span class="p">)</span>
+    <span class="n">bigrams</span> <span class="o">=</span> <span class="n">bigram</span><span class="p">(</span><span class="n">train</span><span class="p">,</span> <span class="n">VOCAB</span><span class="p">)</span>
+    <span class="n">model</span> <span class="o">=</span> <span class="n">GPT</span><span class="p">(</span><span class="n">Config</span><span class="p">(</span><span class="n">VOCAB</span><span class="p">,</span> <span class="n">CONTEXT</span><span class="p">,</span> <span class="n">channels</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span> <span class="n">heads</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">hidden</span><span class="o">=</span><span class="mi">32</span><span class="p">,</span> <span class="n">layers</span><span class="o">=</span><span class="mi">2</span><span class="p">),</span> <span class="n">seed</span><span class="o">=</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">optimizer</span> <span class="o">=</span> <span class="n">AdamW</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="n">parameters</span><span class="p">,</span> <span class="n">lr</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">steps</span><span class="p">):</span>
+        <span class="n">train_step</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">optimizer</span><span class="p">,</span> <span class="n">train</span><span class="p">)</span>
+
+    <span class="n">scores</span> <span class="o">=</span> <span class="p">{}</span>
+    <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">rows</span> <span class="ow">in</span> <span class="n">splits</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+        <span class="n">ids</span><span class="p">,</span> <span class="n">targets</span> <span class="o">=</span> <span class="n">split_targets</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span>
+        <span class="n">logits</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">forward</span><span class="p">(</span><span class="n">ids</span><span class="p">,</span> <span class="n">track</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">data</span>
+        <span class="n">shifted</span> <span class="o">=</span> <span class="n">logits</span> <span class="o">-</span> <span class="n">logits</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">axis</span><span class="o">=-</span><span class="mi">1</span><span class="p">,</span> <span class="n">keepdims</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+        <span class="n">scores</span><span class="p">[</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+            <span class="s2">&quot;unigram&quot;</span><span class="p">:</span> <span class="n">metrics</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">broadcast_to</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">unigrams</span><span class="p">),</span> <span class="n">logits</span><span class="o">.</span><span class="n">shape</span><span class="p">),</span> <span class="n">targets</span><span class="p">),</span>
+            <span class="s2">&quot;bigram&quot;</span><span class="p">:</span> <span class="n">metrics</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">bigrams</span><span class="p">[</span><span class="n">ids</span><span class="p">]),</span> <span class="n">targets</span><span class="p">),</span>
+            <span class="s2">&quot;gpt&quot;</span><span class="p">:</span> <span class="n">metrics</span><span class="p">(</span><span class="n">shifted</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">shifted</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=-</span><span class="mi">1</span><span class="p">,</span> <span class="n">keepdims</span><span class="o">=</span><span class="kc">True</span><span class="p">)),</span> <span class="n">targets</span><span class="p">),</span>
+        <span class="p">}</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;seed&quot;</span><span class="p">:</span> <span class="n">seed</span><span class="p">,</span> <span class="s2">&quot;steps&quot;</span><span class="p">:</span> <span class="n">steps</span><span class="p">,</span> <span class="s2">&quot;overlap&quot;</span><span class="p">:</span> <span class="n">overlap</span><span class="p">,</span> <span class="s2">&quot;metrics&quot;</span><span class="p">:</span> <span class="n">scores</span><span class="p">}</span>
+</pre></div>
+</figure>
+
+<h2 id="_7">常见错误</h2>
 <ul>
 <li>用一个采样样例判定模型是否学会任务。</li>
 <li>比较不同 tokenizer 的每 Token 困惑度，忽视分母不同。</li>
 <li>用大容差掩盖梯度反向错误，或只在梯度接近零时用相对误差。</li>
 </ul>
-<h2 id="_7">练习</h2>
+<h2 id="_8">练习</h2>
 <ol>
 <li><strong>基础。</strong> 一半目标损失 1、另一半损失 3，整体困惑度是多少？</li>
 <li><strong>推导。</strong> 为什么算术平均批 PPL 一般不等于总 PPL？</li>
@@ -194,7 +395,7 @@
 <li>让每个首项和中间项都至少见于一条训练样本，保留若干未出现的配对。在训练与留出样本上分别算末位 NLL 和准确率。调整训练配对会改变位置 0 的经验条件分布，因此末位指标更直接衡量任务规则。</li>
 </ol>
 </details>
-<h2 id="_8">小结与下一章</h2>
+<h2 id="_9">小结与下一章</h2>
 <p>评估从可以解释的局部检查走向边界明确的留出测量。<a href="33.html">第 33 章</a> 用独立 PyTorch 运算验证完整参考实现。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
 <nav class="neighbors" aria-label="相邻章节"><a href="31.html"><small>上一篇</small>文本生成：从 logits 到下一 Token</a><a href="33.html"><small>下一篇</small>PyTorch 重实现与对齐</a></nav>
@@ -208,9 +409,10 @@
 <li><a href="#_4">实际小语料结果</a></li>
 <li><a href="#_5">用成对输入测量上下文是否起作用</a></li>
 <li><a href="#python">Python 实验</a></li>
-<li><a href="#_6">常见错误</a></li>
-<li><a href="#_7">练习</a></li>
-<li><a href="#_8">小结与下一章</a></li>
+<li><a href="#_6">用未见组合测试泛化</a></li>
+<li><a href="#_7">常见错误</a></li>
+<li><a href="#_8">练习</a></li>
+<li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>
 </nav></aside>

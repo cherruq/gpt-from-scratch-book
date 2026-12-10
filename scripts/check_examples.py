@@ -51,16 +51,16 @@ def check_probe(output):
             raise ValueError("Chapter 39 replay differs for the attention row")
 
 
-def check_language_value(actual, expected, path):
+def check_report_value(actual, expected, path, *, atol=1e-10):
     if type(actual) is not type(expected):
         raise ValueError(f"{path}: value type differs")
     if isinstance(expected, dict) and actual.keys() == expected.keys():
         for key, value in expected.items():
-            check_language_value(actual[key], value, f"{path}.{key}")
+            check_report_value(actual[key], value, f"{path}.{key}", atol=atol)
     elif isinstance(expected, list) and len(actual) == len(expected):
         for index, value in enumerate(expected):
-            check_language_value(actual[index], value, f"{path}[{index}]")
-    elif isinstance(expected, float) and math.isclose(actual, expected, rel_tol=0, abs_tol=1e-10):
+            check_report_value(actual[index], value, f"{path}[{index}]", atol=atol)
+    elif isinstance(expected, float) and math.isclose(actual, expected, rel_tol=0, abs_tol=atol):
         return
     elif actual != expected:
         raise ValueError(f"{path}: replay differs from report")
@@ -116,7 +116,7 @@ def check(report_path, include_torch):
             ("21.positions", []),
         ):
             actual = run(label, ["-m", "examples.language_pipeline", *args])
-            check_language_value(json.loads(actual), language_report[label], label)
+            check_report_value(json.loads(actual), language_report[label], label)
         run("22.retrieval", ["-m", "examples.retrieval_lab"])
         run("22.uniform", ["-m", "examples.retrieval_lab", "--logit-gap", "0"])
         for chapter in range(23, 29):
@@ -124,6 +124,9 @@ def check(report_path, include_torch):
         run("28.two_positions", ["-m", "examples.two_position_check"])
         for chapter in (29, 31, 32):
             run(str(chapter), ["-m", "examples.training", str(chapter)])
+        heldout = json.loads(run("32.heldout", ["-m", "examples.heldout_combinations"]))
+        heldout_reference = json.loads((ROOT / "reports" / "heldout-combinations.json").read_text())
+        check_report_value(heldout, heldout_reference, "32.heldout", atol=1e-7)
         for chapter in (29, 30):
             run(f"{chapter}.worked", ["-m", "examples.training_labs", str(chapter)])
         numpy = str(root / "cpu.npz")
@@ -135,6 +138,12 @@ def check(report_path, include_torch):
                             "--prompt", "今早我", "--top-k", "8", "--cache"])
         if include_torch:
             run("33", ["-m", "examples.torch_alignment"])
+            trace = json.loads(run("33.epsilon", ["-m", "examples.torch_layer_trace"]))
+            trace_reference = json.loads((ROOT / "reports" / "torch-layer-trace.json").read_text())
+            faults = {row["stage"]: row["max_abs"] for row in trace["faulty"]["stages"]}
+            expected_faults = {row["stage"]: row["max_abs"] for row in trace_reference["faulty"]["stages"]}
+            check_report_value(faults, expected_faults, "33.epsilon.faults")
+            check_report_value(trace["worksheet"], trace_reference["worksheet"], "33.epsilon")
             runtime_args = ["--gloo"] if sys.platform == "linux" else []
             runtime = json.loads(run("33.cpu_runtime", ["-m", "examples.torch_runtime", *runtime_args]))
             if runtime_args:
@@ -147,6 +156,10 @@ def check(report_path, include_torch):
             check_validation(torch_fit, "torch-larger.jsonl", atol=1e-5)
             run("34.generate", ["-m", "src.torch_gpt.train", "generate", "--checkpoint", torch,
                                 "--prompt", "今早我", "--top-k", "8"])
+            resume = json.loads(run("34.resume_compare", ["-m", "examples.torch_resume_lab"]))
+            resume_reference = json.loads((ROOT / "reports" / "torch-resume.json").read_text())
+            for key in ("continuous_log", "resumed_log", "next_training_window_indices", "same_state"):
+                check_report_value(resume[key], resume_reference[key], f"34.resume_compare.{key}", atol=1e-5)
         for chapter in range(35, 41):
             output = run(str(chapter), ["-m", "examples.modern", str(chapter), "--checkpoint", numpy])
             if chapter == 39:
