@@ -34,7 +34,14 @@
 <li><a href="#_2">前置知识</a></li>
 <li><a href="#gpt">本章在 GPT 中的位置</a></li>
 <li><a href="#_3">配置到日志</a></li>
-<li><a href="#python">Python 实验</a></li>
+<li><a href="#python">Python 实验</a><ul>
+<li><a href="#1">1. 固定配置并保存初训日志</a></li>
+<li><a href="#2">2. 区分同一步的两行日志</a></li>
+<li><a href="#3">3. 恢复后先读第一行</a></li>
+<li><a href="#4">4. 逐项核对两条路径的状态</a></li>
+<li><a href="#5">5. 用恢复后的检查点生成</a></li>
+</ul>
+</li>
 <li><a href="#_4">常见错误</a></li>
 <li><a href="#_5">练习</a></li>
 <li><a href="#_6">小结与下一章</a></li>
@@ -52,14 +59,149 @@
 <p>快速配置 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>16</mn><mo separator="true">,</mo><mi>H</mi><mo>=</mo><mn>4</mn><mo separator="true">,</mo><mi>L</mi><mo>=</mo><mn>2</mn><mo separator="true">,</mo><mi>T</mi><mo>=</mo><mn>16</mn><mo separator="true">,</mo><mi>F</mi><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">C=16,H=4,L=2,T=16,F=48</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">16</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.08125em;">H</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">L</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">16</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">48</span></span></span></span>，由训练集拟合的实际词表 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mn>124</mn></mrow><annotation encoding="application/x-tex">V=124</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">124</span></span></span></span>。用 <a href="28.html#eq-parameter-count">式 (28.1)</a> 手算 Token 表 1984、位置表 256。每块两组 Norm 64、MHA 1088、FFN <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>16</mn><mo>⋅</mo><mn>48</mn><mo>+</mo><mn>48</mn><mo>+</mo><mn>16</mn><mo>=</mo><mn>1600</mn></mrow><annotation encoding="application/x-tex">2\cdot16\cdot48+48+16=1600</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">16</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">48</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">48</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">16</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1600</span></span></span></span>；最终 Norm 32。总数为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1984</mn><mo>+</mo><mn>256</mn><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>2752</mn><mo>+</mo><mn>32</mn><mo>=</mo><mn>7776</mn></mrow><annotation encoding="application/x-tex">1984+256+2\cdot2752+32=7776</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1984</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">256</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2752</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">32</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">7776</span></span></span></span>。</p>
 <p>较大配置 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>128</mn><mo separator="true">,</mo><mi>H</mi><mo>=</mo><mn>4</mn><mo separator="true">,</mo><mi>L</mi><mo>=</mo><mn>4</mn><mo separator="true">,</mo><mi>T</mi><mo>=</mo><mn>128</mn><mo separator="true">,</mo><mi>F</mi><mo>=</mo><mn>512</mn><mo separator="true">,</mo><mi>V</mi><mo>=</mo><mn>124</mn></mrow><annotation encoding="application/x-tex">C=128,H=4,L=4,T=128,F=512,V=124</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">128</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.08125em;">H</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">L</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">128</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">512</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">124</span></span></span></span>，共 825600 参数。仅 float32 权重是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>825600</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>3302400</mn></mrow><annotation encoding="application/x-tex">825600\cdot4=3302400</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">825600</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3302400</span></span></span></span> 字节，约 3.15 MiB。若再存同规模梯度和 AdamW 的两阶状态，至少约 12.60 MiB，未包括激活、框架分配和临时缓冲。训练每步有 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>T</mi><mo>=</mo><mn>512</mn></mrow><annotation encoding="application/x-tex">B T=512</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">BT</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">512</span></span></span></span> 个目标，150 步一共 76800 个训练目标，重复采样会产生重复监督。</p>
 <h2 id="python">Python 实验</h2>
-<p>M7，普通环境先按 README 装 PyTorch 后运行下列命令。较大运行在 i7-10700 单 Torch 线程上用 9.23 秒（含进程启动和验证），第 150 步验证 NLL 从 4.82309 降到 0.13034。验证使用 1024 个目标。此配置因上下文和窗口划分不同，不与 <a href="32.html">第 32 章</a> 的 PPL 做同目标的严格横向比较。</p>
-<div class="codehilite"><pre><span></span><code>python<span class="w"> </span>-m<span class="w"> </span>src.torch_gpt.train<span class="w"> </span>fit<span class="w"> </span>--config<span class="w"> </span>configs/larger.json<span class="w"> </span>--checkpoint<span class="w"> </span>runs/larger.pt<span class="w"> </span>--sdpa
-python<span class="w"> </span>-m<span class="w"> </span>src.torch_gpt.train<span class="w"> </span>generate<span class="w"> </span>--checkpoint<span class="w"> </span>runs/larger.pt<span class="w"> </span>--prompt<span class="w"> </span>今早我<span class="w"> </span>--top-k<span class="w"> </span><span class="m">8</span>
-<span class="c1"># 继续到第 180 步，需保持 sdpa、dtype 及其他训练配置</span>
-python<span class="w"> </span>-m<span class="w"> </span>src.torch_gpt.train<span class="w"> </span>fit<span class="w"> </span>--config<span class="w"> </span>configs/larger.json<span class="w"> </span>--checkpoint<span class="w"> </span>runs/larger.pt<span class="w"> </span>--sdpa<span class="w"> </span>--steps<span class="w"> </span><span class="m">180</span><span class="w"> </span>--resume
+<p>M7，先按 README 装 PyTorch。150 步的原始 CLI 运行在 i7-10700 单 Torch 线程上用 9.23 秒（含进程启动和验证）。本节另以同一较大配置连续与分段运行至第 180 步，每次验证包含 1024 个目标。<a href="32.html">第 32 章</a> 的快速配置使用不同上下文和目标，解读两组 PPL 时要保留各自分母。</p>
+<h3 id="1">1. 固定配置并保存初训日志</h3>
+<p>在相同语料和分词表上设定 CPU、float32、单线程、种子 42、SDPA。下面用两个不同文件记录检查点。<code>--steps</code> 指总更新步数，两条路径的预算均为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>180</mn><mo>×</mo><mn>512</mn><mo>=</mo><mn>92160</mn></mrow><annotation encoding="application/x-tex">180\times512=92160</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">180</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">512</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">92160</span></span></span></span> 个训练目标。<code>fit</code> 每隔 50 步和最后一步保存状态。</p>
+<div class="codehilite"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span>runs
+python<span class="w"> </span>-m<span class="w"> </span>src.torch_gpt.train<span class="w"> </span>fit<span class="w"> </span>--config<span class="w"> </span>configs/larger.json<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>--checkpoint<span class="w"> </span>runs/continuous.pt<span class="w"> </span>--steps<span class="w"> </span><span class="m">180</span><span class="w"> </span>--sdpa<span class="w"> </span>&gt;<span class="w"> </span>runs/continuous.jsonl
+python<span class="w"> </span>-m<span class="w"> </span>src.torch_gpt.train<span class="w"> </span>fit<span class="w"> </span>--config<span class="w"> </span>configs/larger.json<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>--checkpoint<span class="w"> </span>runs/split.pt<span class="w"> </span>--steps<span class="w"> </span><span class="m">150</span><span class="w"> </span>--sdpa<span class="w"> </span>&gt;<span class="w"> </span>runs/split-first.jsonl
 </code></pre></div>
 
-<p>生成命令把 Torch 权重转给 NumPy，复用同一采样与 KV 缓存示例。记录的生成开头为「今早我走到窗前，看见了夏风。我在纸上写下地点和天气，给」。继续到 180 步是命令示例，报告仅记录实测到第 150 步。</p>
+<h3 id="2">2. 区分同一步的两行日志</h3>
+<table>
+<thead>
+<tr>
+<th>更新步</th>
+<th style="text-align: right;">训练批 NLL（更新前）</th>
+<th style="text-align: right;">裁剪前梯度范数</th>
+<th style="text-align: right;">验证 NLL（更新后）</th>
+<th style="text-align: right;">验证 PPL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">4.823093</td>
+<td style="text-align: right;">124.349101</td>
+</tr>
+<tr>
+<td>50</td>
+<td style="text-align: right;">0.519505</td>
+<td style="text-align: right;">0.768363</td>
+<td style="text-align: right;">0.528268</td>
+<td style="text-align: right;">1.695991</td>
+</tr>
+<tr>
+<td>100</td>
+<td style="text-align: right;">0.130513</td>
+<td style="text-align: right;">0.214615</td>
+<td style="text-align: right;">0.169315</td>
+<td style="text-align: right;">1.184494</td>
+</tr>
+<tr>
+<td>150</td>
+<td style="text-align: right;">0.120043</td>
+<td style="text-align: right;">0.222969</td>
+<td style="text-align: right;">0.130344</td>
+<td style="text-align: right;">1.139220</td>
+</tr>
+<tr>
+<td>180</td>
+<td style="text-align: right;">0.094291</td>
+<td style="text-align: right;">0.180534</td>
+<td style="text-align: right;">0.121741</td>
+<td style="text-align: right;">1.129462</td>
+</tr>
+</tbody>
+</table>
+<p>更新步 150 的 <code>train_batch_nll</code> 来自第 150 次更新前、这一步采到的 512 个训练目标。<code>gradient_norm</code> 也是这一步的值，表示裁剪前的全局范数；0.222969 小于阈值 1。下一行 <code>validation_nll</code> 则来自更新后的参数，在固定的 1024 个验证目标上聚合。用未四舍五入的 NLL 计算 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>0.130344145</mn></msup><mo>≈</mo><mn>1.139220</mn></mrow><annotation encoding="application/x-tex">e^{0.130344145}\approx1.139220</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">0.130344145</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1.139220</span></span></span></span>。同一步的两种 NLL 既使用不同数据，测量时刻也不同。判断验证趋势应连接验证列。</p>
+<h3 id="3">3. 恢复后先读第一行</h3>
+<div class="codehilite"><pre><span></span><code>python<span class="w"> </span>-m<span class="w"> </span>src.torch_gpt.train<span class="w"> </span>fit<span class="w"> </span>--config<span class="w"> </span>configs/larger.json<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>--checkpoint<span class="w"> </span>runs/split.pt<span class="w"> </span>--steps<span class="w"> </span><span class="m">180</span><span class="w"> </span>--sdpa<span class="w"> </span>--resume<span class="w"> </span>&gt;<span class="w"> </span>runs/split-resume.jsonl
+head<span class="w"> </span>-n<span class="w"> </span><span class="m">1</span><span class="w"> </span>runs/split-resume.jsonl
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;step&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">150</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;validation_nll&quot;</span><span class="p">:</span><span class="w"> </span><span class="mf">0.13034414499998093</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;validation_ppl&quot;</span><span class="p">:</span><span class="w"> </span><span class="mf">1.1392203728653307</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;parameters&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">825600</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;validation_tokens&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">1024</span><span class="p">}</span>
+</code></pre></div>
+
+<p>首行重新评估已保存的第 150 步，五个字段都与初训的最后一行一致。下一次更新是第 151 步，恢复保存的 PCG64 状态后，下一批窗口索引为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>759</mn><mo separator="true">,</mo><mn>959</mn><mo separator="true">,</mo><mn>910</mn><mo separator="true">,</mo><mn>165</mn><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[759,959,910,165]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord">759</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">959</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">910</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">165</span><span class="mclose">]</span></span></span></span>。配置每 50 步才写训练日志，第 151 步已经执行，下一条训练日志出现在指定终点 180。合并两份日志时，保留一份第 150 步验证，再按原顺序接续训记录。</p>
+<h3 id="4">4. 逐项核对两条路径的状态</h3>
+<div class="codehilite"><pre><span></span><code>python<span class="w"> </span>-m<span class="w"> </span>examples.torch_resume_lab
+python<span class="w"> </span>-m<span class="w"> </span>examples.torch_resume_lab<span class="w"> </span>--config<span class="w"> </span>configs/quick.json<span class="w"> </span>--split-step<span class="w"> </span><span class="m">2</span><span class="w"> </span>--final-step<span class="w"> </span><span class="m">3</span><span class="w"> </span>--skip-generation
+</code></pre></div>
+
+<p>脚本分别跑连续训练和分段训练，从各自的文件加载最终状态并逐项比较。两条路径的日志折叠掉重复边界后也逐行相同。下表给出默认 CPU 对照在第 180 步的结果。</p>
+<table>
+<thead>
+<tr>
+<th>检查点字段</th>
+<th>本次核对结果</th>
+<th>恢复时的作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>parameters</code></td>
+<td>全部同名张量逐元素一致</td>
+<td>恢复模型参数</td>
+</tr>
+<tr>
+<td><code>optimizer</code></td>
+<td>参数组、两个 AdamW 矩张量逐项一致，每参数步号均为 180</td>
+<td>继续动量与偏差修正</td>
+</tr>
+<tr>
+<td><code>rng</code></td>
+<td>窗口采样 PCG64 状态完全一致</td>
+<td>继续抽取同一序列的训练批</td>
+</tr>
+<tr>
+<td><code>tokenizer</code></td>
+<td>类型和 ID 映射一致</td>
+<td>保留输入及输出 ID 的含义</td>
+</tr>
+<tr>
+<td><code>settings</code></td>
+<td>形状、语料指纹、batch、学习率、dtype、SDPA 与格式版本一致</td>
+<td>恢复前拒绝不匹配的配置</td>
+</tr>
+<tr>
+<td><code>step</code></td>
+<td>都是 180</td>
+<td>定位下次更新和验证记录</td>
+</tr>
+</tbody>
+</table>
+<p>比较的是加载后的状态值。相同的最终 NLL 仍可能掩盖参数、矩或随机流的差异。脚本若找到不同字段，会报告嵌套路径。实测使用同机、单 Torch 线程与 92160 个训练目标，连续 <code>fit</code> 约 10.79 秒，分段两次 <code>fit</code> 合计约 9.88 秒。计时都含验证和检查点写入，分段还含一次恢复评估，均在同一进程内测量，生成另计。单次秒数会受初始化和系统负载影响。</p>
+<figure class="code-example"><figcaption>examples/torch_resume_lab.py · state_compare</figcaption><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">require_equal</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">path</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Compare loaded values and report the path of the first difference.&quot;&quot;&quot;</span>
+    <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">a</span><span class="p">)</span> <span class="ow">is</span> <span class="nb">type</span><span class="p">(</span><span class="n">b</span><span class="p">):</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">torch</span><span class="o">.</span><span class="n">Tensor</span><span class="p">):</span>
+            <span class="k">if</span> <span class="n">a</span><span class="o">.</span><span class="n">dtype</span> <span class="o">==</span> <span class="n">b</span><span class="o">.</span><span class="n">dtype</span> <span class="ow">and</span> <span class="n">torch</span><span class="o">.</span><span class="n">equal</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">):</span>
+                <span class="k">return</span>
+        <span class="k">elif</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="nb">dict</span><span class="p">)</span> <span class="ow">and</span> <span class="n">a</span><span class="o">.</span><span class="n">keys</span><span class="p">()</span> <span class="o">==</span> <span class="n">b</span><span class="o">.</span><span class="n">keys</span><span class="p">():</span>
+            <span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">a</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+                <span class="n">require_equal</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">b</span><span class="p">[</span><span class="n">key</span><span class="p">],</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">path</span><span class="si">}</span><span class="s2">.</span><span class="si">{</span><span class="n">key</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+            <span class="k">return</span>
+        <span class="k">elif</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="p">(</span><span class="nb">list</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">))</span> <span class="ow">and</span> <span class="nb">len</span><span class="p">(</span><span class="n">a</span><span class="p">)</span> <span class="o">==</span> <span class="nb">len</span><span class="p">(</span><span class="n">b</span><span class="p">):</span>
+            <span class="k">for</span> <span class="n">index</span><span class="p">,</span> <span class="p">(</span><span class="n">left</span><span class="p">,</span> <span class="n">right</span><span class="p">)</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)):</span>
+                <span class="n">require_equal</span><span class="p">(</span><span class="n">left</span><span class="p">,</span> <span class="n">right</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">path</span><span class="si">}</span><span class="s2">[</span><span class="si">{</span><span class="n">index</span><span class="si">}</span><span class="s2">]&quot;</span><span class="p">)</span>
+            <span class="k">return</span>
+        <span class="k">elif</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="p">(</span><span class="nb">dict</span><span class="p">,</span> <span class="nb">list</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">))</span> <span class="ow">and</span> <span class="n">a</span> <span class="o">==</span> <span class="n">b</span><span class="p">:</span>
+            <span class="k">return</span>
+    <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Checkpoint or log differs at </span><span class="si">{</span><span class="n">path</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</figure>
+
+<h3 id="5">5. 用恢复后的检查点生成</h3>
+<div class="codehilite"><pre><span></span><code>python<span class="w"> </span>-m<span class="w"> </span>src.torch_gpt.train<span class="w"> </span>generate<span class="w"> </span>--checkpoint<span class="w"> </span>runs/split.pt<span class="w"> </span>--prompt<span class="w"> </span>今早我<span class="w"> </span>--top-k<span class="w"> </span><span class="m">8</span><span class="w"> </span>--seed<span class="w"> </span><span class="m">42</span>
+</code></pre></div>
+
+<p>生成命令加载 PyTorch 权重和保存的分词表，把权重转给 NumPy 以复用采样与 KV Cache。第 180 步实测生成「今早我走到街角，看见了冬雪。我在纸上写下地点和天气，给」。脚本默认也会执行该命令并记录生成文本，临时检查点随实验清理。源码可从 <a href="downloads/M7-v4.zip">M7-v4</a> 独立复跑。</p>
 <figure class="code-example"><figcaption>src/torch_gpt/train.py · torch_fit</figcaption><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">fit</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="n">path</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">&quot;cpu&quot;</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">torch</span><span class="o">.</span><span class="n">float32</span><span class="p">,</span> <span class="n">sdpa</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">resume</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">report</span><span class="o">=</span><span class="nb">print</span><span class="p">):</span>
     <span class="n">corpus</span> <span class="o">=</span> <span class="n">config</span><span class="o">.</span><span class="n">corpus</span><span class="p">()</span>
     <span class="n">spec</span> <span class="o">=</span> <span class="n">config</span><span class="o">.</span><span class="n">model_config</span><span class="p">(</span><span class="n">corpus</span><span class="o">.</span><span class="n">tokenizer</span><span class="o">.</span><span class="n">vocab</span><span class="p">)</span>
@@ -144,7 +286,14 @@ python<span class="w"> </span>-m<span class="w"> </span>src.torch_gpt.train<span
 <li><a href="#_2">前置知识</a></li>
 <li><a href="#gpt">本章在 GPT 中的位置</a></li>
 <li><a href="#_3">配置到日志</a></li>
-<li><a href="#python">Python 实验</a></li>
+<li><a href="#python">Python 实验</a><ul>
+<li><a href="#1">1. 固定配置并保存初训日志</a></li>
+<li><a href="#2">2. 区分同一步的两行日志</a></li>
+<li><a href="#3">3. 恢复后先读第一行</a></li>
+<li><a href="#4">4. 逐项核对两条路径的状态</a></li>
+<li><a href="#5">5. 用恢复后的检查点生成</a></li>
+</ul>
+</li>
 <li><a href="#_4">常见错误</a></li>
 <li><a href="#_5">练习</a></li>
 <li><a href="#_6">小结与下一章</a></li>
