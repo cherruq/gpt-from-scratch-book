@@ -26,6 +26,7 @@
 | 产物 | 可复核验收 |
 | --- | --- |
 | 模型与参数表 | 微型 GPT 544 参数，输入 [2,4] → logits [2,4,8] |
+| 逐阶段前向 | 两位置样本的 22 个中间量和输出逐项对齐 |
 | 导数与共享 | 至少对 Q/K/V、归一化、重复索引、共享嵌入做测试 |
 | 因果性 | 修改未来前，前缀 logits 保持一致 |
 | 训练稳定 | 八项监督的固定批平均 NLL 明显下降；另测独立验证 |
@@ -55,6 +56,53 @@ python scripts/check_book.py --full
 ::source examples/modern.py capstone
 
 参考输出包括损失 2.090428 → 0.015276、贪心「春夏秋冬春夏秋冬」，以及缓存最大差约 \(1.39\cdot10^{-17}\)。用自己的配置时应提供自己的结果和阈值；容差应根据数值精度、参考计算和比较目的选择。
+
+## 用两位置工作表逐阶段验收
+
+先载入 [[28#two-position-scores|第 28 章]] 的手设参数和输入 \([0,1]\)，用目标 \([1,2]\) 复算到 [[28#two-position-nll|平均 NLL]]。这里先固定参数，验收前向的每一步。参考脚本会检查张量形状、有限性和最大绝对误差，第一处超出 \(10^{-12}\) 时打印阶段名、坐标和数值。坐标从 0 开始。
+
+~~~bash
+python -m examples.two_position_check --through embedding
+python -m examples.two_position_check --through weights
+python -m examples.two_position_check
+python -m examples.two_position_check --demo-unmasked
+~~~
+
+前三条依次核对 3、9、22 项。完整输出中的 \(\mathrm{NLL}=1.5993365588\)，两项目标概率为 \(1/7\) 与 \(2/7\)。第四条故意去掉因果掩码，程序应以状态码 1 退出，首个错误阶段是 <code>weights</code>。第 0 个查询本应把全部权重给第 0 个键，去掉掩码后它给该键的权重只剩 \(3/4\)。此时 <code>scores</code> 已通过，修复应从掩码或 Softmax 开始检查。
+
+把 <code>examples/two_position_check.py</code> 复制到自己的目录，或从附录的 [M8-v7](downloads/M8-v7.zip) 解压。候选适配器只需 Python 和 NumPy。先把下面的函数保存为同目录的 <code>reader_trace.py</code>，验证查表与广播，再逐步替换成自己模型的观测值。
+
+~~~python
+def trace(config, state, ids, targets):
+    token_rows = state["token"][ids]
+    position_rows = state["position"][:ids.shape[1]]
+    return {
+        "token_rows": token_rows,
+        "position_rows": position_rows,
+        "embedding": token_rows + position_rows,
+    }
+~~~
+
+~~~bash
+python two_position_check.py --candidate reader_trace:trace --through embedding
+~~~
+
+<code>config</code> 给出维度，<code>state</code> 按参数名提供 float64 数组，<code>ids</code> 和 <code>targets</code> 保留 \([B,T]\) 两个轴。将参数载入自己的模型，再给函数返回值依次添加下面的键。<code>--through</code> 只要求截至指定阶段的所有键。最后去掉这个选项，核对完整链路。若自己的实现把 Q/K/V 融合存放或采用转置权重，适配器负责按表拆分并还原轴顺序。
+
+| 检查顺序 | 字典键 | 约定形状与含义 |
+| --- | --- | --- |
+| 1–3 | <code>token_rows, position_rows, embedding</code> | \([B,T,C]\)、\([T,C]\)、\([B,T,C]\) |
+| 4 | <code>norm1</code> | \([B,T,C]\)，注意力前归一化 |
+| 5–7 | <code>q, k, v</code> | 各为 \([B,H,T,D]\) |
+| 8–9 | <code>scores, weights</code> | 各为 \([B,H,T,T]\)，分别为掩码前缩放分数和掩码后概率 |
+| 10–12 | <code>mixed, attention_out, residual1</code> | \([B,H,T,D]\)、\([B,T,C]\)、\([B,T,C]\) |
+| 13–15 | <code>norm2, ffn_pre, ffn_gelu</code> | \([B,T,C]\)、\([B,T,F]\)、\([B,T,F]\) |
+| 16–18 | <code>ffn_out, block_out, final_norm</code> | 各为 \([B,T,C]\)，依次是下投影、第二次残差与最终归一化 |
+| 19–22 | <code>logits, target_probs, token_nll, nll</code> | \([B,T,V]\)、\([B,T]\)、\([B,T]\)、标量 |
+
+本例里有些轴的长度相同。检查形状后还要核对每个元素。比如将 <code>weights</code> 的查询和键轴转置，形状仍是 \([1,1,2,2]\)，第 0 行却会出现未来位置的权重。前向逐项通过后，再用下一节验收训练和生成。
+
+::source examples/two_position_check.py verify_trace
 
 ## 用统一输入验收自己的实现
 
@@ -112,7 +160,7 @@ python capstone_check.py --candidate my_decoder:make_model --seed 17 --token-see
 
 1. **基础。** 写一条可运行的训练命令并列出它需要的所有输入文件。
 2. **推导。** 从模型配置计算参数和缓存内存两个不同数字。
-3. **工程。** 从空目录完成上述最小验收矩阵。用独立脚本跑原 ID 和重排 ID 两组，归档配置、JSON 结果和一次有意失败的日志。
+3. **工程。** 从空目录完成上述最小验收矩阵。先验证两位置工作表并保留一次无掩码的失败日志，再跑原 ID 和重排 ID 两组训练验收，归档配置和 JSON 结果。
 4. **开放探索。** 选一个扩展并设计配对实验，例如 RoPE、GQA、量化或两种采样策略。
 
 <details markdown="1">

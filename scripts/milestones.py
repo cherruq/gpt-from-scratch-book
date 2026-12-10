@@ -46,6 +46,7 @@ FOLLOWUPS = {
         (("examples/language_pipeline.py",), ("-m", "examples.language_pipeline")),
     ),
     "M4": ((("examples/retrieval_lab.py",), ("-m", "examples.retrieval_lab")),),
+    "M5": ((("examples/two_position_check.py",), ("-m", "examples.two_position_check")),),
     "M7": ((("examples/torch_runtime.py",), ("-m", "examples.torch_runtime")),),
     "M8": (
         (("examples/probe_controls.py",), ("-m", "examples.probe_controls")),
@@ -53,6 +54,7 @@ FOLLOWUPS = {
         (("examples/loss_lab.py", "examples/norm_lab.py", "examples/capstone_check.py"),
          ("-m", "examples.capstone_check")),
         (("examples/modern_objectives.py",), ("-m", "examples.modern_objectives")),
+        (("examples/two_position_check.py",), ("-m", "examples.two_position_check")),
     ),
 }
 

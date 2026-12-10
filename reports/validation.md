@@ -212,3 +212,16 @@ Linux x86_64、Intel i7-10700、Python 3.14.4、NumPy 2.3.5、PyTorch 2.10.0+cpu
 正文与附录共 51,143 个汉字，篇幅低于建议的 15–25 万字。实测范围为 CPU 正常训练、CPU bfloat16 一步对照及同机 Gloo 梯度归约。CUDA、跨机性能及真实大语料的泛化超出本次实证范围。长序列性能与模板语料的结论以各章节的实验条件为准。
 
 最终证据见 [逐章审校](chapter-audit.md)、[独立解压复验](delivery-check.json)、[pytest](pytest.txt)、[复跑输出](examples.json) 和 [Chromium](browser.json)。
+
+## 2026-12-10 · 第 28、40 章两位置前向验收
+
+Python 3.14.4、NumPy 2.3.5、PyTorch 2.10.0+cpu。使用输入 ID \([0,1]\) 和目标 \([1,2]\)，在 float64 下将第 28 章的闭式结果与 NumPy 前向逐项比较。22 个输出的最大绝对误差为 \(4.44\times10^{-16}\)，阈值为 \(10^{-12}\)。两个目标概率为 \(1/7\)、\(2/7\)，位置 NLL 分别为 1.9459101491、1.2527629685，平均为 1.5993365588。
+
+| 入口 | 结果 |
+| --- | --- |
+| <code>python -m examples.two_position_check</code> | 22 项通过。查表、注意力概率、块输出及 logits 也与 GPT 标准前向核对 |
+| <code>python -m examples.two_position_check --through weights</code> | 截至注意力权重的前 9 项通过 |
+| <code>python -m examples.two_position_check --demo-unmasked</code> | 按预期退出 1，在 <code>weights(0, 0, 0, 0)</code> 检出期望 1、实测 0.75 |
+| 独立目录读者适配器 | 只返回查表与相加结果时通过 <code>--through embedding</code>。全量模式报告首个缺失阶段 <code>norm1</code> |
+
+114 项 pytest、104 个章节及快照入口通过。M5-v3 与 M8-v7 均从独立解压目录执行，之前的 26 个 ZIP 与上次提交逐字节一致。严格校验通过 42 个 HTML 文件和 1868 次公式渲染。Chromium 断网检查了 42 个移动页面、15 个交互和 16 张实验表，并核对第 40 章通往第 28 章 NLL 公式的链接。证据见 [pytest](pytest.txt)、[章节复跑](examples.json) 和 [Chromium](browser.json)。

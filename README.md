@@ -68,6 +68,8 @@ python -m examples.capstone_check --seed 17 --token-seed 21
 
 前两个入口可替换张量尺寸和种子，分别核对有效目标损失与 LayerNorm 三组梯度。毕业项目入口检查因果性、固定批训练和贪心生成。把 [验收脚本](examples/capstone_check.py) 放进单独目录，可以用 <code>python capstone_check.py --candidate my_decoder:make_model</code> 测试自己的模型。工厂接口见 [第 40 章](dist/40.html)，参考实测见 [capstone-context.json](reports/capstone-context.json)。
 
+运行 <code>python -m examples.two_position_check</code>，逐项复算第 28 章从嵌入到 NLL 的 22 个输出。用 <code>--through weights</code> 只对齐到注意力权重，<code>--demo-unmasked</code> 可重现因果掩码遗漏的验收失败。读者可将脚本复制到独立目录接入自己的模型，候选接口在 [第 40 章](dist/40.html)。M5-v3 和 M8-v7 均提供可独立复跑的源码。
+
 ### 从 UTF-8 到 Embedding
 
 ~~~bash

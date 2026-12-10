@@ -127,6 +127,8 @@
 
 [M7-v2 CPU 混合精度与归约](downloads/M7-v2.zip) · [M8-v6 路由、效率与策略目标](downloads/M8-v6.zip)
 
+[M5-v3 两位置 GPT 工作表](downloads/M5-v3.zip) · [M8-v7 逐阶段前向验收](downloads/M8-v7.zip)
+
 基线保留以下里程碑的独立运行入口。每组在现版本测试时持续复跑。数字参数逐章选择例子，源文件段落与 HTML 由构建器保持一致。
 
 | 里程碑 | 章节 | 入口及关键源码 |

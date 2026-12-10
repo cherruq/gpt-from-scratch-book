@@ -87,6 +87,12 @@ async function main() {
         await open('22.html');
         const retrievalTable = page.getByRole('table').filter({hasText: '值的加权输出'});
         assert.equal(await retrievalTable.getByRole('row').count(), 6);
+        await open('28.html');
+        const targetTable = page.getByRole('table').filter({hasText: '单位置 NLL'});
+        assert.equal(await targetTable.getByRole('row').count(), 3);
+        assert.equal(await targetTable.getByRole('row').last().getByRole('cell').nth(4)
+            .locator('annotation').textContent(), '2/7');
+        assert.equal(await page.locator('#eq-two-position-nll .katex').count(), 1);
         await open('33.html');
         const precisionTable = page.getByRole('table').filter({hasText: 'bfloat16 autocast'});
         assert.equal(await precisionTable.getByRole('row').count(), 5);
@@ -108,7 +114,11 @@ async function main() {
         await open('40.html');
         const capstoneTable = page.getByRole('table').filter({hasText: '最终全批 NLL'});
         assert.equal(await capstoneTable.getByRole('row').count(), 3);
-        reports.checkedExperimentTables = 14;
+        const traceTable = page.getByRole('table').filter({hasText: '字典键'});
+        assert.equal(await traceTable.getByRole('row').count(), 9);
+        await page.getByRole('link', {name: '平均 NLL', exact: true}).click();
+        assert.equal(new URL(page.url()).hash, '#eq-two-position-nll');
+        reports.checkedExperimentTables = 16;
         const phone = await browser.newContext({offline: true, viewport: {width: 390, height: 844},
             isMobile: true, hasTouch: true});
         const mobile = await phone.newPage();

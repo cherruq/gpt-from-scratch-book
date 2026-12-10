@@ -113,3 +113,10 @@
 - 完整交付 ZIP 的离线站点从解压目录重新构建，生成文件与包内文件逐字节一致。解压目录复跑 109 项 pytest、100 个章节与快照入口，通过 Chromium 断网验收 42 页、15 个交互及 14 张实验表。
 - 26 个里程碑版本均有文件清单与独立命令，包含本轮的 M1-v2、M4-v3、M7-v2、M8-v6。开始时的 22 个 ZIP 的 SHA-256 一致。
 - 最终验收见 reports/validation.md，独立目录证据见 reports/delivery-check.json。
+
+## 评审补写第一批（第 28、40 章）
+
+- 2026-12-10。第 28 章使用单层单头、两个位置、58 参数的固定 GPT，从词与位置嵌入追踪到注意力、两次残差、共享输出及平均 NLL。目标概率为 \(1/7\) 与 \(2/7\)，平均 NLL 为 1.5993365588。
+- 第 40 章给出可单独复制的候选适配器。<code>python -m examples.two_position_check</code> 核对 22 项，<code>--through weights</code> 核对前 9 项。漏加因果掩码时首处偏差在 <code>weights</code>，第一个查询给键 0 的权重从 1 变为 0.75。
+- 新版离线 HTML 在 <code>dist/</code>，新增 M5-v3、M8-v7，既有 26 个快照逐字节一致。新增验收证据见 [验证报告](reports/validation.md)。11 月交付 ZIP 的独立解压验收见 <code>reports/delivery-check.json</code>。
+- 下一批按 [逐章评审](reports/depth-review.md) 扩写第 32–34 章的留出组合评估、故意错误的逐层对拍和续训日志。

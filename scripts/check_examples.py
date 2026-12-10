@@ -121,6 +121,7 @@ def check(report_path, include_torch):
         run("22.uniform", ["-m", "examples.retrieval_lab", "--logit-gap", "0"])
         for chapter in range(23, 29):
             run(f"{chapter}.worked", ["-m", "examples.attention_labs", str(chapter)])
+        run("28.two_positions", ["-m", "examples.two_position_check"])
         for chapter in (29, 31, 32):
             run(str(chapter), ["-m", "examples.training", str(chapter)])
         for chapter in (29, 30):
@@ -156,6 +157,7 @@ def check(report_path, include_torch):
         if json.loads(controls) != expected_controls:
             raise ValueError("Chapter 39 control-task replay differs from the report")
         run("40.context", ["-m", "examples.capstone_check"])
+        run("40.two_positions_partial", ["-m", "examples.two_position_check", "--through", "weights"])
         run("40.renamed", ["-m", "examples.capstone_check", "--seed", "17", "--token-seed", "21"])
         run("35.latency", ["-m", "examples.benchmark"])
         run("35.long_context_smoke", ["-m", "examples.kv_benchmark"])
