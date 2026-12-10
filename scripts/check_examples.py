@@ -91,6 +91,10 @@ def check(report_path, include_torch):
         for module, first, last in groups:
             for chapter in range(first, last + 1):
                 run(f"{chapter:02d}", ["-m", f"examples.{module}", str(chapter)])
+        shared_sample = json.loads((ROOT / "reports" / "shared-gpt-sample.json").read_text())
+        for label, args in (("02-09.shared", ()), ("02-09.replaced", ("--tokens", "0", "2", "1", "2"))):
+            result = json.loads(run(label, ["-m", "examples.shared_gpt_sample", *args]))
+            check_report_value(result, shared_sample[label], label)
         for chapter in (7, 8, 15):
             run(f"{chapter:02d}.worked", ["-m", "examples.gradient_labs", str(chapter)])
         run("10.masked_loss", ["-m", "examples.loss_lab"])

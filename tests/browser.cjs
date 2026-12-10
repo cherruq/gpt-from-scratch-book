@@ -66,6 +66,19 @@ async function main() {
             }
         }
         reports.desktopWidgets = checked;
+        await open('02.html');
+        const broadcastTable = page.getByRole('table').filter({hasText: '错轴给整行加同一个数'});
+        assert.equal(await broadcastTable.getByRole('row').count(), 4);
+        await open('05.html');
+        const basisTable = page.getByRole('table').filter({hasText: '输出新坐标'});
+        assert.equal(await basisTable.getByRole('row').count(), 4);
+        await open('06.html');
+        const ffnTable = page.getByRole('table').filter({hasText: '加前馈残差'});
+        assert.equal(await ffnTable.getByRole('row').count(), 4);
+        await open('09.html');
+        const sequenceTable = page.getByRole('table').filter({hasText: '选中的条件概率'});
+        assert.equal(await sequenceTable.getByRole('row').count(), 4);
+        assert.equal(await page.locator('#eq-shared-sequence .katex').count(), 1);
         await open('13.html');
         const initializationTable = page.getByRole('table').filter({hasText: '零初始化'});
         assert.equal(await initializationTable.getByRole('row').count(), 5);
@@ -133,7 +146,7 @@ async function main() {
         assert.equal(await traceTable.getByRole('row').count(), 9);
         await page.getByRole('link', {name: '平均 NLL', exact: true}).click();
         assert.equal(new URL(page.url()).hash, '#eq-two-position-nll');
-        reports.checkedExperimentTables = 21;
+        reports.checkedExperimentTables = 25;
         const phone = await browser.newContext({offline: true, viewport: {width: 390, height: 844},
             isMobile: true, hasTouch: true});
         const mobile = await phone.newPage();

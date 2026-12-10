@@ -38,6 +38,8 @@ OPENBLAS_NUM_THREADS=1 python -m src.numpy_gpt.train fit --config configs/quick.
 
 ### 第二轮手算与训练诊断
 
+第 02、05–06、09 章共用 <code>python -m examples.shared_gpt_sample</code>，从错轴广播和非正交换基算到带偏置的 FFN 与三步条件概率。追加 <code>--tokens 0 2 1 2</code> 可更换四项记录。M0-v4 提供独立复跑源码。
+
 ~~~bash
 python -m examples.gradient_labs 7
 python -m examples.attention_labs 25

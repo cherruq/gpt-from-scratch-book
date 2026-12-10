@@ -131,6 +131,8 @@
 
 [M6-v3 留出组合评估](downloads/M6-v3.zip) · [M7-v3 epsilon 逐层对拍](downloads/M7-v3.zip) · [M7-v4 断点续训对照](downloads/M7-v4.zip)
 
+[M0-v4 同一个 GPT 样本的张量、换基、前馈与概率](downloads/M0-v4.zip)
+
 基线保留以下里程碑的独立运行入口。每组在现版本测试时持续复跑。数字参数逐章选择例子，源文件段落与 HTML 由构建器保持一致。
 
 | 里程碑 | 章节 | 入口及关键源码 |

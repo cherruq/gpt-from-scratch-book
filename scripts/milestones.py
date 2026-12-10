@@ -38,7 +38,10 @@ REVISIONS = {
 
 
 FOLLOWUPS = {
-    "M0": ((("examples/loss_lab.py",), ("-m", "examples.loss_lab")),),
+    "M0": (
+        (("examples/loss_lab.py",), ("-m", "examples.loss_lab")),
+        (("examples/shared_gpt_sample.py",), ("-m", "examples.shared_gpt_sample")),
+    ),
     "M1": ((("examples/training_bridge.py",), ("-m", "examples.training_bridge")),),
     "M2": ((("examples/norm_lab.py",), ("-m", "examples.norm_lab")),),
     "M3": (

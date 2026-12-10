@@ -1,11 +1,11 @@
 {
   "python": "3.14.4",
   "torch_cases": true,
-  "passed": 110,
+  "passed": 113,
   "cases": [
     {
       "case": "01",
-      "seconds": 0.32,
+      "seconds": 0.345,
       "command": [
         "python",
         "-m",
@@ -15,7 +15,7 @@
     },
     {
       "case": "02",
-      "seconds": 0.13,
+      "seconds": 0.134,
       "command": [
         "python",
         "-m",
@@ -26,7 +26,7 @@
     },
     {
       "case": "03",
-      "seconds": 0.134,
+      "seconds": 0.119,
       "command": [
         "python",
         "-m",
@@ -37,7 +37,7 @@
     },
     {
       "case": "04",
-      "seconds": 0.137,
+      "seconds": 0.124,
       "command": [
         "python",
         "-m",
@@ -48,7 +48,7 @@
     },
     {
       "case": "05",
-      "seconds": 0.121,
+      "seconds": 0.133,
       "command": [
         "python",
         "-m",
@@ -59,7 +59,7 @@
     },
     {
       "case": "06",
-      "seconds": 0.12,
+      "seconds": 0.119,
       "command": [
         "python",
         "-m",
@@ -81,7 +81,7 @@
     },
     {
       "case": "08",
-      "seconds": 0.122,
+      "seconds": 0.17,
       "command": [
         "python",
         "-m",
@@ -92,7 +92,7 @@
     },
     {
       "case": "09",
-      "seconds": 0.107,
+      "seconds": 0.129,
       "command": [
         "python",
         "-m",
@@ -103,7 +103,7 @@
     },
     {
       "case": "10",
-      "seconds": 0.099,
+      "seconds": 0.129,
       "command": [
         "python",
         "-m",
@@ -114,7 +114,7 @@
     },
     {
       "case": "11",
-      "seconds": 0.126,
+      "seconds": 0.122,
       "command": [
         "python",
         "-m",
@@ -125,7 +125,7 @@
     },
     {
       "case": "12",
-      "seconds": 0.151,
+      "seconds": 0.137,
       "command": [
         "python",
         "-m",
@@ -136,7 +136,7 @@
     },
     {
       "case": "13",
-      "seconds": 0.166,
+      "seconds": 0.187,
       "command": [
         "python",
         "-m",
@@ -147,7 +147,7 @@
     },
     {
       "case": "14",
-      "seconds": 0.14,
+      "seconds": 0.153,
       "command": [
         "python",
         "-m",
@@ -158,7 +158,7 @@
     },
     {
       "case": "15",
-      "seconds": 0.155,
+      "seconds": 0.17,
       "command": [
         "python",
         "-m",
@@ -169,7 +169,7 @@
     },
     {
       "case": "16",
-      "seconds": 0.159,
+      "seconds": 0.168,
       "command": [
         "python",
         "-m",
@@ -180,7 +180,7 @@
     },
     {
       "case": "17",
-      "seconds": 0.115,
+      "seconds": 0.13,
       "command": [
         "python",
         "-m",
@@ -191,7 +191,7 @@
     },
     {
       "case": "18",
-      "seconds": 0.15,
+      "seconds": 0.17,
       "command": [
         "python",
         "-m",
@@ -202,7 +202,7 @@
     },
     {
       "case": "19",
-      "seconds": 0.152,
+      "seconds": 0.167,
       "command": [
         "python",
         "-m",
@@ -213,7 +213,7 @@
     },
     {
       "case": "20",
-      "seconds": 0.163,
+      "seconds": 0.144,
       "command": [
         "python",
         "-m",
@@ -224,7 +224,7 @@
     },
     {
       "case": "21",
-      "seconds": 0.143,
+      "seconds": 0.14,
       "command": [
         "python",
         "-m",
@@ -235,7 +235,7 @@
     },
     {
       "case": "22",
-      "seconds": 0.126,
+      "seconds": 0.119,
       "command": [
         "python",
         "-m",
@@ -246,7 +246,7 @@
     },
     {
       "case": "23",
-      "seconds": 0.132,
+      "seconds": 0.117,
       "command": [
         "python",
         "-m",
@@ -257,7 +257,7 @@
     },
     {
       "case": "24",
-      "seconds": 0.136,
+      "seconds": 0.131,
       "command": [
         "python",
         "-m",
@@ -268,7 +268,7 @@
     },
     {
       "case": "25",
-      "seconds": 0.129,
+      "seconds": 0.13,
       "command": [
         "python",
         "-m",
@@ -279,7 +279,7 @@
     },
     {
       "case": "26",
-      "seconds": 0.121,
+      "seconds": 0.138,
       "command": [
         "python",
         "-m",
@@ -290,7 +290,7 @@
     },
     {
       "case": "27",
-      "seconds": 0.129,
+      "seconds": 0.135,
       "command": [
         "python",
         "-m",
@@ -301,7 +301,7 @@
     },
     {
       "case": "28",
-      "seconds": 0.119,
+      "seconds": 0.154,
       "command": [
         "python",
         "-m",
@@ -311,8 +311,33 @@
       "stdout": "(544, (2, 4, 8), 2.0904280137308087, {'token': (8, 4), 'position': (4, 4), 'block.0.norm1.gain': (4,), 'block.0.norm1.bias': (4,), 'block.0.q.weight': (4, 4), 'block.0.q.bias': (4,), 'block.0.k.weight': (4, 4), 'block.0.k.bias': (4,), 'block.0.v.weight': (4, 4), 'block.0.v.bias': (4,), 'block.0.out.weight': (4, 4), 'block.0.out.bias': (4,), 'block.0.norm2.gain': (4,), 'block.0.norm2.bias': (4,), 'block.0.up.weight': (4, 16), 'block.0.up.bias': (16,), 'block.0.down.weight': (16, 4), 'block.0.down.bias': (4,), 'block.1.norm1.gain': (4,), 'block.1.norm1.bias': (4,), 'block.1.q.weight': (4, 4), 'block.1.q.bias': (4,), 'block.1.k.weight': (4, 4), 'block.1.k.bias': (4,), 'block.1.v.weight': (4, 4), 'block.1.v.bias': (4,), 'block.1.out.weight': (4, 4), 'block.1.out.bias': (4,), 'block.1.norm2.gain': (4,), 'block.1.norm2.bias': (4,), 'block.1.up.weight': (4, 16), 'block.1.up.bias': (16,), 'block.1.down.weight': (16, 4), 'block.1.down.bias': (4,), 'final.gain': (4,), 'final.bias': (4,)})"
     },
     {
+      "case": "02-09.shared",
+      "seconds": 0.203,
+      "command": [
+        "python",
+        "-m",
+        "examples.shared_gpt_sample"
+      ],
+      "stdout": "{\n  \"tokens\": [\n    0,\n    1,\n    2,\n    1\n  ],\n  \"inputs\": [\n    [\n      0,\n      1,\n      2\n    ]\n  ],\n  \"targets\": [\n    [\n      1,\n      2,\n      1\n    ]\n  ],\n  \"embedding\": [\n    [\n      [\n        1.0,\n        0.0,\n        -1.0\n      ],\n      [\n        0.0,\n        1.0,\n        -1.0\n      ],\n      [\n        -1.0,\n        1.0,\n        0.0\n      ]\n    ]\n  ],\n  \"broadcast\": {\n    \"linear\": [\n      [\n        [\n          0.0,\n          -0.9999999999999999,\n          0.0\n        ],\n        [\n          0.0,\n          -0.9999999999999999,\n          0.9999999999999999\n        ],\n        [\n          0.0,\n          0.0,\n          0.9999999999999999\n        ]\n      ]\n    ],\n    \"channels\": [\n      [\n        [\n          1.0,\n          -0.9999999999999999,\n          -1.0\n        ],\n        [\n          1.0,\n          -0.9999999999999999,\n          -1.1102230246251565e-16\n        ],\n        [\n          1.0,\n          0.0,\n          -1.1102230246251565e-16\n        ]\n      ]\n    ],\n    \"positions\": [\n      [\n        [\n          1.0,\n          1.1102230246251565e-16,\n          1.0\n        ],\n        [\n          0.0,\n          -0.9999999999999999,\n          0.9999999999999999\n        ],\n        [\n          -1.0,\n          -1.0,\n          -1.1102230246251565e-16\n        ]\n      ]\n    ],\n    \"changed_elements\": 6\n  },\n  \"basis\": {\n    \"basis\": [\n      [\n        1.0,\n        1.0,\n        0.0\n      ],\n      [\n        0.0,\n        1.0,\n        0.0\n      ],\n      [\n        0.0,\n        0.0,\n        1.0\n      ]\n    ],\n    \"inverse\": [\n      [\n        1.0,\n        -1.0,\n        0.0\n      ],\n      [\n        0.0,\n        1.0,\n        0.0\n      ],\n      [\n        0.0,\n        0.0,\n        1.0\n      ]\n    ],\n    \"input\": [\n      [\n        [\n          0.9999999999999999,\n          -0.9999999999999999,\n          -0.9999999999999999\n        ],\n        [\n          0.0,\n          0.9999999999999999,\n          -0.9999999999999999\n        ],\n        [\n          -0.9999999999999999,\n          1.9999999999999998,\n          0.0\n        ]\n      ]\n    ],\n    \"weight\": [\n      [\n        2.0,\n        -2.0,\n        1.0\n      ],\n      [\n        1.0,\n        -1.0,\n        1.0\n      ],\n      [\n        1.0,\n        0.0,\n        0.0\n      ]\n    ],\n    \"bias\": [\n      1.0,\n      -1.0,\n      -1.0\n    ],\n    \"output\": [\n      [\n        [\n          1.0,\n          -2.0,\n          -1.0\n        ],\n        [\n          1.0,\n          -2.0,\n          -1.1102230246251565e-16\n        ],\n        [\n          1.0,\n          -1.0,\n          -1.1102230246251565e-16\n        ]\n      ]\n    ],\n    \"restored\": [\n      [\n        [\n          1.0,\n          -1.0,\n          -1.0\n        ],\n        [\n          1.0,\n          -1.0,\n          -1.1102230246251565e-16\n        ],\n        [\n          1.0,\n          0.0,\n          -1.1102230246251565e-16\n        ]\n      ]\n    ],\n    \"using_transpose\": [\n      [\n        [\n          2.0,\n          -1.0,\n          -1.1102230246251565e-16\n        ],\n        [\n          2.9999999999999996,\n          -1.0,\n          0.9999999999999998\n        ],\n        [\n          2.0,\n          0.0,\n          -1.1102230246251565e-16\n        ]\n      ]\n    ]\n  },\n  \"ffn\": {\n    \"gelu\": [\n      [\n        [\n          0.8411919906082768,\n          -0.15880800939172326,\n          -0.1588080093917233\n        ],\n        [\n          0.8411919906082768,\n          -0.15880800939172326,\n          -5.551115123125782e-17\n        ],\n        [\n          0.8411919906082768,\n          0.0,\n          -5.551115123125782e-17\n        ]\n      ]\n    ],\n    \"down_linear\": [\n      [\n        [\n          -1.1588080093917232,\n          1.0,\n          0.15880800939172326\n        ],\n        [\n          -1.0,\n          0.8411919906082768,\n          0.15880800939172326\n        ],\n        [\n          -0.8411919906082768,\n          0.8411919906082768,\n          0.0\n        ]\n      ]\n    ],\n    \"output\": [\n      [\n        [\n          -0.15880800939172324,\n          0.0,\n          0.15880800939172326\n        ],\n        [\n          0.0,\n          -0.15880800939172324,\n          0.15880800939172326\n        ],\n        [\n          0.15880800939172324,\n          -0.15880800939172324,\n          0.0\n        ]\n      ]\n    ],\n    \"residual\": [\n      [\n        [\n          0.8411919906082767,\n          0.0,\n          -0.8411919906082767\n        ],\n        [\n          0.0,\n          0.8411919906082767,\n          -0.8411919906082767\n        ],\n        [\n          -0.8411919906082767,\n          0.8411919906082767,\n          0.0\n        ]\n      ]\n    ],\n    \"sigmoid_inputs\": [\n      -1000.0,\n      -1.0,\n      0.0,\n      1.0,\n      1000.0\n    ],\n    \"sigmoid\": [\n      0.0,\n      0.2689414213699951,\n      0.5,\n      0.7310585786300049,\n      1.0\n    ]\n  },\n  \"sequence\": {\n    \"logits\": [\n      [\n        [\n          1.3862943611198906,\n          0.6931471805599453,\n          -0.6931471805599453\n        ],\n        [\n          0.6931471805599453,\n          1.3862943611198906,\n          0.6931471805599453\n        ],\n        [\n          -0.6931471805599453,\n          0.6931471805599453,\n          1.3862943611198906\n        ]\n      ]\n    ],\n    \"rows\": [\n      [\n        [\n          0.6153846153846154,\n          0.3076923076923077,\n          0.07692307692307694\n        ],\n        [\n          0.25,\n          0.5,\n          0.25\n        ],\n        [\n          0.07692307692307694,\n          0.3076923076923077,\n          0.6153846153846154\n        ]\n      ]\n    ],\n    \"selected\": [\n      [\n        0.3076923076923077,\n        0.25,\n        0.3076923076923077\n      ]\n    ],\n    \"log_selected\": [\n      [\n        -1.1786549963416462,\n        -1.3862943611198906,\n        -1.1786549963416462\n      ]\n    ],\n    \"probability\": 0.02366863905325444,\n    \"log_probability\": -3.7436043538031827,\n    \"mean_nll\": 1.2478681179343942\n  }\n}"
+    },
+    {
+      "case": "02-09.replaced",
+      "seconds": 0.193,
+      "command": [
+        "python",
+        "-m",
+        "examples.shared_gpt_sample",
+        "--tokens",
+        "0",
+        "2",
+        "1",
+        "2"
+      ],
+      "stdout": "{\n  \"tokens\": [\n    0,\n    2,\n    1,\n    2\n  ],\n  \"inputs\": [\n    [\n      0,\n      2,\n      1\n    ]\n  ],\n  \"targets\": [\n    [\n      2,\n      1,\n      2\n    ]\n  ],\n  \"embedding\": [\n    [\n      [\n        1.0,\n        0.0,\n        -1.0\n      ],\n      [\n        -1.0,\n        1.0,\n        0.0\n      ],\n      [\n        0.0,\n        1.0,\n        -1.0\n      ]\n    ]\n  ],\n  \"broadcast\": {\n    \"linear\": [\n      [\n        [\n          0.0,\n          -0.9999999999999999,\n          0.0\n        ],\n        [\n          0.0,\n          0.0,\n          0.9999999999999999\n        ],\n        [\n          0.0,\n          -0.9999999999999999,\n          0.9999999999999999\n        ]\n      ]\n    ],\n    \"channels\": [\n      [\n        [\n          1.0,\n          -0.9999999999999999,\n          -1.0\n        ],\n        [\n          1.0,\n          0.0,\n          -1.1102230246251565e-16\n        ],\n        [\n          1.0,\n          -0.9999999999999999,\n          -1.1102230246251565e-16\n        ]\n      ]\n    ],\n    \"positions\": [\n      [\n        [\n          1.0,\n          1.1102230246251565e-16,\n          1.0\n        ],\n        [\n          0.0,\n          0.0,\n          0.9999999999999999\n        ],\n        [\n          -1.0,\n          -2.0,\n          -1.1102230246251565e-16\n        ]\n      ]\n    ],\n    \"changed_elements\": 6\n  },\n  \"basis\": {\n    \"basis\": [\n      [\n        1.0,\n        1.0,\n        0.0\n      ],\n      [\n        0.0,\n        1.0,\n        0.0\n      ],\n      [\n        0.0,\n        0.0,\n        1.0\n      ]\n    ],\n    \"inverse\": [\n      [\n        1.0,\n        -1.0,\n        0.0\n      ],\n      [\n        0.0,\n        1.0,\n        0.0\n      ],\n      [\n        0.0,\n        0.0,\n        1.0\n      ]\n    ],\n    \"input\": [\n      [\n        [\n          0.9999999999999999,\n          -0.9999999999999999,\n          -0.9999999999999999\n        ],\n        [\n          -0.9999999999999999,\n          1.9999999999999998,\n          0.0\n        ],\n        [\n          0.0,\n          0.9999999999999999,\n          -0.9999999999999999\n        ]\n      ]\n    ],\n    \"weight\": [\n      [\n        2.0,\n        -2.0,\n        1.0\n      ],\n      [\n        1.0,\n        -1.0,\n        1.0\n      ],\n      [\n        1.0,\n        0.0,\n        0.0\n      ]\n    ],\n    \"bias\": [\n      1.0,\n      -1.0,\n      -1.0\n    ],\n    \"output\": [\n      [\n        [\n          1.0,\n          -2.0,\n          -1.0\n        ],\n        [\n          1.0,\n          -1.0,\n          -1.1102230246251565e-16\n        ],\n        [\n          1.0,\n          -2.0,\n          -1.1102230246251565e-16\n        ]\n      ]\n    ],\n    \"restored\": [\n      [\n        [\n          1.0,\n          -1.0,\n          -1.0\n        ],\n        [\n          1.0,\n          0.0,\n          -1.1102230246251565e-16\n        ],\n        [\n          1.0,\n          -1.0,\n          -1.1102230246251565e-16\n        ]\n      ]\n    ],\n    \"using_transpose\": [\n      [\n        [\n          2.0,\n          -1.0,\n          -1.1102230246251565e-16\n        ],\n        [\n          2.0,\n          0.0,\n          -1.1102230246251565e-16\n        ],\n        [\n          2.9999999999999996,\n          -1.0,\n          0.9999999999999998\n        ]\n      ]\n    ]\n  },\n  \"ffn\": {\n    \"gelu\": [\n      [\n        [\n          0.8411919906082768,\n          -0.15880800939172326,\n          -0.1588080093917233\n        ],\n        [\n          0.8411919906082768,\n          0.0,\n          -5.551115123125782e-17\n        ],\n        [\n          0.8411919906082768,\n          -0.15880800939172326,\n          -5.551115123125782e-17\n        ]\n      ]\n    ],\n    \"down_linear\": [\n      [\n        [\n          -1.1588080093917232,\n          1.0,\n          0.15880800939172326\n        ],\n        [\n          -0.8411919906082768,\n          0.8411919906082768,\n          0.0\n        ],\n        [\n          -1.0,\n          0.8411919906082768,\n          0.15880800939172326\n        ]\n      ]\n    ],\n    \"output\": [\n      [\n        [\n          -0.15880800939172324,\n          0.0,\n          0.15880800939172326\n        ],\n        [\n          0.15880800939172324,\n          -0.15880800939172324,\n          0.0\n        ],\n        [\n          0.0,\n          -0.15880800939172324,\n          0.15880800939172326\n        ]\n      ]\n    ],\n    \"residual\": [\n      [\n        [\n          0.8411919906082767,\n          0.0,\n          -0.8411919906082767\n        ],\n        [\n          -0.8411919906082767,\n          0.8411919906082767,\n          0.0\n        ],\n        [\n          0.0,\n          0.8411919906082767,\n          -0.8411919906082767\n        ]\n      ]\n    ],\n    \"sigmoid_inputs\": [\n      -1000.0,\n      -1.0,\n      0.0,\n      1.0,\n      1000.0\n    ],\n    \"sigmoid\": [\n      0.0,\n      0.2689414213699951,\n      0.5,\n      0.7310585786300049,\n      1.0\n    ]\n  },\n  \"sequence\": {\n    \"logits\": [\n      [\n        [\n          1.3862943611198906,\n          0.6931471805599453,\n          -0.6931471805599453\n        ],\n        [\n          -0.6931471805599453,\n          0.6931471805599453,\n          1.3862943611198906\n        ],\n        [\n          0.6931471805599453,\n          1.3862943611198906,\n          0.6931471805599453\n        ]\n      ]\n    ],\n    \"rows\": [\n      [\n        [\n          0.6153846153846154,\n          0.3076923076923077,\n          0.07692307692307694\n        ],\n        [\n          0.07692307692307694,\n          0.3076923076923077,\n          0.6153846153846154\n        ],\n        [\n          0.25,\n          0.5,\n          0.25\n        ]\n      ]\n    ],\n    \"selected\": [\n      [\n        0.07692307692307694,\n        0.3076923076923077,\n        0.25\n      ]\n    ],\n    \"log_selected\": [\n      [\n        -2.5649493574615363,\n        -1.1786549963416462,\n        -1.3862943611198906\n      ]\n    ],\n    \"probability\": 0.005917159763313611,\n    \"log_probability\": -5.1298987149230735,\n    \"mean_nll\": 1.7099662383076912\n  }\n}"
+    },
+    {
       "case": "07.worked",
-      "seconds": 0.113,
+      "seconds": 0.127,
       "command": [
         "python",
         "-m",
@@ -323,7 +348,7 @@
     },
     {
       "case": "08.worked",
-      "seconds": 0.1,
+      "seconds": 0.134,
       "command": [
         "python",
         "-m",
@@ -334,7 +359,7 @@
     },
     {
       "case": "15.worked",
-      "seconds": 0.1,
+      "seconds": 0.144,
       "command": [
         "python",
         "-m",
@@ -345,7 +370,7 @@
     },
     {
       "case": "10.masked_loss",
-      "seconds": 0.124,
+      "seconds": 0.131,
       "command": [
         "python",
         "-m",
@@ -355,7 +380,7 @@
     },
     {
       "case": "11.learning_step",
-      "seconds": 0.188,
+      "seconds": 0.193,
       "command": [
         "python",
         "-m",
@@ -365,7 +390,7 @@
     },
     {
       "case": "14.step_size",
-      "seconds": 0.168,
+      "seconds": 0.221,
       "command": [
         "python",
         "-m",
@@ -377,7 +402,7 @@
     },
     {
       "case": "16.normalization",
-      "seconds": 0.139,
+      "seconds": 0.157,
       "command": [
         "python",
         "-m",
@@ -387,7 +412,7 @@
     },
     {
       "case": "17.overlap",
-      "seconds": 0.173,
+      "seconds": 0.193,
       "command": [
         "python",
         "-m",
@@ -403,7 +428,7 @@
     },
     {
       "case": "17.merge_rank",
-      "seconds": 0.176,
+      "seconds": 0.311,
       "command": [
         "python",
         "-m",
@@ -423,7 +448,7 @@
     },
     {
       "case": "18.split_bytes",
-      "seconds": 0.254,
+      "seconds": 0.211,
       "command": [
         "python",
         "-m",
@@ -435,7 +460,7 @@
     },
     {
       "case": "18.embedding",
-      "seconds": 0.168,
+      "seconds": 0.236,
       "command": [
         "python",
         "-m",
@@ -445,7 +470,7 @@
     },
     {
       "case": "19.context",
-      "seconds": 0.175,
+      "seconds": 0.249,
       "command": [
         "python",
         "-m",
@@ -457,7 +482,7 @@
     },
     {
       "case": "20.unseen",
-      "seconds": 0.219,
+      "seconds": 0.321,
       "command": [
         "python",
         "-m",
@@ -483,7 +508,7 @@
     },
     {
       "case": "21.positions",
-      "seconds": 0.211,
+      "seconds": 0.349,
       "command": [
         "python",
         "-m",
@@ -493,7 +518,7 @@
     },
     {
       "case": "22.retrieval",
-      "seconds": 0.15,
+      "seconds": 0.157,
       "command": [
         "python",
         "-m",
@@ -503,7 +528,7 @@
     },
     {
       "case": "22.uniform",
-      "seconds": 0.139,
+      "seconds": 0.177,
       "command": [
         "python",
         "-m",
@@ -515,7 +540,7 @@
     },
     {
       "case": "23.worked",
-      "seconds": 0.166,
+      "seconds": 0.171,
       "command": [
         "python",
         "-m",
@@ -526,7 +551,7 @@
     },
     {
       "case": "24.worked",
-      "seconds": 0.146,
+      "seconds": 0.161,
       "command": [
         "python",
         "-m",
@@ -537,7 +562,7 @@
     },
     {
       "case": "25.worked",
-      "seconds": 0.157,
+      "seconds": 0.174,
       "command": [
         "python",
         "-m",
@@ -548,7 +573,7 @@
     },
     {
       "case": "26.worked",
-      "seconds": 0.132,
+      "seconds": 0.164,
       "command": [
         "python",
         "-m",
@@ -559,7 +584,7 @@
     },
     {
       "case": "27.worked",
-      "seconds": 0.198,
+      "seconds": 0.342,
       "command": [
         "python",
         "-m",
@@ -570,7 +595,7 @@
     },
     {
       "case": "28.worked",
-      "seconds": 0.129,
+      "seconds": 0.253,
       "command": [
         "python",
         "-m",
@@ -581,7 +606,7 @@
     },
     {
       "case": "28.two_positions",
-      "seconds": 0.156,
+      "seconds": 0.241,
       "command": [
         "python",
         "-m",
@@ -591,7 +616,7 @@
     },
     {
       "case": "29",
-      "seconds": 0.134,
+      "seconds": 0.148,
       "command": [
         "python",
         "-m",
@@ -602,7 +627,7 @@
     },
     {
       "case": "31",
-      "seconds": 0.12,
+      "seconds": 0.145,
       "command": [
         "python",
         "-m",
@@ -613,7 +638,7 @@
     },
     {
       "case": "32",
-      "seconds": 0.124,
+      "seconds": 0.211,
       "command": [
         "python",
         "-m",
@@ -624,7 +649,7 @@
     },
     {
       "case": "32.heldout",
-      "seconds": 0.599,
+      "seconds": 0.94,
       "command": [
         "python",
         "-m",
@@ -634,7 +659,7 @@
     },
     {
       "case": "29.worked",
-      "seconds": 0.147,
+      "seconds": 0.271,
       "command": [
         "python",
         "-m",
@@ -645,7 +670,7 @@
     },
     {
       "case": "30.worked",
-      "seconds": 1.429,
+      "seconds": 1.998,
       "command": [
         "python",
         "-m",
@@ -656,7 +681,7 @@
     },
     {
       "case": "30.fit",
-      "seconds": 0.427,
+      "seconds": 0.526,
       "command": [
         "python",
         "-m",
@@ -665,7 +690,7 @@
         "--config",
         "configs/quick.json",
         "--checkpoint",
-        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz",
+        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz",
         "--steps",
         "60"
       ],
@@ -673,7 +698,7 @@
     },
     {
       "case": "30.resume",
-      "seconds": 0.426,
+      "seconds": 0.519,
       "command": [
         "python",
         "-m",
@@ -682,21 +707,21 @@
         "--config",
         "configs/quick.json",
         "--checkpoint",
-        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz",
+        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz",
         "--resume"
       ],
       "stdout": "{\"step\": 60, \"validation_nll\": 2.891880959370182, \"validation_ppl\": 18.02718613605048, \"parameters\": 7776, \"validation_tokens\": 1152}\n{\"step\": 90, \"train_batch_nll\": 2.0114725593109397, \"gradient_norm\": 1.8921376796584934}\n{\"step\": 90, \"validation_nll\": 2.0881497625725363, \"validation_ppl\": 8.069969982001608, \"parameters\": 7776, \"validation_tokens\": 1152}\n{\"step\": 120, \"train_batch_nll\": 1.6696332095410824, \"gradient_norm\": 1.3675897860787096}\n{\"step\": 120, \"validation_nll\": 1.530466890317098, \"validation_ppl\": 4.620333507769363, \"parameters\": 7776, \"validation_tokens\": 1152}"
     },
     {
       "case": "30.generate",
-      "seconds": 0.179,
+      "seconds": 0.167,
       "command": [
         "python",
         "-m",
         "src.numpy_gpt.train",
         "generate",
         "--checkpoint",
-        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz",
+        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz",
         "--prompt",
         "今早我",
         "--top-k",
@@ -707,7 +732,7 @@
     },
     {
       "case": "33",
-      "seconds": 2.356,
+      "seconds": 2.501,
       "command": [
         "python",
         "-m",
@@ -717,7 +742,7 @@
     },
     {
       "case": "33.epsilon",
-      "seconds": 1.62,
+      "seconds": 1.934,
       "command": [
         "python",
         "-m",
@@ -727,7 +752,7 @@
     },
     {
       "case": "33.cpu_runtime",
-      "seconds": 5.426,
+      "seconds": 6.506,
       "command": [
         "python",
         "-m",
@@ -738,7 +763,7 @@
     },
     {
       "case": "34.fit",
-      "seconds": 15.101,
+      "seconds": 15.261,
       "command": [
         "python",
         "-m",
@@ -747,21 +772,21 @@
         "--config",
         "configs/larger.json",
         "--checkpoint",
-        "/tmp/gpt-book-replay-l3mpbijf/cpu.pt",
+        "/tmp/gpt-book-replay-6f53fo0u/cpu.pt",
         "--sdpa"
       ],
       "stdout": "{\"step\": 0, \"validation_nll\": 4.823092937469482, \"validation_ppl\": 124.34910060706811, \"parameters\": 825600, \"validation_tokens\": 1024}\n{\"step\": 50, \"train_batch_nll\": 0.5195045471191406, \"gradient_norm\": 0.7683634161949158}\n{\"step\": 50, \"validation_nll\": 0.528267502784729, \"validation_ppl\": 1.6959914613653642, \"parameters\": 825600, \"validation_tokens\": 1024}\n{\"step\": 100, \"train_batch_nll\": 0.1305125206708908, \"gradient_norm\": 0.21461544930934906}\n{\"step\": 100, \"validation_nll\": 0.1693153828382492, \"validation_ppl\": 1.1844936489904476, \"parameters\": 825600, \"validation_tokens\": 1024}\n{\"step\": 150, \"train_batch_nll\": 0.12004314363002777, \"gradient_norm\": 0.22296881675720215}\n{\"step\": 150, \"validation_nll\": 0.13034414499998093, \"validation_ppl\": 1.1392203728653307, \"parameters\": 825600, \"validation_tokens\": 1024}"
     },
     {
       "case": "34.generate",
-      "seconds": 1.785,
+      "seconds": 2.277,
       "command": [
         "python",
         "-m",
         "src.torch_gpt.train",
         "generate",
         "--checkpoint",
-        "/tmp/gpt-book-replay-l3mpbijf/cpu.pt",
+        "/tmp/gpt-book-replay-6f53fo0u/cpu.pt",
         "--prompt",
         "今早我",
         "--top-k",
@@ -771,95 +796,95 @@
     },
     {
       "case": "34.resume_compare",
-      "seconds": 31.505,
+      "seconds": 33.8,
       "command": [
         "python",
         "-m",
         "examples.torch_resume_lab"
       ],
-      "stdout": "{\n  \"split_step\": 150,\n  \"final_step\": 180,\n  \"training_targets_per_update\": 512,\n  \"checkpoint_validation\": {\n    \"step\": 150,\n    \"validation_nll\": 0.13034414499998093,\n    \"validation_ppl\": 1.1392203728653307,\n    \"parameters\": 825600,\n    \"validation_tokens\": 1024\n  },\n  \"first_resume_log\": {\n    \"step\": 150,\n    \"validation_nll\": 0.13034414499998093,\n    \"validation_ppl\": 1.1392203728653307,\n    \"parameters\": 825600,\n    \"validation_tokens\": 1024\n  },\n  \"next_training_window_indices\": [\n    759,\n    959,\n    910,\n    165\n  ],\n  \"continuous_log\": [\n    {\n      \"step\": 0,\n      \"validation_nll\": 4.823092937469482,\n      \"validation_ppl\": 124.34910060706811,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 50,\n      \"train_batch_nll\": 0.5195045471191406,\n      \"gradient_norm\": 0.7683634161949158\n    },\n    {\n      \"step\": 50,\n      \"validation_nll\": 0.528267502784729,\n      \"validation_ppl\": 1.6959914613653642,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 100,\n      \"train_batch_nll\": 0.1305125206708908,\n      \"gradient_norm\": 0.21461544930934906\n    },\n    {\n      \"step\": 100,\n      \"validation_nll\": 0.1693153828382492,\n      \"validation_ppl\": 1.1844936489904476,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 150,\n      \"train_batch_nll\": 0.12004314363002777,\n      \"gradient_norm\": 0.22296881675720215\n    },\n    {\n      \"step\": 150,\n      \"validation_nll\": 0.13034414499998093,\n      \"validation_ppl\": 1.1392203728653307,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 180,\n      \"train_batch_nll\": 0.0942910686135292,\n      \"gradient_norm\": 0.18053409457206726\n    },\n    {\n      \"step\": 180,\n      \"validation_nll\": 0.1217413879930973,\n      \"validation_ppl\": 1.1294619715805674,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    }\n  ],\n  \"resumed_log\": [\n    {\n      \"step\": 150,\n      \"validation_nll\": 0.13034414499998093,\n      \"validation_ppl\": 1.1392203728653307,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 180,\n      \"train_batch_nll\": 0.0942910686135292,\n      \"gradient_norm\": 0.18053409457206726\n    },\n    {\n      \"step\": 180,\n      \"validation_nll\": 0.1217413879930973,\n      \"validation_ppl\": 1.1294619715805674,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    }\n  ],\n  \"same_state\": [\n    \"settings\",\n    \"step\",\n    \"parameters\",\n    \"optimizer\",\n    \"rng\",\n    \"tokenizer\"\n  ],\n  \"optimizer_steps\": [\n    180\n  ],\n  \"settings\": {\n    \"shape\": {\n      \"vocab\": 124,\n      \"context\": 128,\n      \"channels\": 128,\n      \"heads\": 4,\n      \"hidden\": 512,\n      \"layers\": 4\n    },\n    \"fingerprint\": \"65d85148af501de3f922b64c14803e3d527a9decec479932774eece4b2931d84\",\n    \"batch_size\": 4,\n    \"lr\": 0.001,\n    \"dtype\": \"torch.float32\",\n    \"sdpa\": true,\n    \"format\": 1\n  },\n  \"seconds\": {\n    \"continuous\": 13.335429240993108,\n    \"before_resume\": 11.869956120994175,\n    \"resume\": 2.323678656000993\n  },\n  \"prompt\": \"今早我\",\n  \"generation\": \"今早我走到街角，看见了冬雪。我在纸上写下地点和天气，给\"\n}"
+      "stdout": "{\n  \"split_step\": 150,\n  \"final_step\": 180,\n  \"training_targets_per_update\": 512,\n  \"checkpoint_validation\": {\n    \"step\": 150,\n    \"validation_nll\": 0.13034414499998093,\n    \"validation_ppl\": 1.1392203728653307,\n    \"parameters\": 825600,\n    \"validation_tokens\": 1024\n  },\n  \"first_resume_log\": {\n    \"step\": 150,\n    \"validation_nll\": 0.13034414499998093,\n    \"validation_ppl\": 1.1392203728653307,\n    \"parameters\": 825600,\n    \"validation_tokens\": 1024\n  },\n  \"next_training_window_indices\": [\n    759,\n    959,\n    910,\n    165\n  ],\n  \"continuous_log\": [\n    {\n      \"step\": 0,\n      \"validation_nll\": 4.823092937469482,\n      \"validation_ppl\": 124.34910060706811,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 50,\n      \"train_batch_nll\": 0.5195045471191406,\n      \"gradient_norm\": 0.7683634161949158\n    },\n    {\n      \"step\": 50,\n      \"validation_nll\": 0.528267502784729,\n      \"validation_ppl\": 1.6959914613653642,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 100,\n      \"train_batch_nll\": 0.1305125206708908,\n      \"gradient_norm\": 0.21461544930934906\n    },\n    {\n      \"step\": 100,\n      \"validation_nll\": 0.1693153828382492,\n      \"validation_ppl\": 1.1844936489904476,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 150,\n      \"train_batch_nll\": 0.12004314363002777,\n      \"gradient_norm\": 0.22296881675720215\n    },\n    {\n      \"step\": 150,\n      \"validation_nll\": 0.13034414499998093,\n      \"validation_ppl\": 1.1392203728653307,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 180,\n      \"train_batch_nll\": 0.0942910686135292,\n      \"gradient_norm\": 0.18053409457206726\n    },\n    {\n      \"step\": 180,\n      \"validation_nll\": 0.1217413879930973,\n      \"validation_ppl\": 1.1294619715805674,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    }\n  ],\n  \"resumed_log\": [\n    {\n      \"step\": 150,\n      \"validation_nll\": 0.13034414499998093,\n      \"validation_ppl\": 1.1392203728653307,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 180,\n      \"train_batch_nll\": 0.0942910686135292,\n      \"gradient_norm\": 0.18053409457206726\n    },\n    {\n      \"step\": 180,\n      \"validation_nll\": 0.1217413879930973,\n      \"validation_ppl\": 1.1294619715805674,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    }\n  ],\n  \"same_state\": [\n    \"settings\",\n    \"step\",\n    \"parameters\",\n    \"optimizer\",\n    \"rng\",\n    \"tokenizer\"\n  ],\n  \"optimizer_steps\": [\n    180\n  ],\n  \"settings\": {\n    \"shape\": {\n      \"vocab\": 124,\n      \"context\": 128,\n      \"channels\": 128,\n      \"heads\": 4,\n      \"hidden\": 512,\n      \"layers\": 4\n    },\n    \"fingerprint\": \"65d85148af501de3f922b64c14803e3d527a9decec479932774eece4b2931d84\",\n    \"batch_size\": 4,\n    \"lr\": 0.001,\n    \"dtype\": \"torch.float32\",\n    \"sdpa\": true,\n    \"format\": 1\n  },\n  \"seconds\": {\n    \"continuous\": 14.560020789009286,\n    \"before_resume\": 11.539330303989118,\n    \"resume\": 2.54770831100177\n  },\n  \"prompt\": \"今早我\",\n  \"generation\": \"今早我走到街角，看见了冬雪。我在纸上写下地点和天气，给\"\n}"
     },
     {
       "case": "35",
-      "seconds": 0.162,
+      "seconds": 0.15,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "35",
         "--checkpoint",
-        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz"
+        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz"
       ],
       "stdout": "{\n  \"cache_bytes\": 1024,\n  \"logits_max_abs\": 1.3877787807814457e-17\n}"
     },
     {
       "case": "36",
-      "seconds": 0.186,
+      "seconds": 0.147,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "36",
         "--checkpoint",
-        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz"
+        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz"
       ],
       "stdout": "{\n  \"block_shape\": [\n    1,\n    2,\n    4\n  ],\n  \"block_input_gradient_finite\": true,\n  \"moe\": [\n    [\n      [\n        2.0,\n        0.0\n      ]\n    ]\n  ],\n  \"router_auxiliary\": 1.7615941559557646,\n  \"load\": [\n    1.0,\n    0.0\n  ]\n}"
     },
     {
       "case": "37",
-      "seconds": 0.297,
+      "seconds": 0.258,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "37",
         "--checkpoint",
-        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz"
+        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz"
       ],
       "stdout": "{\n  \"attention\": [\n    1.5105430578904047,\n    1.519097323241473\n  ],\n  \"online_error\": 2.220446049250313e-16,\n  \"quantization_error\": 0.0015748031496062853,\n  \"decode_frequency\": [\n    0.5926,\n    0.3086,\n    0.0988\n  ],\n  \"forward_flops_config_larger\": 955777024\n}"
     },
     {
       "case": "38",
-      "seconds": 0.198,
+      "seconds": 0.147,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "38",
         "--checkpoint",
-        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz"
+        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz"
       ],
       "stdout": "{\n  \"answers\": [\n    1,\n    0\n  ],\n  \"probability_of_correct\": [\n    0.9878618408739785,\n    0.9896121743736312\n  ],\n  \"dpo_zero_margin\": 0.6931471805599453,\n  \"dpo_policy_log_odds_1\": 0.6443966600735709\n}"
     },
     {
       "case": "39",
-      "seconds": 0.267,
+      "seconds": 0.249,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "39",
         "--checkpoint",
-        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz"
+        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz"
       ],
       "stdout": "{\n  \"probe_accuracy\": 0.875,\n  \"probe_validation_count\": 8,\n  \"candidate\": \"春\",\n  \"original\": 0.00461917578441873,\n  \"other_context\": 0.004870654194638197,\n  \"ablation\": 0.0051338348598699984,\n  \"attention_row\": [\n    0.14621923700079117,\n    0.129789734273381,\n    0.07366986252126098,\n    0.014352334172815133,\n    0.10975292979413492,\n    0.014212973676080943,\n    0.06370329498068651,\n    0.09106050897005238,\n    0.007523542396894128,\n    0.05448801598366693,\n    0.10804626157152464,\n    0.18718130465871113\n  ],\n  \"attention_tokens\": [\n    \"BOS\",\n    \"今\",\n    \"早\",\n    \"我\",\n    \"走\",\n    \"到\",\n    \"山\",\n    \"间\",\n    \"，\",\n    \"看\",\n    \"见\",\n    \"了\"\n  ]\n}"
     },
     {
       "case": "40",
-      "seconds": 0.421,
+      "seconds": 0.396,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "40",
         "--checkpoint",
-        "/tmp/gpt-book-replay-l3mpbijf/cpu.npz"
+        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz"
       ],
       "stdout": "{\n  \"logits_shape\": [\n    2,\n    4,\n    8\n  ],\n  \"loss_before\": 2.0904280137308087,\n  \"loss_after\": 0.015276009744665926,\n  \"generated\": \"春夏秋冬春夏秋冬\",\n  \"cache_bytes\": 1024,\n  \"logits_max_abs\": 1.3877787807814457e-17\n}"
     },
     {
       "case": "39.controls",
-      "seconds": 0.877,
+      "seconds": 0.933,
       "command": [
         "python",
         "-m",
@@ -869,7 +894,7 @@
     },
     {
       "case": "38.objectives",
-      "seconds": 0.132,
+      "seconds": 0.126,
       "command": [
         "python",
         "-m",
@@ -879,7 +904,7 @@
     },
     {
       "case": "40.context",
-      "seconds": 0.715,
+      "seconds": 0.742,
       "command": [
         "python",
         "-m",
@@ -889,7 +914,7 @@
     },
     {
       "case": "40.two_positions_partial",
-      "seconds": 0.196,
+      "seconds": 0.201,
       "command": [
         "python",
         "-m",
@@ -901,7 +926,7 @@
     },
     {
       "case": "40.renamed",
-      "seconds": 0.743,
+      "seconds": 0.894,
       "command": [
         "python",
         "-m",
@@ -915,27 +940,27 @@
     },
     {
       "case": "35.latency",
-      "seconds": 0.576,
+      "seconds": 0.585,
       "command": [
         "python",
         "-m",
         "examples.benchmark"
       ],
-      "stdout": "{\n  \"recompute\": {\n    \"median_prefill_ms\": 1.1300289988867007,\n    \"median_decode_ms\": 1.259500000742264,\n    \"p95_decode_ms\": 1.456109904393088\n  },\n  \"cache\": {\n    \"median_prefill_ms\": 1.0763219906948507,\n    \"median_decode_ms\": 0.9119309979723766,\n    \"p95_decode_ms\": 1.040545798605308\n  }\n}"
+      "stdout": "{\n  \"recompute\": {\n    \"median_prefill_ms\": 1.0876220039790496,\n    \"median_decode_ms\": 1.241178993950598,\n    \"p95_decode_ms\": 1.5184576419414941\n  },\n  \"cache\": {\n    \"median_prefill_ms\": 1.2307909928495064,\n    \"median_decode_ms\": 0.9749485034262761,\n    \"p95_decode_ms\": 1.2695250079559623\n  }\n}"
     },
     {
       "case": "35.long_context_smoke",
-      "seconds": 0.254,
+      "seconds": 0.363,
       "command": [
         "python",
         "-m",
         "examples.kv_benchmark"
       ],
-      "stdout": "{\n  \"config\": {\n    \"vocab\": 32,\n    \"context\": 35,\n    \"channels\": 32,\n    \"heads\": 4,\n    \"hidden\": 96,\n    \"layers\": 2\n  },\n  \"batch\": 1,\n  \"dtype\": \"float64\",\n  \"seed\": 42,\n  \"decode_tokens\": 3,\n  \"warmups\": 1,\n  \"repetitions\": 2,\n  \"platform\": \"Linux-7.0.0-48-generic-x86_64-with-glibc2.43\",\n  \"python\": \"3.14.4\",\n  \"numpy\": \"2.3.5\",\n  \"openblas_num_threads\": \"1\",\n  \"omp_num_threads\": \"1\",\n  \"trace_calibration\": {\n    \"array_bytes\": 1048576,\n    \"observed_bytes\": 1048672\n  },\n  \"cases\": [\n    {\n      \"prompt_tokens\": 16,\n      \"max_logit_error\": 1.6653345369377348e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.2327110000000001,\n            \"p95_ms\": 1.3133528,\n            \"p99_ms\": 1.32052096\n          },\n          \"decode\": {\n            \"p50_ms\": 1.1101255,\n            \"p95_ms\": 1.6586272499999999,\n            \"p99_ms\": 1.7199950499999999\n          },\n          \"prefill_samples_ms\": [\n            1.143109,\n            1.322313\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.1108,\n              1.428498,\n              1.735337\n            ],\n            [\n              1.087436,\n              1.095038,\n              1.109451\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 102958,\n            \"decode_start_bytes\": 4022,\n            \"decode_peak_bytes\": 124177,\n            \"request_peak_bytes\": 124177,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.133175,\n            \"p95_ms\": 1.1665398,\n            \"p99_ms\": 1.16950556\n          },\n          \"decode\": {\n            \"p50_ms\": 0.8563305,\n            \"p95_ms\": 0.874298,\n            \"p99_ms\": 0.8746036\n          },\n          \"prefill_samples_ms\": [\n            1.170247,\n            1.096103\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.873152,\n              0.868057,\n              0.837422\n            ],\n            [\n              0.844604,\n              0.823866,\n              0.87468\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 100898,\n            \"decode_start_bytes\": 18890,\n            \"decode_peak_bytes\": 56943,\n            \"request_peak_bytes\": 100898,\n            \"prefill_kv_bytes\": 16384,\n            \"final_kv_bytes\": 19456,\n            \"transition_kv_lower_bound_bytes\": 37888\n          }\n        }\n      }\n    },\n    {\n      \"prompt_tokens\": 32,\n      \"max_logit_error\": 1.1102230246251565e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.4250235,\n            \"p95_ms\": 1.4825753499999998,\n            \"p99_ms\": 1.48769107\n          },\n          \"decode\": {\n            \"p50_ms\": 1.4658924999999998,\n            \"p95_ms\": 1.722054,\n            \"p99_ms\": 1.7785819999999999\n          },\n          \"prefill_samples_ms\": [\n            1.361077,\n            1.48897\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.792714,\n              1.510074,\n              1.485736\n            ],\n            [\n              1.427437,\n              1.446049,\n              1.407695\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235109,\n            \"decode_start_bytes\": 1405,\n            \"decode_peak_bytes\": 274874,\n            \"request_peak_bytes\": 274874,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.3497795,\n            \"p95_ms\": 1.37639205,\n            \"p99_ms\": 1.3787576099999999\n          },\n          \"decode\": {\n            \"p50_ms\": 0.8576885,\n            \"p95_ms\": 0.93078275,\n            \"p99_ms\": 0.94603815\n          },\n          \"prefill_samples_ms\": [\n            1.379349,\n            1.32021\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.949852,\n              0.873575,\n              0.86118\n            ],\n            [\n              0.854197,\n              0.831831,\n              0.841401\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235381,\n            \"decode_start_bytes\": 35274,\n            \"decode_peak_bytes\": 90266,\n            \"request_peak_bytes\": 235381,\n            \"prefill_kv_bytes\": 32768,\n            \"final_kv_bytes\": 35840,\n            \"transition_kv_lower_bound_bytes\": 70656\n          }\n        }\n      }\n    }\n  ]\n}"
+      "stdout": "{\n  \"config\": {\n    \"vocab\": 32,\n    \"context\": 35,\n    \"channels\": 32,\n    \"heads\": 4,\n    \"hidden\": 96,\n    \"layers\": 2\n  },\n  \"batch\": 1,\n  \"dtype\": \"float64\",\n  \"seed\": 42,\n  \"decode_tokens\": 3,\n  \"warmups\": 1,\n  \"repetitions\": 2,\n  \"platform\": \"Linux-7.0.0-48-generic-x86_64-with-glibc2.43\",\n  \"python\": \"3.14.4\",\n  \"numpy\": \"2.3.5\",\n  \"openblas_num_threads\": \"1\",\n  \"omp_num_threads\": \"1\",\n  \"trace_calibration\": {\n    \"array_bytes\": 1048576,\n    \"observed_bytes\": 1048672\n  },\n  \"cases\": [\n    {\n      \"prompt_tokens\": 16,\n      \"max_logit_error\": 1.6653345369377348e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 2.0112045,\n            \"p95_ms\": 2.24534085,\n            \"p99_ms\": 2.26615297\n          },\n          \"decode\": {\n            \"p50_ms\": 2.109305,\n            \"p95_ms\": 2.18894075,\n            \"p99_ms\": 2.19297775\n          },\n          \"prefill_samples_ms\": [\n            2.271356,\n            1.751053\n          ],\n          \"decode_samples_ms\": [\n            [\n              2.139637,\n              2.193987,\n              1.922675\n            ],\n            [\n              2.078973,\n              2.173802,\n              2.077765\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 102958,\n            \"decode_start_bytes\": 3977,\n            \"decode_peak_bytes\": 124132,\n            \"request_peak_bytes\": 124132,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.969758,\n            \"p95_ms\": 2.0211308999999997,\n            \"p99_ms\": 2.02569738\n          },\n          \"decode\": {\n            \"p50_ms\": 1.608921,\n            \"p95_ms\": 1.6989627500000002,\n            \"p99_ms\": 1.7064181500000002\n          },\n          \"prefill_samples_ms\": [\n            1.912677,\n            2.026839\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.572118,\n              1.708282,\n              1.573719\n            ],\n            [\n              1.502135,\n              1.671005,\n              1.644123\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 100898,\n            \"decode_start_bytes\": 18890,\n            \"decode_peak_bytes\": 57078,\n            \"request_peak_bytes\": 100898,\n            \"prefill_kv_bytes\": 16384,\n            \"final_kv_bytes\": 19456,\n            \"transition_kv_lower_bound_bytes\": 37888\n          }\n        }\n      }\n    },\n    {\n      \"prompt_tokens\": 32,\n      \"max_logit_error\": 1.1102230246251565e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 2.4302435,\n            \"p95_ms\": 2.70275405,\n            \"p99_ms\": 2.72697721\n          },\n          \"decode\": {\n            \"p50_ms\": 2.2731755,\n            \"p95_ms\": 2.50572925,\n            \"p99_ms\": 2.50685145\n          },\n          \"prefill_samples_ms\": [\n            2.733033,\n            2.127454\n          ],\n          \"decode_samples_ms\": [\n            [\n              2.501521,\n              2.507132,\n              2.161654\n            ],\n            [\n              2.216846,\n              2.329505,\n              2.203393\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235064,\n            \"decode_start_bytes\": 1360,\n            \"decode_peak_bytes\": 275054,\n            \"request_peak_bytes\": 275054,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 2.407349,\n            \"p95_ms\": 2.6901605,\n            \"p99_ms\": 2.7152993\n          },\n          \"decode\": {\n            \"p50_ms\": 1.5446015,\n            \"p95_ms\": 1.73446775,\n            \"p99_ms\": 1.74402155\n          },\n          \"prefill_samples_ms\": [\n            2.721584,\n            2.093114\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.74641,\n              1.698641,\n              1.638928\n            ],\n            [\n              1.450275,\n              1.395029,\n              1.389454\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235381,\n            \"decode_start_bytes\": 35274,\n            \"decode_peak_bytes\": 90266,\n            \"request_peak_bytes\": 235381,\n            \"prefill_kv_bytes\": 32768,\n            \"final_kv_bytes\": 35840,\n            \"transition_kv_lower_bound_bytes\": 70656\n          }\n        }\n      }\n    }\n  ]\n}"
     },
     {
       "case": "M0-v1",
-      "seconds": 0.338,
+      "seconds": 0.592,
       "command": [
         "python",
         "-m",
@@ -945,7 +970,7 @@
     },
     {
       "case": "M0-v2",
-      "seconds": 0.155,
+      "seconds": 0.251,
       "command": [
         "python",
         "-m",
@@ -956,7 +981,7 @@
     },
     {
       "case": "M0-v3",
-      "seconds": 0.151,
+      "seconds": 0.186,
       "command": [
         "python",
         "-m",
@@ -965,8 +990,18 @@
       "stdout": "{\n  \"hand\": {\n    \"mean_nll\": 0.7324081924454063,\n    \"gradients\": [\n      [\n        [\n          0.05555555555555555,\n          -0.22222222222222224,\n          0.16666666666666666\n        ],\n        [\n          0.0,\n          0.0,\n          0.0\n        ]\n      ],\n      [\n        [\n          0.08333333333333333,\n          0.08333333333333333,\n          -0.16666666666666666\n        ],\n        [\n          0.05555555555555555,\n          -0.11111111111111112,\n          0.05555555555555555\n        ]\n      ]\n    ],\n    \"valid_counts\": [\n      1,\n      2\n    ],\n    \"batch_means\": [\n      1.0986122886681098,\n      0.5493061443340548\n    ],\n    \"unweighted_mean\": 0.8239592165010823\n  },\n  \"check\": {\n    \"shape\": [\n      2,\n      3,\n      5\n    ],\n    \"valid_count\": 3,\n    \"difference_error\": 1.1768183649785158e-11,\n    \"translation_error\": 3.552713678800501e-15,\n    \"max_row_gradient_sum\": 6.938893903907228e-17\n  }\n}"
     },
     {
+      "case": "M0-v4",
+      "seconds": 0.225,
+      "command": [
+        "python",
+        "-m",
+        "examples.shared_gpt_sample"
+      ],
+      "stdout": "{\n  \"tokens\": [\n    0,\n    1,\n    2,\n    1\n  ],\n  \"inputs\": [\n    [\n      0,\n      1,\n      2\n    ]\n  ],\n  \"targets\": [\n    [\n      1,\n      2,\n      1\n    ]\n  ],\n  \"embedding\": [\n    [\n      [\n        1.0,\n        0.0,\n        -1.0\n      ],\n      [\n        0.0,\n        1.0,\n        -1.0\n      ],\n      [\n        -1.0,\n        1.0,\n        0.0\n      ]\n    ]\n  ],\n  \"broadcast\": {\n    \"linear\": [\n      [\n        [\n          0.0,\n          -0.9999999999999999,\n          0.0\n        ],\n        [\n          0.0,\n          -0.9999999999999999,\n          0.9999999999999999\n        ],\n        [\n          0.0,\n          0.0,\n          0.9999999999999999\n        ]\n      ]\n    ],\n    \"channels\": [\n      [\n        [\n          1.0,\n          -0.9999999999999999,\n          -1.0\n        ],\n        [\n          1.0,\n          -0.9999999999999999,\n          -1.1102230246251565e-16\n        ],\n        [\n          1.0,\n          0.0,\n          -1.1102230246251565e-16\n        ]\n      ]\n    ],\n    \"positions\": [\n      [\n        [\n          1.0,\n          1.1102230246251565e-16,\n          1.0\n        ],\n        [\n          0.0,\n          -0.9999999999999999,\n          0.9999999999999999\n        ],\n        [\n          -1.0,\n          -1.0,\n          -1.1102230246251565e-16\n        ]\n      ]\n    ],\n    \"changed_elements\": 6\n  },\n  \"basis\": {\n    \"basis\": [\n      [\n        1.0,\n        1.0,\n        0.0\n      ],\n      [\n        0.0,\n        1.0,\n        0.0\n      ],\n      [\n        0.0,\n        0.0,\n        1.0\n      ]\n    ],\n    \"inverse\": [\n      [\n        1.0,\n        -1.0,\n        0.0\n      ],\n      [\n        0.0,\n        1.0,\n        0.0\n      ],\n      [\n        0.0,\n        0.0,\n        1.0\n      ]\n    ],\n    \"input\": [\n      [\n        [\n          0.9999999999999999,\n          -0.9999999999999999,\n          -0.9999999999999999\n        ],\n        [\n          0.0,\n          0.9999999999999999,\n          -0.9999999999999999\n        ],\n        [\n          -0.9999999999999999,\n          1.9999999999999998,\n          0.0\n        ]\n      ]\n    ],\n    \"weight\": [\n      [\n        2.0,\n        -2.0,\n        1.0\n      ],\n      [\n        1.0,\n        -1.0,\n        1.0\n      ],\n      [\n        1.0,\n        0.0,\n        0.0\n      ]\n    ],\n    \"bias\": [\n      1.0,\n      -1.0,\n      -1.0\n    ],\n    \"output\": [\n      [\n        [\n          1.0,\n          -2.0,\n          -1.0\n        ],\n        [\n          1.0,\n          -2.0,\n          -1.1102230246251565e-16\n        ],\n        [\n          1.0,\n          -1.0,\n          -1.1102230246251565e-16\n        ]\n      ]\n    ],\n    \"restored\": [\n      [\n        [\n          1.0,\n          -1.0,\n          -1.0\n        ],\n        [\n          1.0,\n          -1.0,\n          -1.1102230246251565e-16\n        ],\n        [\n          1.0,\n          0.0,\n          -1.1102230246251565e-16\n        ]\n      ]\n    ],\n    \"using_transpose\": [\n      [\n        [\n          2.0,\n          -1.0,\n          -1.1102230246251565e-16\n        ],\n        [\n          2.9999999999999996,\n          -1.0,\n          0.9999999999999998\n        ],\n        [\n          2.0,\n          0.0,\n          -1.1102230246251565e-16\n        ]\n      ]\n    ]\n  },\n  \"ffn\": {\n    \"gelu\": [\n      [\n        [\n          0.8411919906082768,\n          -0.15880800939172326,\n          -0.1588080093917233\n        ],\n        [\n          0.8411919906082768,\n          -0.15880800939172326,\n          -5.551115123125782e-17\n        ],\n        [\n          0.8411919906082768,\n          0.0,\n          -5.551115123125782e-17\n        ]\n      ]\n    ],\n    \"down_linear\": [\n      [\n        [\n          -1.1588080093917232,\n          1.0,\n          0.15880800939172326\n        ],\n        [\n          -1.0,\n          0.8411919906082768,\n          0.15880800939172326\n        ],\n        [\n          -0.8411919906082768,\n          0.8411919906082768,\n          0.0\n        ]\n      ]\n    ],\n    \"output\": [\n      [\n        [\n          -0.15880800939172324,\n          0.0,\n          0.15880800939172326\n        ],\n        [\n          0.0,\n          -0.15880800939172324,\n          0.15880800939172326\n        ],\n        [\n          0.15880800939172324,\n          -0.15880800939172324,\n          0.0\n        ]\n      ]\n    ],\n    \"residual\": [\n      [\n        [\n          0.8411919906082767,\n          0.0,\n          -0.8411919906082767\n        ],\n        [\n          0.0,\n          0.8411919906082767,\n          -0.8411919906082767\n        ],\n        [\n          -0.8411919906082767,\n          0.8411919906082767,\n          0.0\n        ]\n      ]\n    ],\n    \"sigmoid_inputs\": [\n      -1000.0,\n      -1.0,\n      0.0,\n      1.0,\n      1000.0\n    ],\n    \"sigmoid\": [\n      0.0,\n      0.2689414213699951,\n      0.5,\n      0.7310585786300049,\n      1.0\n    ]\n  },\n  \"sequence\": {\n    \"logits\": [\n      [\n        [\n          1.3862943611198906,\n          0.6931471805599453,\n          -0.6931471805599453\n        ],\n        [\n          0.6931471805599453,\n          1.3862943611198906,\n          0.6931471805599453\n        ],\n        [\n          -0.6931471805599453,\n          0.6931471805599453,\n          1.3862943611198906\n        ]\n      ]\n    ],\n    \"rows\": [\n      [\n        [\n          0.6153846153846154,\n          0.3076923076923077,\n          0.07692307692307694\n        ],\n        [\n          0.25,\n          0.5,\n          0.25\n        ],\n        [\n          0.07692307692307694,\n          0.3076923076923077,\n          0.6153846153846154\n        ]\n      ]\n    ],\n    \"selected\": [\n      [\n        0.3076923076923077,\n        0.25,\n        0.3076923076923077\n      ]\n    ],\n    \"log_selected\": [\n      [\n        -1.1786549963416462,\n        -1.3862943611198906,\n        -1.1786549963416462\n      ]\n    ],\n    \"probability\": 0.02366863905325444,\n    \"log_probability\": -3.7436043538031827,\n    \"mean_nll\": 1.2478681179343942\n  }\n}"
+    },
+    {
       "case": "M1-v1",
-      "seconds": 0.191,
+      "seconds": 0.184,
       "command": [
         "python",
         "-m",
@@ -977,7 +1012,7 @@
     },
     {
       "case": "M1-v2",
-      "seconds": 0.235,
+      "seconds": 0.256,
       "command": [
         "python",
         "-m",
@@ -987,7 +1022,7 @@
     },
     {
       "case": "M2-v1",
-      "seconds": 0.155,
+      "seconds": 0.145,
       "command": [
         "python",
         "-m",
@@ -998,7 +1033,7 @@
     },
     {
       "case": "M2-v2",
-      "seconds": 0.144,
+      "seconds": 0.175,
       "command": [
         "python",
         "-m",
@@ -1009,7 +1044,7 @@
     },
     {
       "case": "M2-v3",
-      "seconds": 0.165,
+      "seconds": 0.218,
       "command": [
         "python",
         "-m",
@@ -1019,7 +1054,7 @@
     },
     {
       "case": "M3-v1",
-      "seconds": 0.159,
+      "seconds": 0.169,
       "command": [
         "python",
         "-m",
@@ -1030,7 +1065,7 @@
     },
     {
       "case": "M3-v2",
-      "seconds": 0.184,
+      "seconds": 0.198,
       "command": [
         "python",
         "-m",
@@ -1040,7 +1075,7 @@
     },
     {
       "case": "M3-v3",
-      "seconds": 0.218,
+      "seconds": 0.193,
       "command": [
         "python",
         "-m",
@@ -1050,7 +1085,7 @@
     },
     {
       "case": "M4-v1",
-      "seconds": 0.135,
+      "seconds": 0.138,
       "command": [
         "python",
         "-m",
@@ -1061,7 +1096,7 @@
     },
     {
       "case": "M4-v2",
-      "seconds": 0.134,
+      "seconds": 0.145,
       "command": [
         "python",
         "-m",
@@ -1072,7 +1107,7 @@
     },
     {
       "case": "M4-v3",
-      "seconds": 0.143,
+      "seconds": 0.137,
       "command": [
         "python",
         "-m",
@@ -1082,7 +1117,7 @@
     },
     {
       "case": "M5-v1",
-      "seconds": 0.159,
+      "seconds": 0.14,
       "command": [
         "python",
         "-m",
@@ -1093,7 +1128,7 @@
     },
     {
       "case": "M5-v2",
-      "seconds": 0.171,
+      "seconds": 0.159,
       "command": [
         "python",
         "-m",
@@ -1104,7 +1139,7 @@
     },
     {
       "case": "M5-v3",
-      "seconds": 0.217,
+      "seconds": 0.204,
       "command": [
         "python",
         "-m",
@@ -1114,7 +1149,7 @@
     },
     {
       "case": "M6-v1",
-      "seconds": 0.257,
+      "seconds": 0.247,
       "command": [
         "python",
         "-m",
@@ -1127,7 +1162,7 @@
     },
     {
       "case": "M6-v2",
-      "seconds": 1.806,
+      "seconds": 1.689,
       "command": [
         "python",
         "-m",
@@ -1138,7 +1173,7 @@
     },
     {
       "case": "M6-v3",
-      "seconds": 0.768,
+      "seconds": 0.711,
       "command": [
         "python",
         "-m",
@@ -1148,7 +1183,7 @@
     },
     {
       "case": "M7-v1",
-      "seconds": 2.875,
+      "seconds": 2.695,
       "command": [
         "python",
         "-m",
@@ -1158,7 +1193,7 @@
     },
     {
       "case": "M7-v2",
-      "seconds": 2.931,
+      "seconds": 2.585,
       "command": [
         "python",
         "-m",
@@ -1168,7 +1203,7 @@
     },
     {
       "case": "M7-v3",
-      "seconds": 1.783,
+      "seconds": 1.728,
       "command": [
         "python",
         "-m",
@@ -1178,7 +1213,7 @@
     },
     {
       "case": "M7-v4",
-      "seconds": 3.171,
+      "seconds": 3.042,
       "command": [
         "python",
         "-m",
@@ -1191,11 +1226,11 @@
         "3",
         "--skip-generation"
       ],
-      "stdout": "{\n  \"split_step\": 2,\n  \"final_step\": 3,\n  \"training_targets_per_update\": 64,\n  \"checkpoint_validation\": {\n    \"step\": 2,\n    \"validation_nll\": 4.782809204525417,\n    \"validation_ppl\": 119.4394089280755,\n    \"parameters\": 7776,\n    \"validation_tokens\": 1152\n  },\n  \"first_resume_log\": {\n    \"step\": 2,\n    \"validation_nll\": 4.782809204525417,\n    \"validation_ppl\": 119.4394089280755,\n    \"parameters\": 7776,\n    \"validation_tokens\": 1152\n  },\n  \"next_training_window_indices\": [\n    1511,\n    706,\n    3950,\n    7321\n  ],\n  \"continuous_log\": [\n    {\n      \"step\": 0,\n      \"validation_nll\": 4.826499382654826,\n      \"validation_ppl\": 124.77341128736616,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 2,\n      \"train_batch_nll\": 4.82963752746582,\n      \"gradient_norm\": 1.014825463294983\n    },\n    {\n      \"step\": 2,\n      \"validation_nll\": 4.782809204525417,\n      \"validation_ppl\": 119.4394089280755,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 3,\n      \"train_batch_nll\": 4.749230861663818,\n      \"gradient_norm\": 1.0501949787139893\n    },\n    {\n      \"step\": 3,\n      \"validation_nll\": 4.7567155096266,\n      \"validation_ppl\": 116.36310406071516,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    }\n  ],\n  \"resumed_log\": [\n    {\n      \"step\": 2,\n      \"validation_nll\": 4.782809204525417,\n      \"validation_ppl\": 119.4394089280755,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 3,\n      \"train_batch_nll\": 4.749230861663818,\n      \"gradient_norm\": 1.0501949787139893\n    },\n    {\n      \"step\": 3,\n      \"validation_nll\": 4.7567155096266,\n      \"validation_ppl\": 116.36310406071516,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    }\n  ],\n  \"same_state\": [\n    \"settings\",\n    \"step\",\n    \"parameters\",\n    \"optimizer\",\n    \"rng\",\n    \"tokenizer\"\n  ],\n  \"optimizer_steps\": [\n    3\n  ],\n  \"settings\": {\n    \"shape\": {\n      \"vocab\": 124,\n      \"context\": 16,\n      \"channels\": 16,\n      \"heads\": 4,\n      \"hidden\": 48,\n      \"layers\": 2\n    },\n    \"fingerprint\": \"a67115e7a327878a8d138b12b978cda3bfafa97131e54bc1ffcac4b2cd722962\",\n    \"batch_size\": 4,\n    \"lr\": 0.005,\n    \"dtype\": \"torch.float32\",\n    \"sdpa\": true,\n    \"format\": 1\n  },\n  \"seconds\": {\n    \"continuous\": 0.8468423020094633,\n    \"before_resume\": 0.04678706701088231,\n    \"resume\": 0.05461912300961558\n  },\n  \"prompt\": \"今早我\",\n  \"generation\": null\n}"
+      "stdout": "{\n  \"split_step\": 2,\n  \"final_step\": 3,\n  \"training_targets_per_update\": 64,\n  \"checkpoint_validation\": {\n    \"step\": 2,\n    \"validation_nll\": 4.782809204525417,\n    \"validation_ppl\": 119.4394089280755,\n    \"parameters\": 7776,\n    \"validation_tokens\": 1152\n  },\n  \"first_resume_log\": {\n    \"step\": 2,\n    \"validation_nll\": 4.782809204525417,\n    \"validation_ppl\": 119.4394089280755,\n    \"parameters\": 7776,\n    \"validation_tokens\": 1152\n  },\n  \"next_training_window_indices\": [\n    1511,\n    706,\n    3950,\n    7321\n  ],\n  \"continuous_log\": [\n    {\n      \"step\": 0,\n      \"validation_nll\": 4.826499382654826,\n      \"validation_ppl\": 124.77341128736616,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 2,\n      \"train_batch_nll\": 4.82963752746582,\n      \"gradient_norm\": 1.014825463294983\n    },\n    {\n      \"step\": 2,\n      \"validation_nll\": 4.782809204525417,\n      \"validation_ppl\": 119.4394089280755,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 3,\n      \"train_batch_nll\": 4.749230861663818,\n      \"gradient_norm\": 1.0501949787139893\n    },\n    {\n      \"step\": 3,\n      \"validation_nll\": 4.7567155096266,\n      \"validation_ppl\": 116.36310406071516,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    }\n  ],\n  \"resumed_log\": [\n    {\n      \"step\": 2,\n      \"validation_nll\": 4.782809204525417,\n      \"validation_ppl\": 119.4394089280755,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 3,\n      \"train_batch_nll\": 4.749230861663818,\n      \"gradient_norm\": 1.0501949787139893\n    },\n    {\n      \"step\": 3,\n      \"validation_nll\": 4.7567155096266,\n      \"validation_ppl\": 116.36310406071516,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    }\n  ],\n  \"same_state\": [\n    \"settings\",\n    \"step\",\n    \"parameters\",\n    \"optimizer\",\n    \"rng\",\n    \"tokenizer\"\n  ],\n  \"optimizer_steps\": [\n    3\n  ],\n  \"settings\": {\n    \"shape\": {\n      \"vocab\": 124,\n      \"context\": 16,\n      \"channels\": 16,\n      \"heads\": 4,\n      \"hidden\": 48,\n      \"layers\": 2\n    },\n    \"fingerprint\": \"a67115e7a327878a8d138b12b978cda3bfafa97131e54bc1ffcac4b2cd722962\",\n    \"batch_size\": 4,\n    \"lr\": 0.005,\n    \"dtype\": \"torch.float32\",\n    \"sdpa\": true,\n    \"format\": 1\n  },\n  \"seconds\": {\n    \"continuous\": 0.936850261001382,\n    \"before_resume\": 0.04064342500350904,\n    \"resume\": 0.05077228399750311\n  },\n  \"prompt\": \"今早我\",\n  \"generation\": null\n}"
     },
     {
       "case": "M8-v1",
-      "seconds": 0.472,
+      "seconds": 0.429,
       "command": [
         "python",
         "-m",
@@ -1206,7 +1241,7 @@
     },
     {
       "case": "M8-v2",
-      "seconds": 1.713,
+      "seconds": 1.776,
       "command": [
         "python",
         "-m",
@@ -1217,7 +1252,7 @@
     },
     {
       "case": "M8-v3",
-      "seconds": 0.979,
+      "seconds": 0.891,
       "command": [
         "python",
         "-m",
@@ -1227,17 +1262,17 @@
     },
     {
       "case": "M8-v4",
-      "seconds": 0.26,
+      "seconds": 0.278,
       "command": [
         "python",
         "-m",
         "examples.kv_benchmark"
       ],
-      "stdout": "{\n  \"config\": {\n    \"vocab\": 32,\n    \"context\": 35,\n    \"channels\": 32,\n    \"heads\": 4,\n    \"hidden\": 96,\n    \"layers\": 2\n  },\n  \"batch\": 1,\n  \"dtype\": \"float64\",\n  \"seed\": 42,\n  \"decode_tokens\": 3,\n  \"warmups\": 1,\n  \"repetitions\": 2,\n  \"platform\": \"Linux-7.0.0-48-generic-x86_64-with-glibc2.43\",\n  \"python\": \"3.14.4\",\n  \"numpy\": \"2.3.5\",\n  \"openblas_num_threads\": \"1\",\n  \"omp_num_threads\": \"1\",\n  \"trace_calibration\": {\n    \"array_bytes\": 1048576,\n    \"observed_bytes\": 1048672\n  },\n  \"cases\": [\n    {\n      \"prompt_tokens\": 16,\n      \"max_logit_error\": 1.6653345369377348e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.0835195,\n            \"p95_ms\": 1.09201325,\n            \"p99_ms\": 1.09276825\n          },\n          \"decode\": {\n            \"p50_ms\": 1.1358885,\n            \"p95_ms\": 1.197362,\n            \"p99_ms\": 1.1982244\n          },\n          \"prefill_samples_ms\": [\n            1.092957,\n            1.074082\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.19844,\n              1.194128,\n              1.153429\n            ],\n            [\n              1.090558,\n              1.092192,\n              1.118348\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 102958,\n            \"decode_start_bytes\": 4022,\n            \"decode_peak_bytes\": 124087,\n            \"request_peak_bytes\": 124087,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.110909,\n            \"p95_ms\": 1.1369856,\n            \"p99_ms\": 1.13930352\n          },\n          \"decode\": {\n            \"p50_ms\": 0.849529,\n            \"p95_ms\": 0.88126125,\n            \"p99_ms\": 0.8824442499999999\n          },\n          \"prefill_samples_ms\": [\n            1.139883,\n            1.081935\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.876825,\n              0.843691,\n              0.88274\n            ],\n            [\n              0.855367,\n              0.837988,\n              0.817425\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 100853,\n            \"decode_start_bytes\": 18845,\n            \"decode_peak_bytes\": 56763,\n            \"request_peak_bytes\": 100853,\n            \"prefill_kv_bytes\": 16384,\n            \"final_kv_bytes\": 19456,\n            \"transition_kv_lower_bound_bytes\": 37888\n          }\n        }\n      }\n    },\n    {\n      \"prompt_tokens\": 32,\n      \"max_logit_error\": 1.1102230246251565e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.6203395,\n            \"p95_ms\": 1.67828645,\n            \"p99_ms\": 1.68343729\n          },\n          \"decode\": {\n            \"p50_ms\": 1.5525354999999998,\n            \"p95_ms\": 1.784697,\n            \"p99_ms\": 1.8018402\n          },\n          \"prefill_samples_ms\": [\n            1.684725,\n            1.555954\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.554563,\n              1.806126,\n              1.550508\n            ],\n            [\n              1.429037,\n              1.522596,\n              1.72041\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235064,\n            \"decode_start_bytes\": 1405,\n            \"decode_peak_bytes\": 274829,\n            \"request_peak_bytes\": 274829,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.4947300000000001,\n            \"p95_ms\": 1.6029676,\n            \"p99_ms\": 1.61258872\n          },\n          \"decode\": {\n            \"p50_ms\": 0.9189229999999999,\n            \"p95_ms\": 1.11776375,\n            \"p99_ms\": 1.1543967499999999\n          },\n          \"prefill_samples_ms\": [\n            1.374466,\n            1.614994\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.895674,\n              0.98039,\n              1.163555\n            ],\n            [\n              0.941094,\n              0.893252,\n              0.896752\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235336,\n            \"decode_start_bytes\": 35229,\n            \"decode_peak_bytes\": 89951,\n            \"request_peak_bytes\": 235336,\n            \"prefill_kv_bytes\": 32768,\n            \"final_kv_bytes\": 35840,\n            \"transition_kv_lower_bound_bytes\": 70656\n          }\n        }\n      }\n    }\n  ]\n}"
+      "stdout": "{\n  \"config\": {\n    \"vocab\": 32,\n    \"context\": 35,\n    \"channels\": 32,\n    \"heads\": 4,\n    \"hidden\": 96,\n    \"layers\": 2\n  },\n  \"batch\": 1,\n  \"dtype\": \"float64\",\n  \"seed\": 42,\n  \"decode_tokens\": 3,\n  \"warmups\": 1,\n  \"repetitions\": 2,\n  \"platform\": \"Linux-7.0.0-48-generic-x86_64-with-glibc2.43\",\n  \"python\": \"3.14.4\",\n  \"numpy\": \"2.3.5\",\n  \"openblas_num_threads\": \"1\",\n  \"omp_num_threads\": \"1\",\n  \"trace_calibration\": {\n    \"array_bytes\": 1048576,\n    \"observed_bytes\": 1048672\n  },\n  \"cases\": [\n    {\n      \"prompt_tokens\": 16,\n      \"max_logit_error\": 1.6653345369377348e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.124466,\n            \"p95_ms\": 1.1309721,\n            \"p99_ms\": 1.13155042\n          },\n          \"decode\": {\n            \"p50_ms\": 1.2103055,\n            \"p95_ms\": 1.28080425,\n            \"p99_ms\": 1.29506485\n          },\n          \"prefill_samples_ms\": [\n            1.117237,\n            1.131695\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.227327,\n              1.118787,\n              1.11039\n            ],\n            [\n              1.203896,\n              1.216715,\n              1.29863\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 102913,\n            \"decode_start_bytes\": 3977,\n            \"decode_peak_bytes\": 123862,\n            \"request_peak_bytes\": 123862,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.26024,\n            \"p95_ms\": 1.4037432,\n            \"p99_ms\": 1.4164990400000002\n          },\n          \"decode\": {\n            \"p50_ms\": 0.9250265,\n            \"p95_ms\": 1.01970775,\n            \"p99_ms\": 1.02618395\n          },\n          \"prefill_samples_ms\": [\n            1.419688,\n            1.100792\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.964084,\n              1.027803,\n              0.995422\n            ],\n            [\n              0.885969,\n              0.869683,\n              0.82328\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 100853,\n            \"decode_start_bytes\": 18845,\n            \"decode_peak_bytes\": 56763,\n            \"request_peak_bytes\": 100853,\n            \"prefill_kv_bytes\": 16384,\n            \"final_kv_bytes\": 19456,\n            \"transition_kv_lower_bound_bytes\": 37888\n          }\n        }\n      }\n    },\n    {\n      \"prompt_tokens\": 32,\n      \"max_logit_error\": 1.1102230246251565e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.728013,\n            \"p95_ms\": 1.8137605,\n            \"p99_ms\": 1.8213825000000001\n          },\n          \"decode\": {\n            \"p50_ms\": 1.7787160000000002,\n            \"p95_ms\": 2.1213117500000003,\n            \"p99_ms\": 2.12543675\n          },\n          \"prefill_samples_ms\": [\n            1.823288,\n            1.632738\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.75145,\n              1.793973,\n              1.754939\n            ],\n            [\n              1.763459,\n              2.105843,\n              2.126468\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235064,\n            \"decode_start_bytes\": 1405,\n            \"decode_peak_bytes\": 274829,\n            \"request_peak_bytes\": 274829,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 2.230769,\n            \"p95_ms\": 2.5880555,\n            \"p99_ms\": 2.6198143\n          },\n          \"decode\": {\n            \"p50_ms\": 1.2247085,\n            \"p95_ms\": 1.5829975,\n            \"p99_ms\": 1.6306043000000001\n          },\n          \"prefill_samples_ms\": [\n            1.833784,\n            2.627754\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.314119,\n              1.04872,\n              1.135298\n            ],\n            [\n              1.404472,\n              1.043295,\n              1.642506\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235336,\n            \"decode_start_bytes\": 35229,\n            \"decode_peak_bytes\": 89919,\n            \"request_peak_bytes\": 235336,\n            \"prefill_kv_bytes\": 32768,\n            \"final_kv_bytes\": 35840,\n            \"transition_kv_lower_bound_bytes\": 70656\n          }\n        }\n      }\n    }\n  ]\n}"
     },
     {
       "case": "M8-v5",
-      "seconds": 0.73,
+      "seconds": 0.777,
       "command": [
         "python",
         "-m",
@@ -1247,7 +1282,7 @@
     },
     {
       "case": "M8-v6",
-      "seconds": 0.156,
+      "seconds": 0.15,
       "command": [
         "python",
         "-m",
@@ -1257,7 +1292,7 @@
     },
     {
       "case": "M8-v7",
-      "seconds": 0.224,
+      "seconds": 0.163,
       "command": [
         "python",
         "-m",
