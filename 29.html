@@ -49,12 +49,12 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>先划分独立记录再拟合分词器，构造滑动窗口与批次，逐项核对标签偏移和数据泄漏风险。</p>
 <h2 id="_2">前置知识</h2>
-<p><strong>书内。</strong> <a href="17.html">第 17 章的分词、BOS、EOS 与 UNK</a>、<a href="24.html">第 24 章的因果约束</a>、<a href="28.html">第 28 章的模型输入和目标形状</a>。</p>
-<p><strong>书外。</strong> 能让 Python 按 UTF-8 读文本，再依记录分行。换用自己的语料时，能定位来源和许可说明，核对数据使用范围。搜索关键词 <code>Python Path.read_text encoding utf-8 splitlines</code>、<code>dataset license 数据集许可</code>。</p>
+<p><strong>书内。</strong> <a href="17.html">第 17 章的分词与 BOS、EOS 边界</a>、<a href="24.html">第 24 章的因果约束</a>、<a href="28.html">第 28 章的模型输入与输出形状</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>数据管线为 GPT 提供等长整数输入和完全对齐的监督。训练频繁采样窗口；评估按固定顺序遍历，统计有效目标数。</p>
 <h2 id="_3">来源、划分和清洗</h2>
 <p>仓库内语料由原创中文模板生成，按项目数据说明以 CC0 1.0 提供。地点与景物各有八种，两者枚举出 64 条单行记录。对角的八种留作验证，其余 56 条训练，记录完全不重叠。两组仍共享同一个模板和大量子串，所以验证范围仅限模板重组合。真实数据应先确定文档来源、许可和边界，再清理异常编码、重复和近重复，按文档或来源分组划分。在整条连续文本上随机拆重叠滑窗，训练和验证可能几乎逐字符重复。</p>
+<p>接入自己的文本时，可以搜索 <code>Python Path.read_text encoding utf-8 splitlines</code> 学习按 UTF-8 读文件和划分记录，再用 <code>dataset license 数据集许可</code> 查找语料来源的许可说明。</p>
 <p>实现只过滤空白记录并保持其余空白，训练集独立拟合字表或 BPE。字符 tokenizer 遇验证中没有的字符时置 UNK；BPE 使用底层字节覆盖。词表与顺序必须随 checkpoint 保存。编码时添加 BOS 与 EOS，窗口从单条记录内抽取，避免将两个文档首尾误连。最后一项 EOS 也可作为预测目标。</p>
 <h2 id="_4">标签怎么偏移</h2>
 <p>对记录 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">s</span></span></span></span> 选择起点 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span>，取 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">T+1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 项，前后各移一个得到输入和目标：</p>
@@ -168,8 +168,8 @@
 </details>
 <h2 id="self-check">本章必须会</h2>
 <ul>
-<li>能说明为何先按文档或记录划分，再只用训练集拟合词表和创建窗口。</li>
-<li>能从一条短记录手算 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">T+1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 项窗口，给出输入、右移目标和 EOS 所在位置。</li>
+<li>能说明为何先按文档或记录划分，只用训练集拟合词表，再对各划分分别创建窗口。</li>
+<li>能给含 EOS 的短记录切出一个 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">T+1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 项窗口，写出输入与右移目标，并判断该窗口是否监督 EOS。</li>
 <li>能分别数出训练、验证窗口与有效目标，并检查验证步长会遗漏哪些尾部目标。</li>
 <li>能检查完整记录、输入窗口或完整监督窗口的重合，并据此说明验证分数适用于什么范围。</li>
 </ul>

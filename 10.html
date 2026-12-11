@@ -52,7 +52,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>实现稳定 Softmax 和交叉熵，区分熵、KL 散度、最大似然和困惑度，推导 Softmax 的向量–Jacobian 乘积和 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>−</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">p-y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span></span></span>，用有效目标数量归约批次。</p>
 <h2 id="_2">前置知识</h2>
-<p><strong>书内。</strong> <a href="07.html">第 7 章的偏导</a>、<a href="08.html">第 8 章的 VJP</a>、<a href="09.html">第 9 章的条件概率与链式分解</a>。</p>
+<p><strong>书内。</strong> <a href="06.html">第 6 章的指数与对数</a>、<a href="07.html">第 7 章的偏导</a>、<a href="08.html">第 8 章的 VJP</a>、<a href="09.html">第 9 章的条件概率与链式分解</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>词表 logits 的每行 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>V</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[V]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="mclose">]</span></span></span></span> 转为下一项概率。训练把真实标签的负对数概率聚合，反向梯度从各行传入 LM Head。</p>
 <h2 id="_3">稳定概率与对数</h2>
@@ -216,7 +216,7 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.loss_lab<span c
 <h2 id="self-check">本章必须会</h2>
 <ul>
 <li>能对数值很大的 logits 写出减最大值的稳定 Softmax 与 logsumexp，并说明归一化沿词表轴。</li>
-<li>能从同一分布与标签计算 NLL 和困惑度，写出交叉熵、熵与 KL 的关系。</li>
+<li>能用预测概率和真实标签算 NLL 与困惑度，再用两个给定分布写出交叉熵、熵与 KL 的关系。</li>
 <li>能从 Softmax 的 VJP 推到分类交叉熵的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>−</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">p-y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span></span></span>，核对目标列及梯度行和。</li>
 <li>能用带填充的小批计算有效目标均值，并指出哪几个位置的梯度为零。</li>
 </ul>

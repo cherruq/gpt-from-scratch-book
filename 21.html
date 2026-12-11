@@ -49,7 +49,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>用置换解释无位置的注意力，理解学习式位置、正弦编码与旋转位置表示的差异。</p>
 <h2 id="_2">前置知识</h2>
-<p><strong>书内。</strong> <a href="04.html">第 4 章的点积</a>、<a href="18.html">第 18 章的查表与相加</a>、<a href="20.html">第 20 章用上下文区分序列顺序的例子</a>。</p>
+<p><strong>书内。</strong> <a href="02.html">第 2 章的广播</a>、<a href="04.html#eq-dot-angle">第 4 章的点积</a>、<a href="10.html">第 10 章的 Softmax</a>、<a href="18.html">第 18 章的嵌入查表</a>。</p>
 <p><strong>书外。</strong> 能按弧度读 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mo separator="true">,</mo><mi>cos</mi><mo>⁡</mo></mrow><annotation encoding="application/x-tex">\sin,\cos</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8623em;vertical-align:-0.1944em;"></span><span class="mop">sin</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">cos</span></span></span></span>，用余弦差角公式核对一对正弦位置通道的点积。搜索关键词 <code>弧度 单位圆 sin cos</code>、<code>余弦差角公式</code>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>基线先把学习式位置行加到 Token 行。现代变体可在每一层旋转对应位置的查询和键，见 <a href="36.html">第 36 章</a>。</p>

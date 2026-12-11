@@ -730,7 +730,7 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.two_position_ch
 <ul>
 <li>能从 ID 与位置表写出完整 GPT 的前向顺序，逐层标出形状直到 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>B</mi><mo separator="true">,</mo><mi>T</mi><mo separator="true">,</mo><mi>V</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[B,T,V]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="mclose">]</span></span></span></span>。</li>
 <li>能按嵌入、各块与最终归一化统计参数，并解释共享表在 LM Head 处的用法和计数。</li>
-<li>能用本章两位置工作表从查表算到目标概率与平均 NLL，并能缩短验收范围以定位第一处中间量偏差。</li>
+<li>能用本章两位置工作表从查表算到目标概率与平均 NLL，并能用 <code>--through weights</code> 单独核对截至注意力权重的结果。</li>
 <li>能解释输入查表和输出投影的两条梯度路径，并用一次拆表对照核对它们的和。</li>
 </ul>
 <h2 id="_11">小结与下一章</h2>

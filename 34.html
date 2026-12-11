@@ -52,8 +52,8 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>从命令行控制训练、保存、恢复与生成，读取实验预算，比较快速配置与较大配置。</p>
 <h2 id="_2">前置知识</h2>
-<p><strong>书内。</strong> <a href="29.html">第 29 章的数据划分和分词</a>、<a href="30.html">第 30 章的训练 CLI 与检查点</a>、<a href="33.html">第 33 章的 PyTorch 运行环境与对齐</a>。</p>
-<p><strong>书外。</strong> 能用 shell 将标准输出写入独立日志文件、查看文件首行，并知道覆盖与追加重定向的区别。搜索关键词 <code>shell 标准输出 重定向 覆盖 追加</code>、<code>head -n 1</code>。</p>
+<p><strong>书内。</strong> <a href="28.html#eq-parameter-count">第 28 章的参数计数</a>、<a href="29.html">第 29 章的数据划分和分词</a>、<a href="30.html">第 30 章的训练 CLI 与检查点</a>、<a href="32.html#eq-evaluation">第 32 章的 NLL 与困惑度</a>、<a href="33.html">第 33 章的 PyTorch 运行环境</a>。</p>
+<p><strong>书外。</strong> 跟做日志实验时，能用 shell 的 <code>&gt;</code> 将标准输出写到独立文件，再查看首行。搜索关键词 <code>shell 标准输出重定向</code>、<code>head -n 1</code>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>训练项目将纯模型与 IO、环境、设备和指标隔开。相同数据格式支持两份实现，便于迁移权重及复查差异。</p>
 <h2 id="_3">配置到日志</h2>
@@ -280,7 +280,7 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.torch_resume_la
 <h2 id="self-check">本章必须会</h2>
 <ul>
 <li>能从训练配置算参数数目、权重原始字节和每步处理的目标数。</li>
-<li>能从同一步的日志指出更新前的训练 NLL、裁剪前梯度范数与更新后的验证 NLL，并用验证分母解释 PPL。</li>
+<li>能从同一步的日志指出更新前的训练 NLL、裁剪前梯度范数和更新后的验证 NLL，并由验证 NLL 换算困惑度。</li>
 <li>能运行首段训练与续训，核对恢复首条验证日志及下一次更新步号。</li>
 <li>能逐项比较连续和分段检查点的参数、优化器、采样状态、分词、配置与步号，并从恢复的模型生成。</li>
 </ul>
