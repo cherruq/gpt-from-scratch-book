@@ -53,7 +53,7 @@
 <p>串起前向、交叉熵、反向、裁剪、AdamW 和检查点，先复现单批过拟合，再训练小语料并精确续训。</p>
 <h2 id="_2">前置知识</h2>
 <p><strong>书内。</strong> <a href="10.html">第 10 章的有效目标交叉熵</a>、<a href="11.html">第 11 章的裁剪与 AdamW</a>、<a href="15.html">第 15 章的自动微分</a>、<a href="28.html">第 28 章的 GPT</a>、<a href="29.html">第 29 章的数据管线</a>。</p>
-<p><strong>书外。</strong> 复跑训练实验时，能修改 JSON 配置中的路径和数字，能给单条命令设置环境变量，例如本章用它限制 BLAS 线程。搜索关键词 <code>JSON 对象 字段</code>、<code>shell 单条命令 环境变量 OPENBLAS_NUM_THREADS</code>。</p>
+<p><strong>书外。</strong> 调整配置时，能读写 JSON 里的路径和数字。复跑单线程实验时，能为一条命令设置环境变量。搜索关键词 <code>JSON 对象 字段</code>、<code>shell 单条命令 环境变量 OPENBLAS_NUM_THREADS</code>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>这是基线的训练入口。NumPy 负责数组运算，梯度由前文实现。CPU 默认配置可以用短时间检验从随机初始化到生成的全链路。</p>
 <h2 id="_3">单步与目标尺度</h2>

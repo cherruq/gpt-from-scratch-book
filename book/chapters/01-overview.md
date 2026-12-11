@@ -6,7 +6,7 @@
 
 ## 前置知识
 
-**书外。** 能打开终端、切换到项目目录并运行 Python。读代码时能跟上列表、字典和循环。要运行预览，能用项目的安装命令准备环境。搜索关键词 <code>Python -m 运行模块</code>、<code>Python 列表 字典 for 循环</code>、<code>Python venv pip install -r</code>。
+**书外。** 运行预览时，能在终端切换到项目目录，照 README 安装依赖并执行 Python 模块。搜索关键词 <code>终端 cd 切换目录</code>、<code>Python -m 运行模块</code>、<code>Python venv pip install -r</code>。
 
 ## 本章在 GPT 中的位置
 
@@ -91,7 +91,7 @@ python -m examples.preview
 
 ## 本章必须会 {#self-check}
 
-- 能用「春夏秋」说明如何得到 Token ID，并说出 \([B,T,V]\) 三个轴各表示什么。
+- 能用给定词表把「春夏秋」写成 Token ID，并说出 \([B,T,V]\) 三个轴各表示什么。
 - 能写出「春夏秋冬」中前三项作为输入时的三个训练目标，并说出每个位置能读取哪些输入。
 - 能指出给定「春夏秋」生成下一项时读取哪一行 logits，以及选出的 Token 接到哪里。
 - 能运行一次本章预览，指出输出的形状、训练损失和生成序列，说明同批损失下降验证了什么。

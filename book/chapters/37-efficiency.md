@@ -8,8 +8,6 @@
 
 **书内。** [[25|第 25 章的注意力复杂度]]、[[34|第 34 章的训练预算]]、[[35|第 35 章的缓存与计时口径]]、[[11|第 11 章按有效目标合并梯度]]。
 
-**书外。** 复跑双进程对照时，能确认已安装的 PyTorch 构建支持 CPU 的 Gloo 后端。搜索关键词 <code>PyTorch distributed Gloo backend availability</code>。
-
 ## 本章在 GPT 中的位置
 
 模型结构决定理论计算，硬件布局、精度与调度决定时间。以下 CPU 例验证算法数学，GPU 内核需另测。
@@ -83,7 +81,7 @@ python -m examples.modern_objectives
 python -m examples.torch_runtime --gloo
 ~~~
 
-第二条需要支持 Gloo 的 PyTorch。它在同一台机器启动两个单线程 CPU 进程，结束后清理本地会合文件，输出全局均值和等权局部均值相对参照梯度的误差。
+第二条需要支持 Gloo 的 PyTorch，可搜索 <code>PyTorch distributed Gloo backend availability</code> 核对本机安装。它在同一台机器启动两个单线程 CPU 进程，结束后清理本地会合文件，输出全局均值和等权局部均值相对参照梯度的误差。
 
 ::source examples/modern_objectives.py streaming_check
 

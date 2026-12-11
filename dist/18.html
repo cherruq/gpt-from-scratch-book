@@ -48,7 +48,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>从字节级 BPE 的 ID 构造 Embedding 输入，推导查表与独热（one-hot）乘法的等价性。手算重复 Token 的散射梯度，区分输入查表与共享输出头的梯度来源。</p>
 <h2 id="_2">前置知识</h2>
-<p><strong>书内。</strong> <a href="05.html">第 5 章的矩阵乘法</a>、<a href="15.html">第 15 章的索引 VJP</a>、<a href="17.html">第 17 章的 Token ID</a>。</p>
+<p><strong>书内。</strong> <a href="05.html">第 5 章的矩阵乘法</a>、<a href="07.html">第 7 章的中心差分</a>、<a href="15.html">第 15 章的索引 VJP</a>、<a href="17.html">第 17 章的 Token ID</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>嵌入（embedding）表 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false">[</mo><mi>V</mi><mo separator="true">,</mo><mi>C</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">E[V,C]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">E</span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mclose">]</span></span></span></span> 把每个 Token ID 对应到通道向量，基线也用同一参数的转置作为输出头。</p>
 <h2 id="_3">从稀疏选择到查表</h2>
@@ -190,7 +190,7 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.tokenizer_embed
 <h2 id="self-check">本章必须会</h2>
 <ul>
 <li>能把一组 ID 写成独热矩阵，并用一次乘法验证结果等于直接查表。</li>
-<li>能对批内重复 ID 的上游梯度做散射加，给出命中行与未命中行的结果。</li>
+<li>能对批内重复 ID 的上游梯度做散射加，给出查表路径在命中行与未命中行各自累加的梯度。</li>
 <li>能区分共享表的输入查表梯度和输出投影梯度，并解释两项何时都会落在同一行。</li>
 <li>能用中心差分核对一个重复 ID 对应通道的梯度。</li>
 </ul>

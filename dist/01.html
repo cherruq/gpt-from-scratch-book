@@ -47,7 +47,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>给一段整数序列，指出 GPT 输出的每个轴代表什么、训练用哪个目标，以及生成程序怎样取出下一 Token。运行一遍完整模型，并说明这次实验能验证的行为。</p>
 <h2 id="_2">前置知识</h2>
-<p><strong>书外。</strong> 能打开终端、切换到项目目录并运行 Python。读代码时能跟上列表、字典和循环。要运行预览，能用项目的安装命令准备环境。搜索关键词 <code>Python -m 运行模块</code>、<code>Python 列表 字典 for 循环</code>、<code>Python venv pip install -r</code>。</p>
+<p><strong>书外。</strong> 运行预览时，能在终端切换到项目目录，照 README 安装依赖并执行 Python 模块。搜索关键词 <code>终端 cd 切换目录</code>、<code>Python -m 运行模块</code>、<code>Python venv pip install -r</code>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>这是全书的端到端预览。第 2–11 章解释张量和数学，第 12–16 章实现学习所需的梯度，第 17–21 章把文本变成可预测的序列，第 22–28 章把注意力组合成 GPT，第 29–34 章完成训练和对齐，第 35–40 章扩展推理、架构和评估。初读时先识别每个步骤的输入与输出。数组各轴在 <a href="02.html">第 2 章</a> 展开。</p>
 <h2 id="_3">从文本走到下一步</h2>
@@ -167,7 +167,7 @@
 </details>
 <h2 id="self-check">本章必须会</h2>
 <ul>
-<li>能用「春夏秋」说明如何得到 Token ID，并说出 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>B</mi><mo separator="true">,</mo><mi>T</mi><mo separator="true">,</mo><mi>V</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[B,T,V]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="mclose">]</span></span></span></span> 三个轴各表示什么。</li>
+<li>能用给定词表把「春夏秋」写成 Token ID，并说出 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>B</mi><mo separator="true">,</mo><mi>T</mi><mo separator="true">,</mo><mi>V</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[B,T,V]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="mclose">]</span></span></span></span> 三个轴各表示什么。</li>
 <li>能写出「春夏秋冬」中前三项作为输入时的三个训练目标，并说出每个位置能读取哪些输入。</li>
 <li>能指出给定「春夏秋」生成下一项时读取哪一行 logits，以及选出的 Token 接到哪里。</li>
 <li>能运行一次本章预览，指出输出的形状、训练损失和生成序列，说明同批损失下降验证了什么。</li>

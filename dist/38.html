@@ -57,7 +57,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>区分 SFT、偏好优化、DPO、RLHF、RLVR、PPO 与 GRPO；推导一个可验证任务的奖励更新，识别训练和推理预算。</p>
 <h2 id="_2">前置知识</h2>
-<p><strong>书内。</strong> <a href="09.html">第 9 章逐 Token 求序列对数概率</a>、<a href="10.html">第 10 章的 NLL 与 KL</a>、<a href="31.html">第 31 章的自回归采样</a>、<a href="32.html">第 32 章的评估边界</a>。</p>
+<p><strong>书内。</strong> <a href="06.html#eq-activations">第 6 章的 Sigmoid</a>、<a href="09.html#eq-shared-sequence">第 9 章逐 Token 求序列对数概率</a>、<a href="10.html">第 10 章的有效目标掩码、NLL 与 KL</a>、<a href="31.html">第 31 章的自回归采样</a>、<a href="32.html">第 32 章的评估边界</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>预训练建立下一 Token 分布。后训练改变哪些回答或行为更有概率，通常仍由同一个因果语言模型计算分数。推理时可用更长输出、验证器和多样本筛选增加计算。</p>
 <h2 id="_3">从监督到偏好</h2>
@@ -393,7 +393,7 @@ M347 1759 V0 H263 V1759 v0 v1759 h84z"/></svg></span></span></span><span class="
 <li>能为同一提示的两条回答逐 Token 取对数概率，求当前与参考对数比之差。</li>
 <li>能从带 KL 惩罚的奖励目标推到偏好损失，说出同提示的奖励差为何会消掉归一化常数。</li>
 <li>能手算一步 DPO 的 logits 梯度并核对更新方向，分清当前、参考与旧策略分别用于什么。</li>
-<li>能对一组奖励算 PPO 正负优势裁剪或 GRPO 组内优势，并说明增加训练步和增加推理候选各改变什么。</li>
+<li>能由新旧概率比和给定优势算 PPO 裁剪项，由组内奖励算 GRPO 相对优势，并说明增加训练步和增加推理候选各改变什么。</li>
 </ul>
 <h2 id="_9">小结与下一章</h2>
 <p>后训练调整监督与行为，推理预算调整采样和筛选。<a href="39.html">第 39 章</a> 回到自建模型，用干预评估学到了什么。</p></div>
