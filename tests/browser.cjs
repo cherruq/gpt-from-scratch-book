@@ -73,6 +73,18 @@ async function main() {
         }
         reports.checkedChapterGuides = pages.length;
         reports.desktopWidgets = checked;
+        await open('01.html');
+        const prefixTable = page.getByRole('table').filter({hasText: '该位置能看到的文字'});
+        assert.equal(await prefixTable.getByRole('row').count(), 5);
+        assert.deepEqual(await prefixTable.getByRole('row').last().getByRole('cell').allTextContents(),
+            ['3', '春夏秋冬', '春']);
+        const batchTable = page.getByRole('table').filter({hasText: '完整训练记录'});
+        assert.equal(await batchTable.getByRole('row').count(), 3);
+        assert.deepEqual(await batchTable.getByRole('row').last().getByRole('cell').allTextContents(),
+            ['1', '风雨晴雪风', '风雨晴雪', '雨晴雪风']);
+        const shapeTable = page.getByRole('table').filter({hasText: '在数什么'});
+        const shapeCounts = await shapeTable.locator('tbody tr td:last-child').allTextContents();
+        assert.deepEqual(shapeCounts, ['2', '4', '8']);
         await open('02.html');
         const broadcastTable = page.getByRole('table').filter({hasText: '错轴给整行加同一个数'});
         assert.equal(await broadcastTable.getByRole('row').count(), 4);
@@ -167,7 +179,7 @@ async function main() {
         assert.equal(await traceTable.getByRole('row').count(), 9);
         await page.getByRole('link', {name: '平均 NLL', exact: true}).click();
         assert.equal(new URL(page.url()).hash, '#eq-two-position-nll');
-        reports.checkedExperimentTables = 31;
+        reports.checkedExperimentTables = 34;
         const phone = await browser.newContext({offline: true, viewport: {width: 390, height: 844},
             isMobile: true, hasTouch: true});
         const mobile = await phone.newPage();
