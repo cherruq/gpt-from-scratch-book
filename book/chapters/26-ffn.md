@@ -51,6 +51,39 @@ SwiGLU 再多一个乘法节点。若 \(H=\operatorname{SiLU}(A)\odot B\)，则 
 
 ::source examples/attention_labs.py gelu_prime
 
+## 两个位置怎样给同一组参数累加梯度
+
+这里用一批、两个位置、两个输入通道和两个隐藏通道。省略批轴，令 \(Z=\begin{bmatrix}1&-1\\-1&1\end{bmatrix}\)，它是 [[27#trace-pre|下一章]] 中第一次残差之后归一化的结果。现在只沿 FFN 前进。上投影 \(W_u[C,F]\) 取第一个通道，偏置 \(b_u=(0,1)\) 广播到两个位置；下投影 \(W_d[F,C]\) 混合两个隐藏通道，偏置 \(b_d=(1,-1)\) 再跨位置广播。
+
+$$ trace-ffn
+W_u=\begin{bmatrix}1&0\\0&0\end{bmatrix},\quad
+W_d=\begin{bmatrix}1&-1\\0&1\end{bmatrix},\qquad
+P=ZW_u+b_u=\begin{bmatrix}1&1\\-1&1\end{bmatrix}.
+$$
+
+令 \(g_\pm=\widetilde{\operatorname{GELU}}(\pm1)\)，分别约为 \(0.841192\)、\(-0.158808\)。由 tanh 的奇对称性可得 \(g_+-g_-=1\)。激活矩阵 \(H\) 的第一行是 \((g_+,g_+)\)，第二行是 \((g_-,g_+)\)。下投影的两行分别为 \((g_+,-g_++g_+)=(g_+,0)\) 和 \((g_-,-g_-+g_+)=(g_-,1)\)。加偏置后输出为 \((1+g_+,-1)\) 和 \((1+g_-,0)=(g_+,0)\)。
+
+固定上游 \(G=\begin{bmatrix}1&2\\3&1\end{bmatrix}\)。等价地对标量 \(\sum_{t,c}G_{tc}\operatorname{FFN}(Z)_{tc}\) 求导。反传先沿输出通道乘 \(W_d^\mathsf T\)，再逐个隐藏元素乘 [[26#gelu-tanh-vjp|GELU 斜率]]。记 \(d_\pm=\widetilde{\operatorname{GELU}}'(\pm1)\)，约为 \(1.08296408,-0.08296408\)。
+
+$$ trace-ffn-backward
+G_H=\begin{bmatrix}-1&2\\2&1\end{bmatrix},\qquad
+G_P=\begin{bmatrix}-d_+&2d_+\\2d_-&d_+\end{bmatrix},\qquad
+G_Z=\begin{bmatrix}-d_+&0\\2d_-&0\end{bmatrix}.
+$$
+
+第 0 位置的 \(G_{H,0,0}=1\cdot1+2\cdot(-1)=-1\)。第 1 位置在同一隐藏通道乘斜率 \(d_-\)，所以得到 \(2d_-\)。上投影在输入的第 1 通道权重为零，因此 \(G_Z\) 的第 1 列为零。权重梯度是每个位置的输入行与上游行的外积之和，偏置梯度直接沿批和位置求和。比如 \((G_{W_u})_{00}=1\cdot(-d_+)+(-1)\cdot 2d_-=-d_+-2d_-\)，而 \((G_{b_u})_0=-d_++2d_-\)。
+
+| 参数 | 沿两个位置累加 | 手算结果 |
+| --- | --- | --- |
+| \(W_d\) | \(H^\mathsf T G\) | \(\begin{bmatrix}g_++3g_-&2g_++g_-\\4g_+&3g_+\end{bmatrix}\) |
+| \(b_d\) | 对 \(G\) 的每列求和 | \((4,3)\) |
+| \(W_u\) | \(Z^\mathsf T G_P\) | \(\begin{bmatrix}-d_+-2d_-&d_+\\d_++2d_-&-d_+\end{bmatrix}\) |
+| \(b_u\) | 对 \(G_P\) 的每列求和 | \((-d_++2d_-,3d_+)\) |
+
+运行 <code>python -m examples.block_gradient_trace</code>。在 <code>pre_norm.gradients</code> 中可查上、下投影和两个偏置的 12 个梯度。脚本比较显式反传、基线 Tensor 自动微分和逐坐标中心差分。它还会复算 [[27|第 27 章]] 的 LayerNorm 与两次残差。可从 [M4-v4](downloads/M4-v4.zip) 独立运行。
+
+::source examples/block_gradient_trace.py ff_vjp
+
 ## 常见错误
 
 - 沿时间轴扩维，混入未授权的跨位置路径。

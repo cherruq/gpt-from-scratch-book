@@ -125,6 +125,9 @@ def check(report_path, include_torch):
         run("22.uniform", ["-m", "examples.retrieval_lab", "--logit-gap", "0"])
         for chapter in range(23, 29):
             run(f"{chapter}.worked", ["-m", "examples.attention_labs", str(chapter)])
+        block = json.loads(run("26-27.block_trace", ["-m", "examples.block_gradient_trace"]))
+        block_reference = json.loads((ROOT / "reports" / "block-gradient-trace.json").read_text())
+        check_report_value(block, block_reference, "26-27.block_trace", atol=2e-9)
         run("28.two_positions", ["-m", "examples.two_position_check"])
         for chapter in (29, 31, 32):
             run(str(chapter), ["-m", "examples.training", str(chapter)])
@@ -170,6 +173,9 @@ def check(report_path, include_torch):
                 check_probe(output)
         controls = run("39.controls", ["-m", "examples.probe_controls"])
         run("38.objectives", ["-m", "examples.modern_objectives"])
+        paired = json.loads(run("38.paired_policy", ["-m", "examples.paired_policy_update"]))
+        policy_reference = json.loads((ROOT / "reports" / "paired-policy-update.json").read_text())
+        check_report_value(paired, policy_reference, "38.paired_policy")
         expected_controls = json.loads((ROOT / "reports" / "probe-controls.json").read_text())
         if json.loads(controls) != expected_controls:
             raise ValueError("Chapter 39 control-task replay differs from the report")

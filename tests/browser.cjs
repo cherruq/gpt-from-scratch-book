@@ -100,6 +100,14 @@ async function main() {
         await open('22.html');
         const retrievalTable = page.getByRole('table').filter({hasText: '值的加权输出'});
         assert.equal(await retrievalTable.getByRole('row').count(), 6);
+        await open('26.html');
+        const ffnGradientTable = page.getByRole('table').filter({hasText: '沿两个位置累加'});
+        assert.equal(await ffnGradientTable.getByRole('row').count(), 5);
+        await open('27.html');
+        const preNormTable = page.getByRole('table').filter({hasText: 'Pre-Norm 的反向位置'});
+        assert.equal(await preNormTable.getByRole('row').count(), 6);
+        const postNormTable = page.getByRole('table').filter({hasText: 'Post-Norm 的反向位置'});
+        assert.equal(await postNormTable.getByRole('row').count(), 6);
         await open('28.html');
         const targetTable = page.getByRole('table').filter({hasText: '单位置 NLL'});
         assert.equal(await targetTable.getByRole('row').count(), 3);
@@ -136,6 +144,12 @@ async function main() {
         await open('38.html');
         const objectiveTable = page.getByRole('table').filter({hasText: '实际最大化目标'});
         assert.equal(await objectiveTable.getByRole('row').count(), 5);
+        const policyTable = page.getByRole('table').filter({hasText: '下一个 Token 的前缀'});
+        assert.equal(await policyTable.getByRole('row').count(), 4);
+        const tokenLogTable = page.getByRole('table').filter({hasText: '第一个 Token 的 log 概率'});
+        assert.equal(await tokenLogTable.getByRole('row').count(), 7);
+        const policyStepTable = page.getByRole('table').filter({hasText: '策略更新实测'});
+        assert.equal(await policyStepTable.getByRole('cell', {name: '0.362006', exact: true}).count(), 1);
         await open('39.html');
         const controlTable = page.getByRole('table').filter({hasText: '任意标签中位数'});
         assert.equal(await controlTable.getByRole('row').filter({hasText: '新模板合计'}).count(), 2);
@@ -146,7 +160,7 @@ async function main() {
         assert.equal(await traceTable.getByRole('row').count(), 9);
         await page.getByRole('link', {name: '平均 NLL', exact: true}).click();
         assert.equal(new URL(page.url()).hash, '#eq-two-position-nll');
-        reports.checkedExperimentTables = 25;
+        reports.checkedExperimentTables = 31;
         const phone = await browser.newContext({offline: true, viewport: {width: 390, height: 844},
             isMobile: true, hasTouch: true});
         const mobile = await phone.newPage();

@@ -1,11 +1,11 @@
 {
   "python": "3.14.4",
   "torch_cases": true,
-  "passed": 113,
+  "passed": 118,
   "cases": [
     {
       "case": "01",
-      "seconds": 0.345,
+      "seconds": 0.252,
       "command": [
         "python",
         "-m",
@@ -15,7 +15,7 @@
     },
     {
       "case": "02",
-      "seconds": 0.134,
+      "seconds": 0.083,
       "command": [
         "python",
         "-m",
@@ -26,7 +26,7 @@
     },
     {
       "case": "03",
-      "seconds": 0.119,
+      "seconds": 0.086,
       "command": [
         "python",
         "-m",
@@ -37,7 +37,7 @@
     },
     {
       "case": "04",
-      "seconds": 0.124,
+      "seconds": 0.083,
       "command": [
         "python",
         "-m",
@@ -48,7 +48,7 @@
     },
     {
       "case": "05",
-      "seconds": 0.133,
+      "seconds": 0.087,
       "command": [
         "python",
         "-m",
@@ -59,7 +59,7 @@
     },
     {
       "case": "06",
-      "seconds": 0.119,
+      "seconds": 0.087,
       "command": [
         "python",
         "-m",
@@ -70,7 +70,7 @@
     },
     {
       "case": "07",
-      "seconds": 0.139,
+      "seconds": 0.086,
       "command": [
         "python",
         "-m",
@@ -81,7 +81,7 @@
     },
     {
       "case": "08",
-      "seconds": 0.17,
+      "seconds": 0.087,
       "command": [
         "python",
         "-m",
@@ -92,7 +92,7 @@
     },
     {
       "case": "09",
-      "seconds": 0.129,
+      "seconds": 0.086,
       "command": [
         "python",
         "-m",
@@ -103,7 +103,7 @@
     },
     {
       "case": "10",
-      "seconds": 0.129,
+      "seconds": 0.088,
       "command": [
         "python",
         "-m",
@@ -114,7 +114,7 @@
     },
     {
       "case": "11",
-      "seconds": 0.122,
+      "seconds": 0.09,
       "command": [
         "python",
         "-m",
@@ -125,7 +125,7 @@
     },
     {
       "case": "12",
-      "seconds": 0.137,
+      "seconds": 0.089,
       "command": [
         "python",
         "-m",
@@ -136,7 +136,7 @@
     },
     {
       "case": "13",
-      "seconds": 0.187,
+      "seconds": 0.117,
       "command": [
         "python",
         "-m",
@@ -147,7 +147,7 @@
     },
     {
       "case": "14",
-      "seconds": 0.153,
+      "seconds": 0.102,
       "command": [
         "python",
         "-m",
@@ -158,7 +158,7 @@
     },
     {
       "case": "15",
-      "seconds": 0.17,
+      "seconds": 0.094,
       "command": [
         "python",
         "-m",
@@ -169,7 +169,7 @@
     },
     {
       "case": "16",
-      "seconds": 0.168,
+      "seconds": 0.117,
       "command": [
         "python",
         "-m",
@@ -180,7 +180,7 @@
     },
     {
       "case": "17",
-      "seconds": 0.13,
+      "seconds": 0.086,
       "command": [
         "python",
         "-m",
@@ -191,7 +191,7 @@
     },
     {
       "case": "18",
-      "seconds": 0.17,
+      "seconds": 0.116,
       "command": [
         "python",
         "-m",
@@ -202,7 +202,7 @@
     },
     {
       "case": "19",
-      "seconds": 0.167,
+      "seconds": 0.097,
       "command": [
         "python",
         "-m",
@@ -213,7 +213,7 @@
     },
     {
       "case": "20",
-      "seconds": 0.144,
+      "seconds": 0.104,
       "command": [
         "python",
         "-m",
@@ -224,7 +224,7 @@
     },
     {
       "case": "21",
-      "seconds": 0.14,
+      "seconds": 0.085,
       "command": [
         "python",
         "-m",
@@ -235,7 +235,7 @@
     },
     {
       "case": "22",
-      "seconds": 0.119,
+      "seconds": 0.09,
       "command": [
         "python",
         "-m",
@@ -246,7 +246,7 @@
     },
     {
       "case": "23",
-      "seconds": 0.117,
+      "seconds": 0.086,
       "command": [
         "python",
         "-m",
@@ -257,7 +257,7 @@
     },
     {
       "case": "24",
-      "seconds": 0.131,
+      "seconds": 0.095,
       "command": [
         "python",
         "-m",
@@ -268,7 +268,7 @@
     },
     {
       "case": "25",
-      "seconds": 0.13,
+      "seconds": 0.093,
       "command": [
         "python",
         "-m",
@@ -279,7 +279,7 @@
     },
     {
       "case": "26",
-      "seconds": 0.138,
+      "seconds": 0.091,
       "command": [
         "python",
         "-m",
@@ -290,7 +290,7 @@
     },
     {
       "case": "27",
-      "seconds": 0.135,
+      "seconds": 0.091,
       "command": [
         "python",
         "-m",
@@ -301,7 +301,7 @@
     },
     {
       "case": "28",
-      "seconds": 0.154,
+      "seconds": 0.096,
       "command": [
         "python",
         "-m",
@@ -312,7 +312,7 @@
     },
     {
       "case": "02-09.shared",
-      "seconds": 0.203,
+      "seconds": 0.125,
       "command": [
         "python",
         "-m",
@@ -322,7 +322,7 @@
     },
     {
       "case": "02-09.replaced",
-      "seconds": 0.193,
+      "seconds": 0.127,
       "command": [
         "python",
         "-m",
@@ -337,7 +337,7 @@
     },
     {
       "case": "07.worked",
-      "seconds": 0.127,
+      "seconds": 0.086,
       "command": [
         "python",
         "-m",
@@ -348,7 +348,7 @@
     },
     {
       "case": "08.worked",
-      "seconds": 0.134,
+      "seconds": 0.086,
       "command": [
         "python",
         "-m",
@@ -359,7 +359,7 @@
     },
     {
       "case": "15.worked",
-      "seconds": 0.144,
+      "seconds": 0.088,
       "command": [
         "python",
         "-m",
@@ -370,7 +370,7 @@
     },
     {
       "case": "10.masked_loss",
-      "seconds": 0.131,
+      "seconds": 0.102,
       "command": [
         "python",
         "-m",
@@ -380,7 +380,7 @@
     },
     {
       "case": "11.learning_step",
-      "seconds": 0.193,
+      "seconds": 0.149,
       "command": [
         "python",
         "-m",
@@ -390,7 +390,7 @@
     },
     {
       "case": "14.step_size",
-      "seconds": 0.221,
+      "seconds": 0.146,
       "command": [
         "python",
         "-m",
@@ -402,7 +402,7 @@
     },
     {
       "case": "16.normalization",
-      "seconds": 0.157,
+      "seconds": 0.097,
       "command": [
         "python",
         "-m",
@@ -412,7 +412,7 @@
     },
     {
       "case": "17.overlap",
-      "seconds": 0.193,
+      "seconds": 0.114,
       "command": [
         "python",
         "-m",
@@ -428,7 +428,7 @@
     },
     {
       "case": "17.merge_rank",
-      "seconds": 0.311,
+      "seconds": 0.115,
       "command": [
         "python",
         "-m",
@@ -448,7 +448,7 @@
     },
     {
       "case": "18.split_bytes",
-      "seconds": 0.211,
+      "seconds": 0.123,
       "command": [
         "python",
         "-m",
@@ -460,7 +460,7 @@
     },
     {
       "case": "18.embedding",
-      "seconds": 0.236,
+      "seconds": 0.117,
       "command": [
         "python",
         "-m",
@@ -470,7 +470,7 @@
     },
     {
       "case": "19.context",
-      "seconds": 0.249,
+      "seconds": 0.134,
       "command": [
         "python",
         "-m",
@@ -482,7 +482,7 @@
     },
     {
       "case": "20.unseen",
-      "seconds": 0.321,
+      "seconds": 0.136,
       "command": [
         "python",
         "-m",
@@ -508,7 +508,7 @@
     },
     {
       "case": "21.positions",
-      "seconds": 0.349,
+      "seconds": 0.132,
       "command": [
         "python",
         "-m",
@@ -518,7 +518,7 @@
     },
     {
       "case": "22.retrieval",
-      "seconds": 0.157,
+      "seconds": 0.089,
       "command": [
         "python",
         "-m",
@@ -528,7 +528,7 @@
     },
     {
       "case": "22.uniform",
-      "seconds": 0.177,
+      "seconds": 0.085,
       "command": [
         "python",
         "-m",
@@ -540,7 +540,7 @@
     },
     {
       "case": "23.worked",
-      "seconds": 0.171,
+      "seconds": 0.089,
       "command": [
         "python",
         "-m",
@@ -551,7 +551,7 @@
     },
     {
       "case": "24.worked",
-      "seconds": 0.161,
+      "seconds": 0.089,
       "command": [
         "python",
         "-m",
@@ -562,7 +562,7 @@
     },
     {
       "case": "25.worked",
-      "seconds": 0.174,
+      "seconds": 0.108,
       "command": [
         "python",
         "-m",
@@ -573,7 +573,7 @@
     },
     {
       "case": "26.worked",
-      "seconds": 0.164,
+      "seconds": 0.091,
       "command": [
         "python",
         "-m",
@@ -584,7 +584,7 @@
     },
     {
       "case": "27.worked",
-      "seconds": 0.342,
+      "seconds": 0.13,
       "command": [
         "python",
         "-m",
@@ -595,7 +595,7 @@
     },
     {
       "case": "28.worked",
-      "seconds": 0.253,
+      "seconds": 0.11,
       "command": [
         "python",
         "-m",
@@ -605,8 +605,18 @@
       "stdout": "{\n  \"logits_error\": 0.0,\n  \"tied_gradient_error\": 5.551115123125783e-17,\n  \"row1_input\": -0.030898781135197145,\n  \"row1_head\": 0.3296690064173126,\n  \"row1_tied\": 0.2987702252821155,\n  \"row7_input\": 0.0,\n  \"row7_head\": -0.07082212776928998\n}"
     },
     {
+      "case": "26-27.block_trace",
+      "seconds": 0.148,
+      "command": [
+        "python",
+        "-m",
+        "examples.block_gradient_trace"
+      ],
+      "stdout": "{\n  \"pre_norm\": {\n    \"forward\": {\n      \"attention_input\": [\n        [\n          1.0,\n          -1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"values\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          -1.0,\n          -1.0\n        ]\n      ],\n      \"attention\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          0.0,\n          0.0\n        ]\n      ],\n      \"first_sum\": [\n        [\n          2.0,\n          1.0\n        ],\n        [\n          0.0,\n          1.0\n        ]\n      ],\n      \"ffn_input\": [\n        [\n          1.0,\n          -1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"pre\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"hidden\": [\n        [\n          0.8411919906082768,\n          0.8411919906082768\n        ],\n        [\n          -0.1588080093917233,\n          0.8411919906082768\n        ]\n      ],\n      \"ffn_output\": [\n        [\n          1.8411919906082768,\n          -1.0\n        ],\n        [\n          0.8411919906082768,\n          0.0\n        ]\n      ],\n      \"second_sum\": [\n        [\n          3.8411919906082765,\n          0.0\n        ],\n        [\n          0.8411919906082768,\n          1.0\n        ]\n      ],\n      \"y\": [\n        [\n          3.8411919906082765,\n          0.0\n        ],\n        [\n          0.8411919906082768,\n          1.0\n        ]\n      ]\n    },\n    \"paths\": {\n      \"pre_grad\": [\n        [\n          -1.0829640838457826,\n          2.165928167691565\n        ],\n        [\n          -0.16592816769156515,\n          1.0829640838457826\n        ]\n      ],\n      \"ffn_skip\": [\n        [\n          1.0,\n          2.0\n        ],\n        [\n          3.0,\n          1.0\n        ]\n      ],\n      \"ffn_branch\": [\n        [\n          -0.812223062884337,\n          0.812223062884337\n        ],\n        [\n          -0.12444612576867387,\n          0.12444612576867387\n        ]\n      ],\n      \"attention_skip\": [\n        [\n          0.187776937115663,\n          2.812223062884337\n        ],\n        [\n          2.875553874231326,\n          1.124446125768674\n        ]\n      ],\n      \"attention_branch\": [\n        [\n          3.75,\n          -3.75\n        ],\n        [\n          1.5,\n          -1.5\n        ]\n      ]\n    },\n    \"gradients\": {\n      \"down_weight\": [\n        [\n          0.3647679624331069,\n          1.5235759718248303\n        ],\n        [\n          3.364767962433107,\n          2.5235759718248305\n        ]\n      ],\n      \"down_bias\": [\n        4.0,\n        3.0\n      ],\n      \"up_weight\": [\n        [\n          -0.9170359161542174,\n          1.0829640838457826\n        ],\n        [\n          0.9170359161542174,\n          -1.0829640838457826\n        ]\n      ],\n      \"up_bias\": [\n        -1.2488922515373477,\n        3.248892251537348\n      ],\n      \"ln2_gain\": [\n        -0.4585179580771087,\n        0.0\n      ],\n      \"ln2_bias\": [\n        -1.2488922515373477,\n        0.0\n      ],\n      \"value\": [\n        [\n          0.187776937115663,\n          2.812223062884337\n        ],\n        [\n          -0.187776937115663,\n          -2.812223062884337\n        ]\n      ],\n      \"ln1_gain\": [\n        1.5,\n        0.0\n      ],\n      \"ln1_bias\": [\n        7.0,\n        0.0\n      ],\n      \"x\": [\n        [\n          3.937776937115663,\n          -0.9377769371156628\n        ],\n        [\n          4.375553874231326,\n          -0.375553874231326\n        ]\n      ]\n    },\n    \"differenced\": 28,\n    \"difference_errors\": {\n      \"x\": 5.534583902289114e-11,\n      \"value\": 3.9330066980980405e-11,\n      \"up_weight\": 2.7201463304038498e-11,\n      \"up_bias\": 4.2298164970588914e-11,\n      \"down_weight\": 4.0178527171974565e-11,\n      \"down_bias\": 2.6204816094832495e-11,\n      \"ln1_gain\": 3.203104448346039e-11,\n      \"ln1_bias\": 1.4486190025309043e-12,\n      \"ln2_gain\": 3.080818933298701e-11,\n      \"ln2_bias\": 1.0990985899184125e-11\n    }\n  },\n  \"post_norm\": {\n    \"forward\": {\n      \"attention_input\": [\n        [\n          1.0,\n          0.0\n        ],\n        [\n          0.0,\n          1.0\n        ]\n      ],\n      \"values\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          0.0,\n          0.0\n        ]\n      ],\n      \"attention\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          0.5,\n          0.5\n        ]\n      ],\n      \"first_sum\": [\n        [\n          2.0,\n          1.0\n        ],\n        [\n          0.5,\n          1.5\n        ]\n      ],\n      \"ffn_input\": [\n        [\n          1.0,\n          -1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"pre\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"hidden\": [\n        [\n          0.8411919906082768,\n          0.8411919906082768\n        ],\n        [\n          -0.1588080093917233,\n          0.8411919906082768\n        ]\n      ],\n      \"ffn_output\": [\n        [\n          1.8411919906082768,\n          -1.0\n        ],\n        [\n          0.8411919906082768,\n          0.0\n        ]\n      ],\n      \"second_sum\": [\n        [\n          2.8411919906082765,\n          -2.0\n        ],\n        [\n          -0.15880800939172324,\n          1.0\n        ]\n      ],\n      \"y\": [\n        [\n          1.883107301252516,\n          -1.883107301252516\n        ],\n        [\n          -1.1121279848359282,\n          1.1121279848359282\n        ]\n      ]\n    },\n    \"paths\": {\n      \"pre_grad\": [\n        [\n          -0.09560345689261704,\n          0.04780172844630852\n        ],\n        [\n          -0.2200093911414947,\n          -1.4359362369257882\n        ]\n      ],\n      \"ffn_skip\": [\n        [\n          -0.04413971724395214,\n          0.04413971724395214\n        ],\n        [\n          1.3259315413550412,\n          -1.3259315413550408\n        ]\n      ],\n      \"ffn_branch\": [\n        [\n          -0.09560345689261704,\n          0.0\n        ],\n        [\n          -0.2200093911414947,\n          0.0\n        ]\n      ],\n      \"attention_skip\": [\n        [\n          -0.13791216853539098,\n          0.13791216853539098\n        ],\n        [\n          1.8238902686764404,\n          -1.8238902686764404\n        ]\n      ],\n      \"attention_branch\": [\n        [\n          0.0,\n          0.0\n        ],\n        [\n          0.0,\n          0.0\n        ]\n      ]\n    },\n    \"gradients\": {\n      \"ln2_gain\": [\n        -0.7266383266276343,\n        -1.327043308834552\n      ],\n      \"ln2_bias\": [\n        4.0,\n        3.0\n      ],\n      \"down_weight\": [\n        [\n          -0.2476985252856201,\n          0.24769852528562003\n        ],\n        [\n          1.0782330160694211,\n          -1.078233016069421\n        ]\n      ],\n      \"down_bias\": [\n        1.281791824111089,\n        -1.2817918241110886\n      ],\n      \"up_weight\": [\n        [\n          0.12440593424887766,\n          1.4837379653720968\n        ],\n        [\n          -0.12440593424887766,\n          -1.4837379653720968\n        ]\n      ],\n      \"up_bias\": [\n        -0.3156128480341117,\n        -1.3881345084794796\n      ],\n      \"ln1_gain\": [\n        -0.6228326621750578,\n        -0.6850356292994965\n      ],\n      \"ln1_bias\": [\n        0.9661789760769774,\n        -1.2817918241110886\n      ],\n      \"value\": [\n        [\n          0.7740329658028292,\n          -0.7740329658028292\n        ],\n        [\n          0.9119451343382202,\n          -0.9119451343382202\n        ]\n      ],\n      \"x\": [\n        [\n          -0.13791216853539098,\n          0.13791216853539098\n        ],\n        [\n          1.8238902686764404,\n          -1.8238902686764404\n        ]\n      ]\n    },\n    \"differenced\": 28,\n    \"difference_errors\": {\n      \"x\": 1.3857981429055144e-10,\n      \"value\": 8.040279553256369e-11,\n      \"up_weight\": 6.085711101722069e-11,\n      \"up_bias\": 4.4460768400256256e-11,\n      \"down_weight\": 4.689360011411736e-11,\n      \"down_bias\": 3.7026604005063746e-11,\n      \"ln1_gain\": 1.9043544519092848e-11,\n      \"ln1_bias\": 3.7026604005063746e-11,\n      \"ln2_gain\": 3.700706407983034e-11,\n      \"ln2_bias\": 2.6204816094832495e-11\n    }\n  }\n}"
+    },
+    {
       "case": "28.two_positions",
-      "seconds": 0.241,
+      "seconds": 0.162,
       "command": [
         "python",
         "-m",
@@ -616,7 +626,7 @@
     },
     {
       "case": "29",
-      "seconds": 0.148,
+      "seconds": 0.118,
       "command": [
         "python",
         "-m",
@@ -627,7 +637,7 @@
     },
     {
       "case": "31",
-      "seconds": 0.145,
+      "seconds": 0.109,
       "command": [
         "python",
         "-m",
@@ -638,7 +648,7 @@
     },
     {
       "case": "32",
-      "seconds": 0.211,
+      "seconds": 0.117,
       "command": [
         "python",
         "-m",
@@ -649,7 +659,7 @@
     },
     {
       "case": "32.heldout",
-      "seconds": 0.94,
+      "seconds": 0.5,
       "command": [
         "python",
         "-m",
@@ -659,7 +669,7 @@
     },
     {
       "case": "29.worked",
-      "seconds": 0.271,
+      "seconds": 0.113,
       "command": [
         "python",
         "-m",
@@ -670,7 +680,7 @@
     },
     {
       "case": "30.worked",
-      "seconds": 1.998,
+      "seconds": 1.228,
       "command": [
         "python",
         "-m",
@@ -681,7 +691,7 @@
     },
     {
       "case": "30.fit",
-      "seconds": 0.526,
+      "seconds": 0.386,
       "command": [
         "python",
         "-m",
@@ -690,7 +700,7 @@
         "--config",
         "configs/quick.json",
         "--checkpoint",
-        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz",
+        "/tmp/gpt-book-replay-a3tkkczp/cpu.npz",
         "--steps",
         "60"
       ],
@@ -698,7 +708,7 @@
     },
     {
       "case": "30.resume",
-      "seconds": 0.519,
+      "seconds": 0.377,
       "command": [
         "python",
         "-m",
@@ -707,21 +717,21 @@
         "--config",
         "configs/quick.json",
         "--checkpoint",
-        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz",
+        "/tmp/gpt-book-replay-a3tkkczp/cpu.npz",
         "--resume"
       ],
       "stdout": "{\"step\": 60, \"validation_nll\": 2.891880959370182, \"validation_ppl\": 18.02718613605048, \"parameters\": 7776, \"validation_tokens\": 1152}\n{\"step\": 90, \"train_batch_nll\": 2.0114725593109397, \"gradient_norm\": 1.8921376796584934}\n{\"step\": 90, \"validation_nll\": 2.0881497625725363, \"validation_ppl\": 8.069969982001608, \"parameters\": 7776, \"validation_tokens\": 1152}\n{\"step\": 120, \"train_batch_nll\": 1.6696332095410824, \"gradient_norm\": 1.3675897860787096}\n{\"step\": 120, \"validation_nll\": 1.530466890317098, \"validation_ppl\": 4.620333507769363, \"parameters\": 7776, \"validation_tokens\": 1152}"
     },
     {
       "case": "30.generate",
-      "seconds": 0.167,
+      "seconds": 0.14,
       "command": [
         "python",
         "-m",
         "src.numpy_gpt.train",
         "generate",
         "--checkpoint",
-        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz",
+        "/tmp/gpt-book-replay-a3tkkczp/cpu.npz",
         "--prompt",
         "今早我",
         "--top-k",
@@ -732,7 +742,7 @@
     },
     {
       "case": "33",
-      "seconds": 2.501,
+      "seconds": 1.877,
       "command": [
         "python",
         "-m",
@@ -742,7 +752,7 @@
     },
     {
       "case": "33.epsilon",
-      "seconds": 1.934,
+      "seconds": 1.374,
       "command": [
         "python",
         "-m",
@@ -752,7 +762,7 @@
     },
     {
       "case": "33.cpu_runtime",
-      "seconds": 6.506,
+      "seconds": 3.988,
       "command": [
         "python",
         "-m",
@@ -763,7 +773,7 @@
     },
     {
       "case": "34.fit",
-      "seconds": 15.261,
+      "seconds": 9.996,
       "command": [
         "python",
         "-m",
@@ -772,21 +782,21 @@
         "--config",
         "configs/larger.json",
         "--checkpoint",
-        "/tmp/gpt-book-replay-6f53fo0u/cpu.pt",
+        "/tmp/gpt-book-replay-a3tkkczp/cpu.pt",
         "--sdpa"
       ],
       "stdout": "{\"step\": 0, \"validation_nll\": 4.823092937469482, \"validation_ppl\": 124.34910060706811, \"parameters\": 825600, \"validation_tokens\": 1024}\n{\"step\": 50, \"train_batch_nll\": 0.5195045471191406, \"gradient_norm\": 0.7683634161949158}\n{\"step\": 50, \"validation_nll\": 0.528267502784729, \"validation_ppl\": 1.6959914613653642, \"parameters\": 825600, \"validation_tokens\": 1024}\n{\"step\": 100, \"train_batch_nll\": 0.1305125206708908, \"gradient_norm\": 0.21461544930934906}\n{\"step\": 100, \"validation_nll\": 0.1693153828382492, \"validation_ppl\": 1.1844936489904476, \"parameters\": 825600, \"validation_tokens\": 1024}\n{\"step\": 150, \"train_batch_nll\": 0.12004314363002777, \"gradient_norm\": 0.22296881675720215}\n{\"step\": 150, \"validation_nll\": 0.13034414499998093, \"validation_ppl\": 1.1392203728653307, \"parameters\": 825600, \"validation_tokens\": 1024}"
     },
     {
       "case": "34.generate",
-      "seconds": 2.277,
+      "seconds": 1.374,
       "command": [
         "python",
         "-m",
         "src.torch_gpt.train",
         "generate",
         "--checkpoint",
-        "/tmp/gpt-book-replay-6f53fo0u/cpu.pt",
+        "/tmp/gpt-book-replay-a3tkkczp/cpu.pt",
         "--prompt",
         "今早我",
         "--top-k",
@@ -796,95 +806,95 @@
     },
     {
       "case": "34.resume_compare",
-      "seconds": 33.8,
+      "seconds": 25.821,
       "command": [
         "python",
         "-m",
         "examples.torch_resume_lab"
       ],
-      "stdout": "{\n  \"split_step\": 150,\n  \"final_step\": 180,\n  \"training_targets_per_update\": 512,\n  \"checkpoint_validation\": {\n    \"step\": 150,\n    \"validation_nll\": 0.13034414499998093,\n    \"validation_ppl\": 1.1392203728653307,\n    \"parameters\": 825600,\n    \"validation_tokens\": 1024\n  },\n  \"first_resume_log\": {\n    \"step\": 150,\n    \"validation_nll\": 0.13034414499998093,\n    \"validation_ppl\": 1.1392203728653307,\n    \"parameters\": 825600,\n    \"validation_tokens\": 1024\n  },\n  \"next_training_window_indices\": [\n    759,\n    959,\n    910,\n    165\n  ],\n  \"continuous_log\": [\n    {\n      \"step\": 0,\n      \"validation_nll\": 4.823092937469482,\n      \"validation_ppl\": 124.34910060706811,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 50,\n      \"train_batch_nll\": 0.5195045471191406,\n      \"gradient_norm\": 0.7683634161949158\n    },\n    {\n      \"step\": 50,\n      \"validation_nll\": 0.528267502784729,\n      \"validation_ppl\": 1.6959914613653642,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 100,\n      \"train_batch_nll\": 0.1305125206708908,\n      \"gradient_norm\": 0.21461544930934906\n    },\n    {\n      \"step\": 100,\n      \"validation_nll\": 0.1693153828382492,\n      \"validation_ppl\": 1.1844936489904476,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 150,\n      \"train_batch_nll\": 0.12004314363002777,\n      \"gradient_norm\": 0.22296881675720215\n    },\n    {\n      \"step\": 150,\n      \"validation_nll\": 0.13034414499998093,\n      \"validation_ppl\": 1.1392203728653307,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 180,\n      \"train_batch_nll\": 0.0942910686135292,\n      \"gradient_norm\": 0.18053409457206726\n    },\n    {\n      \"step\": 180,\n      \"validation_nll\": 0.1217413879930973,\n      \"validation_ppl\": 1.1294619715805674,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    }\n  ],\n  \"resumed_log\": [\n    {\n      \"step\": 150,\n      \"validation_nll\": 0.13034414499998093,\n      \"validation_ppl\": 1.1392203728653307,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 180,\n      \"train_batch_nll\": 0.0942910686135292,\n      \"gradient_norm\": 0.18053409457206726\n    },\n    {\n      \"step\": 180,\n      \"validation_nll\": 0.1217413879930973,\n      \"validation_ppl\": 1.1294619715805674,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    }\n  ],\n  \"same_state\": [\n    \"settings\",\n    \"step\",\n    \"parameters\",\n    \"optimizer\",\n    \"rng\",\n    \"tokenizer\"\n  ],\n  \"optimizer_steps\": [\n    180\n  ],\n  \"settings\": {\n    \"shape\": {\n      \"vocab\": 124,\n      \"context\": 128,\n      \"channels\": 128,\n      \"heads\": 4,\n      \"hidden\": 512,\n      \"layers\": 4\n    },\n    \"fingerprint\": \"65d85148af501de3f922b64c14803e3d527a9decec479932774eece4b2931d84\",\n    \"batch_size\": 4,\n    \"lr\": 0.001,\n    \"dtype\": \"torch.float32\",\n    \"sdpa\": true,\n    \"format\": 1\n  },\n  \"seconds\": {\n    \"continuous\": 14.560020789009286,\n    \"before_resume\": 11.539330303989118,\n    \"resume\": 2.54770831100177\n  },\n  \"prompt\": \"今早我\",\n  \"generation\": \"今早我走到街角，看见了冬雪。我在纸上写下地点和天气，给\"\n}"
+      "stdout": "{\n  \"split_step\": 150,\n  \"final_step\": 180,\n  \"training_targets_per_update\": 512,\n  \"checkpoint_validation\": {\n    \"step\": 150,\n    \"validation_nll\": 0.13034414499998093,\n    \"validation_ppl\": 1.1392203728653307,\n    \"parameters\": 825600,\n    \"validation_tokens\": 1024\n  },\n  \"first_resume_log\": {\n    \"step\": 150,\n    \"validation_nll\": 0.13034414499998093,\n    \"validation_ppl\": 1.1392203728653307,\n    \"parameters\": 825600,\n    \"validation_tokens\": 1024\n  },\n  \"next_training_window_indices\": [\n    759,\n    959,\n    910,\n    165\n  ],\n  \"continuous_log\": [\n    {\n      \"step\": 0,\n      \"validation_nll\": 4.823092937469482,\n      \"validation_ppl\": 124.34910060706811,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 50,\n      \"train_batch_nll\": 0.5195045471191406,\n      \"gradient_norm\": 0.7683634161949158\n    },\n    {\n      \"step\": 50,\n      \"validation_nll\": 0.528267502784729,\n      \"validation_ppl\": 1.6959914613653642,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 100,\n      \"train_batch_nll\": 0.1305125206708908,\n      \"gradient_norm\": 0.21461544930934906\n    },\n    {\n      \"step\": 100,\n      \"validation_nll\": 0.1693153828382492,\n      \"validation_ppl\": 1.1844936489904476,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 150,\n      \"train_batch_nll\": 0.12004314363002777,\n      \"gradient_norm\": 0.22296881675720215\n    },\n    {\n      \"step\": 150,\n      \"validation_nll\": 0.13034414499998093,\n      \"validation_ppl\": 1.1392203728653307,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 180,\n      \"train_batch_nll\": 0.0942910686135292,\n      \"gradient_norm\": 0.18053409457206726\n    },\n    {\n      \"step\": 180,\n      \"validation_nll\": 0.1217413879930973,\n      \"validation_ppl\": 1.1294619715805674,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    }\n  ],\n  \"resumed_log\": [\n    {\n      \"step\": 150,\n      \"validation_nll\": 0.13034414499998093,\n      \"validation_ppl\": 1.1392203728653307,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    },\n    {\n      \"step\": 180,\n      \"train_batch_nll\": 0.0942910686135292,\n      \"gradient_norm\": 0.18053409457206726\n    },\n    {\n      \"step\": 180,\n      \"validation_nll\": 0.1217413879930973,\n      \"validation_ppl\": 1.1294619715805674,\n      \"parameters\": 825600,\n      \"validation_tokens\": 1024\n    }\n  ],\n  \"same_state\": [\n    \"settings\",\n    \"step\",\n    \"parameters\",\n    \"optimizer\",\n    \"rng\",\n    \"tokenizer\"\n  ],\n  \"optimizer_steps\": [\n    180\n  ],\n  \"settings\": {\n    \"shape\": {\n      \"vocab\": 124,\n      \"context\": 128,\n      \"channels\": 128,\n      \"heads\": 4,\n      \"hidden\": 512,\n      \"layers\": 4\n    },\n    \"fingerprint\": \"65d85148af501de3f922b64c14803e3d527a9decec479932774eece4b2931d84\",\n    \"batch_size\": 4,\n    \"lr\": 0.001,\n    \"dtype\": \"torch.float32\",\n    \"sdpa\": true,\n    \"format\": 1\n  },\n  \"seconds\": {\n    \"continuous\": 10.660292502027005,\n    \"before_resume\": 9.27073834600742,\n    \"resume\": 2.3127373429888394\n  },\n  \"prompt\": \"今早我\",\n  \"generation\": \"今早我走到街角，看见了冬雪。我在纸上写下地点和天气，给\"\n}"
     },
     {
       "case": "35",
-      "seconds": 0.15,
+      "seconds": 0.144,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "35",
         "--checkpoint",
-        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz"
+        "/tmp/gpt-book-replay-a3tkkczp/cpu.npz"
       ],
       "stdout": "{\n  \"cache_bytes\": 1024,\n  \"logits_max_abs\": 1.3877787807814457e-17\n}"
     },
     {
       "case": "36",
-      "seconds": 0.147,
+      "seconds": 0.14,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "36",
         "--checkpoint",
-        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz"
+        "/tmp/gpt-book-replay-a3tkkczp/cpu.npz"
       ],
       "stdout": "{\n  \"block_shape\": [\n    1,\n    2,\n    4\n  ],\n  \"block_input_gradient_finite\": true,\n  \"moe\": [\n    [\n      [\n        2.0,\n        0.0\n      ]\n    ]\n  ],\n  \"router_auxiliary\": 1.7615941559557646,\n  \"load\": [\n    1.0,\n    0.0\n  ]\n}"
     },
     {
       "case": "37",
-      "seconds": 0.258,
+      "seconds": 0.278,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "37",
         "--checkpoint",
-        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz"
+        "/tmp/gpt-book-replay-a3tkkczp/cpu.npz"
       ],
       "stdout": "{\n  \"attention\": [\n    1.5105430578904047,\n    1.519097323241473\n  ],\n  \"online_error\": 2.220446049250313e-16,\n  \"quantization_error\": 0.0015748031496062853,\n  \"decode_frequency\": [\n    0.5926,\n    0.3086,\n    0.0988\n  ],\n  \"forward_flops_config_larger\": 955777024\n}"
     },
     {
       "case": "38",
-      "seconds": 0.147,
+      "seconds": 0.155,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "38",
         "--checkpoint",
-        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz"
+        "/tmp/gpt-book-replay-a3tkkczp/cpu.npz"
       ],
       "stdout": "{\n  \"answers\": [\n    1,\n    0\n  ],\n  \"probability_of_correct\": [\n    0.9878618408739785,\n    0.9896121743736312\n  ],\n  \"dpo_zero_margin\": 0.6931471805599453,\n  \"dpo_policy_log_odds_1\": 0.6443966600735709\n}"
     },
     {
       "case": "39",
-      "seconds": 0.249,
+      "seconds": 0.257,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "39",
         "--checkpoint",
-        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz"
+        "/tmp/gpt-book-replay-a3tkkczp/cpu.npz"
       ],
       "stdout": "{\n  \"probe_accuracy\": 0.875,\n  \"probe_validation_count\": 8,\n  \"candidate\": \"春\",\n  \"original\": 0.00461917578441873,\n  \"other_context\": 0.004870654194638197,\n  \"ablation\": 0.0051338348598699984,\n  \"attention_row\": [\n    0.14621923700079117,\n    0.129789734273381,\n    0.07366986252126098,\n    0.014352334172815133,\n    0.10975292979413492,\n    0.014212973676080943,\n    0.06370329498068651,\n    0.09106050897005238,\n    0.007523542396894128,\n    0.05448801598366693,\n    0.10804626157152464,\n    0.18718130465871113\n  ],\n  \"attention_tokens\": [\n    \"BOS\",\n    \"今\",\n    \"早\",\n    \"我\",\n    \"走\",\n    \"到\",\n    \"山\",\n    \"间\",\n    \"，\",\n    \"看\",\n    \"见\",\n    \"了\"\n  ]\n}"
     },
     {
       "case": "40",
-      "seconds": 0.396,
+      "seconds": 0.443,
       "command": [
         "python",
         "-m",
         "examples.modern",
         "40",
         "--checkpoint",
-        "/tmp/gpt-book-replay-6f53fo0u/cpu.npz"
+        "/tmp/gpt-book-replay-a3tkkczp/cpu.npz"
       ],
       "stdout": "{\n  \"logits_shape\": [\n    2,\n    4,\n    8\n  ],\n  \"loss_before\": 2.0904280137308087,\n  \"loss_after\": 0.015276009744665926,\n  \"generated\": \"春夏秋冬春夏秋冬\",\n  \"cache_bytes\": 1024,\n  \"logits_max_abs\": 1.3877787807814457e-17\n}"
     },
     {
       "case": "39.controls",
-      "seconds": 0.933,
+      "seconds": 0.832,
       "command": [
         "python",
         "-m",
@@ -894,7 +904,7 @@
     },
     {
       "case": "38.objectives",
-      "seconds": 0.126,
+      "seconds": 0.107,
       "command": [
         "python",
         "-m",
@@ -903,8 +913,18 @@
       "stdout": "{\n  \"routing\": {\n    \"load\": [\n      0.6666666666666666,\n      0.3333333333333333\n    ],\n    \"auxiliary\": 1.0555555555555554,\n    \"task_router_gradient\": [\n      [\n        0.0,\n        0.0\n      ],\n      [\n        0.0,\n        0.0\n      ]\n    ],\n    \"aux_router_gradient\": [\n      [\n        0.08333333333333326,\n        -0.08333333333333334\n      ],\n      [\n        0.041666666666666644,\n        -0.04166666666666671\n      ]\n    ],\n    \"resources\": [\n      {\n        \"name\": \"MHA\",\n        \"query_heads\": 4,\n        \"kv_heads\": 4,\n        \"projection_weights\": 1024,\n        \"cache_bytes\": 16384\n      },\n      {\n        \"name\": \"GQA\",\n        \"query_heads\": 4,\n        \"kv_heads\": 2,\n        \"projection_weights\": 768,\n        \"cache_bytes\": 8192\n      },\n      {\n        \"name\": \"MQA\",\n        \"query_heads\": 4,\n        \"kv_heads\": 1,\n        \"projection_weights\": 640,\n        \"cache_bytes\": 4096\n      }\n    ]\n  },\n  \"efficiency\": {\n    \"old_mass\": 1.3333333333333333,\n    \"old_accumulator\": 2.0,\n    \"rescale\": 0.5000000000000001,\n    \"new_mass\": 1.6666666666666667,\n    \"new_accumulator\": 5.0,\n    \"streamed\": 3.0,\n    \"shifted\": 2.999999999999983,\n    \"acceptance\": 0.7,\n    \"accepted_mass\": [\n      0.3,\n      0.3,\n      0.1\n    ],\n    \"rejection_distribution\": [\n      1.0,\n      0.0,\n      0.0\n    ],\n    \"combined\": [\n      0.6,\n      0.3,\n      0.1\n    ]\n  },\n  \"policy\": {\n    \"sft_loss\": 1.3862943611198906,\n    \"sft_gradients\": [\n      [\n        0.0,\n        0.0,\n        0.0,\n        0.0\n      ],\n      [\n        0.125,\n        0.125,\n        -0.375,\n        0.125\n      ],\n      [\n        0.125,\n        0.125,\n        0.125,\n        -0.375\n      ]\n    ],\n    \"ppo\": [\n      1.2,\n      0.7,\n      -1.3,\n      -0.8\n    ],\n    \"ppo_mean\": -0.050000000000000044,\n    \"ppo_slopes\": [\n      0.0,\n      0.9999999999954489,\n      -1.0000000000065512,\n      0.0\n    ],\n    \"group_advantage\": [\n      1.0,\n      -1.0,\n      1.0,\n      -1.0\n    ],\n    \"equal_group_advantage\": [\n      0.0,\n      0.0,\n      0.0,\n      0.0\n    ],\n    \"dpo_loss\": 0.6443966600735709,\n    \"dpo_slope\": -0.047502081252106004,\n    \"dpo_slope_error\": 2.9035801540899797e-13\n  }\n}"
     },
     {
+      "case": "38.paired_policy",
+      "seconds": 0.185,
+      "command": [
+        "python",
+        "-m",
+        "examples.paired_policy_update"
+      ],
+      "stdout": "{\n  \"beta\": 0.5,\n  \"learning_rate\": 0.6,\n  \"reference\": {\n    \"conditionals\": [\n      [\n        0.5,\n        0.5\n      ],\n      [\n        0.5,\n        0.5\n      ],\n      [\n        0.5,\n        0.5\n      ]\n    ],\n    \"token_log_probs\": [\n      [\n        -0.6931471805599453,\n        -0.6931471805599453\n      ],\n      [\n        -0.6931471805599453,\n        -0.6931471805599453\n      ],\n      [\n        -0.6931471805599453,\n        -0.6931471805599453\n      ],\n      [\n        -0.6931471805599453,\n        -0.6931471805599453\n      ]\n    ],\n    \"sequence_log_probs\": [\n      -1.3862943611198906,\n      -1.3862943611198906,\n      -1.3862943611198906,\n      -1.3862943611198906\n    ],\n    \"sequence_probs\": [\n      0.25,\n      0.25,\n      0.25,\n      0.25\n    ]\n  },\n  \"old\": {\n    \"conditionals\": [\n      [\n        0.5,\n        0.5\n      ],\n      [\n        0.7499999999999999,\n        0.25\n      ],\n      [\n        0.25,\n        0.7499999999999999\n      ]\n    ],\n    \"token_log_probs\": [\n      [\n        -0.6931471805599453,\n        -0.287682072451781\n      ],\n      [\n        -0.6931471805599453,\n        -1.3862943611198906\n      ],\n      [\n        -0.6931471805599453,\n        -1.3862943611198906\n      ],\n      [\n        -0.6931471805599453,\n        -0.287682072451781\n      ]\n    ],\n    \"sequence_log_probs\": [\n      -0.9808292530117263,\n      -2.0794415416798357,\n      -2.0794415416798357,\n      -0.9808292530117263\n    ],\n    \"sequence_probs\": [\n      0.375,\n      0.12500000000000003,\n      0.12500000000000003,\n      0.375\n    ]\n  },\n  \"current\": {\n    \"conditionals\": [\n      [\n        0.7499999999999999,\n        0.25\n      ],\n      [\n        0.6666666666666666,\n        0.3333333333333333\n      ],\n      [\n        0.5,\n        0.5\n      ]\n    ],\n    \"token_log_probs\": [\n      [\n        -0.287682072451781,\n        -0.4054651081081644\n      ],\n      [\n        -0.287682072451781,\n        -1.0986122886681098\n      ],\n      [\n        -1.3862943611198906,\n        -0.6931471805599453\n      ],\n      [\n        -1.3862943611198906,\n        -0.6931471805599453\n      ]\n    ],\n    \"sequence_log_probs\": [\n      -0.6931471805599454,\n      -1.3862943611198908,\n      -2.0794415416798357,\n      -2.0794415416798357\n    ],\n    \"sequence_probs\": [\n      0.49999999999999994,\n      0.24999999999999994,\n      0.12500000000000003,\n      0.12500000000000003\n    ]\n  },\n  \"updated\": {\n    \"conditionals\": [\n      [\n        0.7856013408596386,\n        0.2143986591403614\n      ],\n      [\n        0.6813133166428008,\n        0.31868668335719924\n      ],\n      [\n        0.47502081252106,\n        0.52497918747894\n      ]\n    ],\n    \"token_log_probs\": [\n      [\n        -0.24130581514644522,\n        -0.38373299546251843\n      ],\n      [\n        -0.24130581514644522,\n        -1.1435468426891304\n      ],\n      [\n        -1.5399181038145549,\n        -0.744396660073571\n      ],\n      [\n        -1.5399181038145549,\n        -0.6443966600735709\n      ]\n    ],\n    \"sequence_log_probs\": [\n      -0.6250388106089637,\n      -1.3848526578355758,\n      -2.284314763888126,\n      -2.1843147638881257\n    ],\n    \"sequence_probs\": [\n      0.5352406551001118,\n      0.25036068575952675,\n      0.10184382526828026,\n      0.11255483387208115\n    ]\n  },\n  \"old_ratio\": [\n    1.3333333333333333,\n    1.9999999999999993,\n    1.0,\n    0.33333333333333337\n  ],\n  \"ppo_terms\": [\n    1.2,\n    -1.0\n  ],\n  \"before_margin\": 1.3862943611198904,\n  \"after_margin\": 1.659275953279162,\n  \"loss_before\": 0.40546510810816444,\n  \"loss_after\": 0.36200573245338474,\n  \"gradient\": [\n    [\n      -0.16666666666666669,\n      0.16666666666666669\n    ],\n    [\n      -0.055555555555555566,\n      0.05555555555555556\n    ],\n    [\n      0.08333333333333334,\n      -0.08333333333333334\n    ]\n  ],\n  \"difference_error\": 2.2296331447790863e-12,\n  \"rlhf\": {\n    \"kl\": 0.17328679513998613,\n    \"reward\": [\n      0.6931471805599453,\n      0.0,\n      0.0,\n      0.0\n    ],\n    \"objective\": 0.2599301927099795,\n    \"partition\": 1.75,\n    \"optimal\": [\n      0.5714285714285714,\n      0.14285714285714285,\n      0.14285714285714285,\n      0.14285714285714285\n    ],\n    \"maximum\": 0.27980789396771133\n  }\n}"
+    },
+    {
       "case": "40.context",
-      "seconds": 0.742,
+      "seconds": 0.678,
       "command": [
         "python",
         "-m",
@@ -914,7 +934,7 @@
     },
     {
       "case": "40.two_positions_partial",
-      "seconds": 0.201,
+      "seconds": 0.181,
       "command": [
         "python",
         "-m",
@@ -926,7 +946,7 @@
     },
     {
       "case": "40.renamed",
-      "seconds": 0.894,
+      "seconds": 0.843,
       "command": [
         "python",
         "-m",
@@ -940,27 +960,27 @@
     },
     {
       "case": "35.latency",
-      "seconds": 0.585,
+      "seconds": 0.581,
       "command": [
         "python",
         "-m",
         "examples.benchmark"
       ],
-      "stdout": "{\n  \"recompute\": {\n    \"median_prefill_ms\": 1.0876220039790496,\n    \"median_decode_ms\": 1.241178993950598,\n    \"p95_decode_ms\": 1.5184576419414941\n  },\n  \"cache\": {\n    \"median_prefill_ms\": 1.2307909928495064,\n    \"median_decode_ms\": 0.9749485034262761,\n    \"p95_decode_ms\": 1.2695250079559623\n  }\n}"
+      "stdout": "{\n  \"recompute\": {\n    \"median_prefill_ms\": 1.1081864940933883,\n    \"median_decode_ms\": 1.3914935116190463,\n    \"p95_decode_ms\": 1.930985013314057\n  },\n  \"cache\": {\n    \"median_prefill_ms\": 1.0670749907149002,\n    \"median_decode_ms\": 0.8559529815101996,\n    \"p95_decode_ms\": 1.3994063352583903\n  }\n}"
     },
     {
       "case": "35.long_context_smoke",
-      "seconds": 0.363,
+      "seconds": 0.244,
       "command": [
         "python",
         "-m",
         "examples.kv_benchmark"
       ],
-      "stdout": "{\n  \"config\": {\n    \"vocab\": 32,\n    \"context\": 35,\n    \"channels\": 32,\n    \"heads\": 4,\n    \"hidden\": 96,\n    \"layers\": 2\n  },\n  \"batch\": 1,\n  \"dtype\": \"float64\",\n  \"seed\": 42,\n  \"decode_tokens\": 3,\n  \"warmups\": 1,\n  \"repetitions\": 2,\n  \"platform\": \"Linux-7.0.0-48-generic-x86_64-with-glibc2.43\",\n  \"python\": \"3.14.4\",\n  \"numpy\": \"2.3.5\",\n  \"openblas_num_threads\": \"1\",\n  \"omp_num_threads\": \"1\",\n  \"trace_calibration\": {\n    \"array_bytes\": 1048576,\n    \"observed_bytes\": 1048672\n  },\n  \"cases\": [\n    {\n      \"prompt_tokens\": 16,\n      \"max_logit_error\": 1.6653345369377348e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 2.0112045,\n            \"p95_ms\": 2.24534085,\n            \"p99_ms\": 2.26615297\n          },\n          \"decode\": {\n            \"p50_ms\": 2.109305,\n            \"p95_ms\": 2.18894075,\n            \"p99_ms\": 2.19297775\n          },\n          \"prefill_samples_ms\": [\n            2.271356,\n            1.751053\n          ],\n          \"decode_samples_ms\": [\n            [\n              2.139637,\n              2.193987,\n              1.922675\n            ],\n            [\n              2.078973,\n              2.173802,\n              2.077765\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 102958,\n            \"decode_start_bytes\": 3977,\n            \"decode_peak_bytes\": 124132,\n            \"request_peak_bytes\": 124132,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.969758,\n            \"p95_ms\": 2.0211308999999997,\n            \"p99_ms\": 2.02569738\n          },\n          \"decode\": {\n            \"p50_ms\": 1.608921,\n            \"p95_ms\": 1.6989627500000002,\n            \"p99_ms\": 1.7064181500000002\n          },\n          \"prefill_samples_ms\": [\n            1.912677,\n            2.026839\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.572118,\n              1.708282,\n              1.573719\n            ],\n            [\n              1.502135,\n              1.671005,\n              1.644123\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 100898,\n            \"decode_start_bytes\": 18890,\n            \"decode_peak_bytes\": 57078,\n            \"request_peak_bytes\": 100898,\n            \"prefill_kv_bytes\": 16384,\n            \"final_kv_bytes\": 19456,\n            \"transition_kv_lower_bound_bytes\": 37888\n          }\n        }\n      }\n    },\n    {\n      \"prompt_tokens\": 32,\n      \"max_logit_error\": 1.1102230246251565e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 2.4302435,\n            \"p95_ms\": 2.70275405,\n            \"p99_ms\": 2.72697721\n          },\n          \"decode\": {\n            \"p50_ms\": 2.2731755,\n            \"p95_ms\": 2.50572925,\n            \"p99_ms\": 2.50685145\n          },\n          \"prefill_samples_ms\": [\n            2.733033,\n            2.127454\n          ],\n          \"decode_samples_ms\": [\n            [\n              2.501521,\n              2.507132,\n              2.161654\n            ],\n            [\n              2.216846,\n              2.329505,\n              2.203393\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235064,\n            \"decode_start_bytes\": 1360,\n            \"decode_peak_bytes\": 275054,\n            \"request_peak_bytes\": 275054,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 2.407349,\n            \"p95_ms\": 2.6901605,\n            \"p99_ms\": 2.7152993\n          },\n          \"decode\": {\n            \"p50_ms\": 1.5446015,\n            \"p95_ms\": 1.73446775,\n            \"p99_ms\": 1.74402155\n          },\n          \"prefill_samples_ms\": [\n            2.721584,\n            2.093114\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.74641,\n              1.698641,\n              1.638928\n            ],\n            [\n              1.450275,\n              1.395029,\n              1.389454\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235381,\n            \"decode_start_bytes\": 35274,\n            \"decode_peak_bytes\": 90266,\n            \"request_peak_bytes\": 235381,\n            \"prefill_kv_bytes\": 32768,\n            \"final_kv_bytes\": 35840,\n            \"transition_kv_lower_bound_bytes\": 70656\n          }\n        }\n      }\n    }\n  ]\n}"
+      "stdout": "{\n  \"config\": {\n    \"vocab\": 32,\n    \"context\": 35,\n    \"channels\": 32,\n    \"heads\": 4,\n    \"hidden\": 96,\n    \"layers\": 2\n  },\n  \"batch\": 1,\n  \"dtype\": \"float64\",\n  \"seed\": 42,\n  \"decode_tokens\": 3,\n  \"warmups\": 1,\n  \"repetitions\": 2,\n  \"platform\": \"Linux-7.0.0-48-generic-x86_64-with-glibc2.43\",\n  \"python\": \"3.14.4\",\n  \"numpy\": \"2.3.5\",\n  \"openblas_num_threads\": \"1\",\n  \"omp_num_threads\": \"1\",\n  \"trace_calibration\": {\n    \"array_bytes\": 1048576,\n    \"observed_bytes\": 1048672\n  },\n  \"cases\": [\n    {\n      \"prompt_tokens\": 16,\n      \"max_logit_error\": 1.6653345369377348e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 0.9018364999999999,\n            \"p95_ms\": 0.9079758499999999,\n            \"p99_ms\": 0.90852157\n          },\n          \"decode\": {\n            \"p50_ms\": 0.935013,\n            \"p95_ms\": 1.00576,\n            \"p99_ms\": 1.0063928\n          },\n          \"prefill_samples_ms\": [\n            0.908658,\n            0.895015\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.915058,\n              0.920825,\n              0.931939\n            ],\n            [\n              1.006551,\n              1.003387,\n              0.938087\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 102958,\n            \"decode_start_bytes\": 4022,\n            \"decode_peak_bytes\": 124177,\n            \"request_peak_bytes\": 124177,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 0.982303,\n            \"p95_ms\": 1.0594861,\n            \"p99_ms\": 1.0663468200000001\n          },\n          \"decode\": {\n            \"p50_ms\": 0.7404565000000001,\n            \"p95_ms\": 0.7830984999999999,\n            \"p99_ms\": 0.7885253\n          },\n          \"prefill_samples_ms\": [\n            1.068062,\n            0.896544\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.733263,\n              0.742715,\n              0.738198\n            ],\n            [\n              0.699419,\n              0.789882,\n              0.762748\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 100898,\n            \"decode_start_bytes\": 18890,\n            \"decode_peak_bytes\": 57078,\n            \"request_peak_bytes\": 100898,\n            \"prefill_kv_bytes\": 16384,\n            \"final_kv_bytes\": 19456,\n            \"transition_kv_lower_bound_bytes\": 37888\n          }\n        }\n      }\n    },\n    {\n      \"prompt_tokens\": 32,\n      \"max_logit_error\": 1.1102230246251565e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.3095279999999998,\n            \"p95_ms\": 1.4107383999999998,\n            \"p99_ms\": 1.4197348799999998\n          },\n          \"decode\": {\n            \"p50_ms\": 1.3386535,\n            \"p95_ms\": 1.41809875,\n            \"p99_ms\": 1.42432215\n          },\n          \"prefill_samples_ms\": [\n            1.197072,\n            1.421984\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.278413,\n              1.360658,\n              1.425878\n            ],\n            [\n              1.316649,\n              1.394761,\n              1.301188\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235109,\n            \"decode_start_bytes\": 1405,\n            \"decode_peak_bytes\": 274874,\n            \"request_peak_bytes\": 274874,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.3853944999999999,\n            \"p95_ms\": 1.40700845,\n            \"p99_ms\": 1.4089296900000001\n          },\n          \"decode\": {\n            \"p50_ms\": 0.8353775,\n            \"p95_ms\": 0.91552775,\n            \"p99_ms\": 0.91820475\n          },\n          \"prefill_samples_ms\": [\n            1.361379,\n            1.40941\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.918874,\n              0.905489,\n              0.826183\n            ],\n            [\n              0.844572,\n              0.762979,\n              0.705916\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235381,\n            \"decode_start_bytes\": 35274,\n            \"decode_peak_bytes\": 90266,\n            \"request_peak_bytes\": 235381,\n            \"prefill_kv_bytes\": 32768,\n            \"final_kv_bytes\": 35840,\n            \"transition_kv_lower_bound_bytes\": 70656\n          }\n        }\n      }\n    }\n  ]\n}"
     },
     {
       "case": "M0-v1",
-      "seconds": 0.592,
+      "seconds": 0.384,
       "command": [
         "python",
         "-m",
@@ -970,7 +990,7 @@
     },
     {
       "case": "M0-v2",
-      "seconds": 0.251,
+      "seconds": 0.161,
       "command": [
         "python",
         "-m",
@@ -981,7 +1001,7 @@
     },
     {
       "case": "M0-v3",
-      "seconds": 0.186,
+      "seconds": 0.15,
       "command": [
         "python",
         "-m",
@@ -991,7 +1011,7 @@
     },
     {
       "case": "M0-v4",
-      "seconds": 0.225,
+      "seconds": 0.239,
       "command": [
         "python",
         "-m",
@@ -1001,7 +1021,7 @@
     },
     {
       "case": "M1-v1",
-      "seconds": 0.184,
+      "seconds": 0.206,
       "command": [
         "python",
         "-m",
@@ -1012,7 +1032,7 @@
     },
     {
       "case": "M1-v2",
-      "seconds": 0.256,
+      "seconds": 0.234,
       "command": [
         "python",
         "-m",
@@ -1022,7 +1042,7 @@
     },
     {
       "case": "M2-v1",
-      "seconds": 0.145,
+      "seconds": 0.163,
       "command": [
         "python",
         "-m",
@@ -1033,7 +1053,7 @@
     },
     {
       "case": "M2-v2",
-      "seconds": 0.175,
+      "seconds": 0.152,
       "command": [
         "python",
         "-m",
@@ -1044,7 +1064,7 @@
     },
     {
       "case": "M2-v3",
-      "seconds": 0.218,
+      "seconds": 0.156,
       "command": [
         "python",
         "-m",
@@ -1054,7 +1074,7 @@
     },
     {
       "case": "M3-v1",
-      "seconds": 0.169,
+      "seconds": 0.157,
       "command": [
         "python",
         "-m",
@@ -1065,7 +1085,7 @@
     },
     {
       "case": "M3-v2",
-      "seconds": 0.198,
+      "seconds": 0.186,
       "command": [
         "python",
         "-m",
@@ -1085,7 +1105,7 @@
     },
     {
       "case": "M4-v1",
-      "seconds": 0.138,
+      "seconds": 0.142,
       "command": [
         "python",
         "-m",
@@ -1096,7 +1116,7 @@
     },
     {
       "case": "M4-v2",
-      "seconds": 0.145,
+      "seconds": 0.144,
       "command": [
         "python",
         "-m",
@@ -1116,8 +1136,18 @@
       "stdout": "{\n  \"settings\": {\n    \"logit_gap\": 1.0986122886681098\n  },\n  \"x\": [\n    [\n      1.0,\n      0.0,\n      0.0,\n      2.0\n    ],\n    [\n      0.0,\n      1.0,\n      4.0,\n      0.0\n    ]\n  ],\n  \"q\": [\n    [\n      1.5536723984241867,\n      0.0\n    ],\n    [\n      0.0,\n      1.5536723984241867\n    ]\n  ],\n  \"k\": [\n    [\n      1.0,\n      0.0\n    ],\n    [\n      0.0,\n      1.0\n    ]\n  ],\n  \"v\": [\n    [\n      2.0,\n      0.0\n    ],\n    [\n      0.0,\n      4.0\n    ]\n  ],\n  \"fixed\": [\n    [\n      0.5,\n      3.0\n    ]\n  ],\n  \"base\": {\n    \"scores\": [\n      [\n        1.0986122886681098,\n        0.0\n      ]\n    ],\n    \"weights\": [\n      [\n        0.75,\n        0.25\n      ]\n    ],\n    \"output\": [\n      [\n        1.5,\n        1.0\n      ]\n    ]\n  },\n  \"query\": {\n    \"scores\": [\n      [\n        0.0,\n        1.0986122886681098\n      ]\n    ],\n    \"weights\": [\n      [\n        0.25,\n        0.75\n      ]\n    ],\n    \"output\": [\n      [\n        0.5,\n        3.0\n      ]\n    ]\n  },\n  \"keys\": {\n    \"scores\": [\n      [\n        0.0,\n        1.0986122886681098\n      ]\n    ],\n    \"weights\": [\n      [\n        0.25,\n        0.75\n      ]\n    ],\n    \"output\": [\n      [\n        0.5,\n        3.0\n      ]\n    ]\n  },\n  \"values\": {\n    \"scores\": [\n      [\n        1.0986122886681098,\n        0.0\n      ]\n    ],\n    \"weights\": [\n      [\n        0.75,\n        0.25\n      ]\n    ],\n    \"output\": [\n      [\n        0.5,\n        3.0\n      ]\n    ]\n  },\n  \"paired\": {\n    \"scores\": [\n      [\n        0.0,\n        1.0986122886681098\n      ]\n    ],\n    \"weights\": [\n      [\n        0.25,\n        0.75\n      ]\n    ],\n    \"output\": [\n      [\n        1.5,\n        1.0\n      ]\n    ]\n  },\n  \"two_queries\": {\n    \"scores\": [\n      [\n        1.0986122886681098,\n        0.0\n      ],\n      [\n        0.0,\n        1.0986122886681098\n      ]\n    ],\n    \"weights\": [\n      [\n        0.75,\n        0.25\n      ],\n      [\n        0.25,\n        0.75\n      ]\n    ],\n    \"output\": [\n      [\n        1.5,\n        1.0\n      ],\n      [\n        0.5,\n        3.0\n      ]\n    ]\n  }\n}"
     },
     {
+      "case": "M4-v4",
+      "seconds": 0.229,
+      "command": [
+        "python",
+        "-m",
+        "examples.block_gradient_trace"
+      ],
+      "stdout": "{\n  \"pre_norm\": {\n    \"forward\": {\n      \"attention_input\": [\n        [\n          1.0,\n          -1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"values\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          -1.0,\n          -1.0\n        ]\n      ],\n      \"attention\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          0.0,\n          0.0\n        ]\n      ],\n      \"first_sum\": [\n        [\n          2.0,\n          1.0\n        ],\n        [\n          0.0,\n          1.0\n        ]\n      ],\n      \"ffn_input\": [\n        [\n          1.0,\n          -1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"pre\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"hidden\": [\n        [\n          0.8411919906082768,\n          0.8411919906082768\n        ],\n        [\n          -0.1588080093917233,\n          0.8411919906082768\n        ]\n      ],\n      \"ffn_output\": [\n        [\n          1.8411919906082768,\n          -1.0\n        ],\n        [\n          0.8411919906082768,\n          0.0\n        ]\n      ],\n      \"second_sum\": [\n        [\n          3.8411919906082765,\n          0.0\n        ],\n        [\n          0.8411919906082768,\n          1.0\n        ]\n      ],\n      \"y\": [\n        [\n          3.8411919906082765,\n          0.0\n        ],\n        [\n          0.8411919906082768,\n          1.0\n        ]\n      ]\n    },\n    \"paths\": {\n      \"pre_grad\": [\n        [\n          -1.0829640838457826,\n          2.165928167691565\n        ],\n        [\n          -0.16592816769156515,\n          1.0829640838457826\n        ]\n      ],\n      \"ffn_skip\": [\n        [\n          1.0,\n          2.0\n        ],\n        [\n          3.0,\n          1.0\n        ]\n      ],\n      \"ffn_branch\": [\n        [\n          -0.812223062884337,\n          0.812223062884337\n        ],\n        [\n          -0.12444612576867387,\n          0.12444612576867387\n        ]\n      ],\n      \"attention_skip\": [\n        [\n          0.187776937115663,\n          2.812223062884337\n        ],\n        [\n          2.875553874231326,\n          1.124446125768674\n        ]\n      ],\n      \"attention_branch\": [\n        [\n          3.75,\n          -3.75\n        ],\n        [\n          1.5,\n          -1.5\n        ]\n      ]\n    },\n    \"gradients\": {\n      \"down_weight\": [\n        [\n          0.3647679624331069,\n          1.5235759718248303\n        ],\n        [\n          3.364767962433107,\n          2.5235759718248305\n        ]\n      ],\n      \"down_bias\": [\n        4.0,\n        3.0\n      ],\n      \"up_weight\": [\n        [\n          -0.9170359161542174,\n          1.0829640838457826\n        ],\n        [\n          0.9170359161542174,\n          -1.0829640838457826\n        ]\n      ],\n      \"up_bias\": [\n        -1.2488922515373477,\n        3.248892251537348\n      ],\n      \"ln2_gain\": [\n        -0.4585179580771087,\n        0.0\n      ],\n      \"ln2_bias\": [\n        -1.2488922515373477,\n        0.0\n      ],\n      \"value\": [\n        [\n          0.187776937115663,\n          2.812223062884337\n        ],\n        [\n          -0.187776937115663,\n          -2.812223062884337\n        ]\n      ],\n      \"ln1_gain\": [\n        1.5,\n        0.0\n      ],\n      \"ln1_bias\": [\n        7.0,\n        0.0\n      ],\n      \"x\": [\n        [\n          3.937776937115663,\n          -0.9377769371156628\n        ],\n        [\n          4.375553874231326,\n          -0.375553874231326\n        ]\n      ]\n    },\n    \"differenced\": 28,\n    \"difference_errors\": {\n      \"x\": 5.534583902289114e-11,\n      \"value\": 3.9330066980980405e-11,\n      \"up_weight\": 2.7201463304038498e-11,\n      \"up_bias\": 4.2298164970588914e-11,\n      \"down_weight\": 4.0178527171974565e-11,\n      \"down_bias\": 2.6204816094832495e-11,\n      \"ln1_gain\": 3.203104448346039e-11,\n      \"ln1_bias\": 1.4486190025309043e-12,\n      \"ln2_gain\": 3.080818933298701e-11,\n      \"ln2_bias\": 1.0990985899184125e-11\n    }\n  },\n  \"post_norm\": {\n    \"forward\": {\n      \"attention_input\": [\n        [\n          1.0,\n          0.0\n        ],\n        [\n          0.0,\n          1.0\n        ]\n      ],\n      \"values\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          0.0,\n          0.0\n        ]\n      ],\n      \"attention\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          0.5,\n          0.5\n        ]\n      ],\n      \"first_sum\": [\n        [\n          2.0,\n          1.0\n        ],\n        [\n          0.5,\n          1.5\n        ]\n      ],\n      \"ffn_input\": [\n        [\n          1.0,\n          -1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"pre\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"hidden\": [\n        [\n          0.8411919906082768,\n          0.8411919906082768\n        ],\n        [\n          -0.1588080093917233,\n          0.8411919906082768\n        ]\n      ],\n      \"ffn_output\": [\n        [\n          1.8411919906082768,\n          -1.0\n        ],\n        [\n          0.8411919906082768,\n          0.0\n        ]\n      ],\n      \"second_sum\": [\n        [\n          2.8411919906082765,\n          -2.0\n        ],\n        [\n          -0.15880800939172324,\n          1.0\n        ]\n      ],\n      \"y\": [\n        [\n          1.883107301252516,\n          -1.883107301252516\n        ],\n        [\n          -1.1121279848359282,\n          1.1121279848359282\n        ]\n      ]\n    },\n    \"paths\": {\n      \"pre_grad\": [\n        [\n          -0.09560345689261704,\n          0.04780172844630852\n        ],\n        [\n          -0.2200093911414947,\n          -1.4359362369257882\n        ]\n      ],\n      \"ffn_skip\": [\n        [\n          -0.04413971724395214,\n          0.04413971724395214\n        ],\n        [\n          1.3259315413550412,\n          -1.3259315413550408\n        ]\n      ],\n      \"ffn_branch\": [\n        [\n          -0.09560345689261704,\n          0.0\n        ],\n        [\n          -0.2200093911414947,\n          0.0\n        ]\n      ],\n      \"attention_skip\": [\n        [\n          -0.13791216853539098,\n          0.13791216853539098\n        ],\n        [\n          1.8238902686764404,\n          -1.8238902686764404\n        ]\n      ],\n      \"attention_branch\": [\n        [\n          0.0,\n          0.0\n        ],\n        [\n          0.0,\n          0.0\n        ]\n      ]\n    },\n    \"gradients\": {\n      \"ln2_gain\": [\n        -0.7266383266276343,\n        -1.327043308834552\n      ],\n      \"ln2_bias\": [\n        4.0,\n        3.0\n      ],\n      \"down_weight\": [\n        [\n          -0.2476985252856201,\n          0.24769852528562003\n        ],\n        [\n          1.0782330160694211,\n          -1.078233016069421\n        ]\n      ],\n      \"down_bias\": [\n        1.281791824111089,\n        -1.2817918241110886\n      ],\n      \"up_weight\": [\n        [\n          0.12440593424887766,\n          1.4837379653720968\n        ],\n        [\n          -0.12440593424887766,\n          -1.4837379653720968\n        ]\n      ],\n      \"up_bias\": [\n        -0.3156128480341117,\n        -1.3881345084794796\n      ],\n      \"ln1_gain\": [\n        -0.6228326621750578,\n        -0.6850356292994965\n      ],\n      \"ln1_bias\": [\n        0.9661789760769774,\n        -1.2817918241110886\n      ],\n      \"value\": [\n        [\n          0.7740329658028292,\n          -0.7740329658028292\n        ],\n        [\n          0.9119451343382202,\n          -0.9119451343382202\n        ]\n      ],\n      \"x\": [\n        [\n          -0.13791216853539098,\n          0.13791216853539098\n        ],\n        [\n          1.8238902686764404,\n          -1.8238902686764404\n        ]\n      ]\n    },\n    \"differenced\": 28,\n    \"difference_errors\": {\n      \"x\": 1.3857981429055144e-10,\n      \"value\": 8.040279553256369e-11,\n      \"up_weight\": 6.085711101722069e-11,\n      \"up_bias\": 4.4460768400256256e-11,\n      \"down_weight\": 4.689360011411736e-11,\n      \"down_bias\": 3.7026604005063746e-11,\n      \"ln1_gain\": 1.9043544519092848e-11,\n      \"ln1_bias\": 3.7026604005063746e-11,\n      \"ln2_gain\": 3.700706407983034e-11,\n      \"ln2_bias\": 2.6204816094832495e-11\n    }\n  }\n}"
+    },
+    {
       "case": "M5-v1",
-      "seconds": 0.14,
+      "seconds": 0.134,
       "command": [
         "python",
         "-m",
@@ -1128,7 +1158,7 @@
     },
     {
       "case": "M5-v2",
-      "seconds": 0.159,
+      "seconds": 0.148,
       "command": [
         "python",
         "-m",
@@ -1139,7 +1169,7 @@
     },
     {
       "case": "M5-v3",
-      "seconds": 0.204,
+      "seconds": 0.167,
       "command": [
         "python",
         "-m",
@@ -1148,8 +1178,18 @@
       "stdout": "{\n  \"through\": \"nll\",\n  \"checked\": 22,\n  \"max_abs_error\": 4.440892098500626e-16,\n  \"trace\": {\n    \"token_rows\": [\n      [\n        [\n          1.0,\n          0.0\n        ],\n        [\n          0.0,\n          1.0\n        ]\n      ]\n    ],\n    \"position_rows\": [\n      [\n        0.0,\n        -1.0\n      ],\n      [\n        -1.0,\n        0.0\n      ]\n    ],\n    \"embedding\": [\n      [\n        [\n          1.0,\n          -1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ]\n    ],\n    \"norm1\": [\n      [\n        [\n          0.9999999999999999,\n          -0.9999999999999999\n        ],\n        [\n          -0.9999999999999999,\n          0.9999999999999999\n        ]\n      ]\n    ],\n    \"q\": [\n      [\n        [\n          [\n            0.3884180996060466,\n            -0.3884180996060466\n          ],\n          [\n            -0.3884180996060466,\n            0.3884180996060466\n          ]\n        ]\n      ]\n    ],\n    \"k\": [\n      [\n        [\n          [\n            0.9999999999999999,\n            -0.9999999999999999\n          ],\n          [\n            -0.9999999999999999,\n            0.9999999999999999\n          ]\n        ]\n      ]\n    ],\n    \"v\": [\n      [\n        [\n          [\n            0.9999999999999998,\n            -0.9999999999999998\n          ],\n          [\n            -1.6666666666666663,\n            1.6666666666666663\n          ]\n        ]\n      ]\n    ],\n    \"scores\": [\n      [\n        [\n          [\n            0.5493061443340548,\n            -0.5493061443340548\n          ],\n          [\n            -0.5493061443340548,\n            0.5493061443340548\n          ]\n        ]\n      ]\n    ],\n    \"weights\": [\n      [\n        [\n          [\n            1.0,\n            0.0\n          ],\n          [\n            0.25,\n            0.7499999999999999\n          ]\n        ]\n      ]\n    ],\n    \"mixed\": [\n      [\n        [\n          [\n            0.9999999999999998,\n            -0.9999999999999998\n          ],\n          [\n            -0.9999999999999996,\n            0.9999999999999996\n          ]\n        ]\n      ]\n    ],\n    \"attention_out\": [\n      [\n        [\n          0.9999999999999998,\n          -0.9999999999999998\n        ],\n        [\n          -0.9999999999999996,\n          0.9999999999999996\n        ]\n      ]\n    ],\n    \"residual1\": [\n      [\n        [\n          1.9999999999999998,\n          -1.9999999999999998\n        ],\n        [\n          -1.9999999999999996,\n          1.9999999999999996\n        ]\n      ]\n    ],\n    \"norm2\": [\n      [\n        [\n          1.0000000000000002,\n          -1.0000000000000002\n        ],\n        [\n          -1.0000000000000002,\n          1.0000000000000002\n        ]\n      ]\n    ],\n    \"ffn_pre\": [\n      [\n        [\n          1.0000000000000002,\n          -1.0000000000000002\n        ],\n        [\n          -1.0000000000000002,\n          1.0000000000000002\n        ]\n      ]\n    ],\n    \"ffn_gelu\": [\n      [\n        [\n          0.841191990608277,\n          -0.15880800939172326\n        ],\n        [\n          -0.15880800939172326,\n          0.841191990608277\n        ]\n      ]\n    ],\n    \"ffn_out\": [\n      [\n        [\n          1.0000000000000002,\n          -1.0000000000000002\n        ],\n        [\n          -1.0000000000000002,\n          1.0000000000000002\n        ]\n      ]\n    ],\n    \"block_out\": [\n      [\n        [\n          3.0,\n          -3.0\n        ],\n        [\n          -3.0,\n          3.0\n        ]\n      ]\n    ],\n    \"final_norm\": [\n      [\n        [\n          0.6931471805599453,\n          -0.6931471805599453\n        ],\n        [\n          -0.6931471805599453,\n          0.6931471805599453\n        ]\n      ]\n    ],\n    \"logits\": [\n      [\n        [\n          0.6931471805599453,\n          -0.6931471805599453,\n          0.0\n        ],\n        [\n          -0.6931471805599453,\n          0.6931471805599453,\n          0.0\n        ]\n      ]\n    ],\n    \"target_probs\": [\n      [\n        0.14285714285714285,\n        0.2857142857142857\n      ]\n    ],\n    \"token_nll\": [\n      [\n        1.9459101490553135,\n        1.252762968495368\n      ]\n    ],\n    \"nll\": 1.5993365587753408\n  }\n}"
     },
     {
+      "case": "M5-v4",
+      "seconds": 0.272,
+      "command": [
+        "python",
+        "-m",
+        "examples.block_gradient_trace"
+      ],
+      "stdout": "{\n  \"pre_norm\": {\n    \"forward\": {\n      \"attention_input\": [\n        [\n          1.0,\n          -1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"values\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          -1.0,\n          -1.0\n        ]\n      ],\n      \"attention\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          0.0,\n          0.0\n        ]\n      ],\n      \"first_sum\": [\n        [\n          2.0,\n          1.0\n        ],\n        [\n          0.0,\n          1.0\n        ]\n      ],\n      \"ffn_input\": [\n        [\n          1.0,\n          -1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"pre\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"hidden\": [\n        [\n          0.8411919906082768,\n          0.8411919906082768\n        ],\n        [\n          -0.1588080093917233,\n          0.8411919906082768\n        ]\n      ],\n      \"ffn_output\": [\n        [\n          1.8411919906082768,\n          -1.0\n        ],\n        [\n          0.8411919906082768,\n          0.0\n        ]\n      ],\n      \"second_sum\": [\n        [\n          3.8411919906082765,\n          0.0\n        ],\n        [\n          0.8411919906082768,\n          1.0\n        ]\n      ],\n      \"y\": [\n        [\n          3.8411919906082765,\n          0.0\n        ],\n        [\n          0.8411919906082768,\n          1.0\n        ]\n      ]\n    },\n    \"paths\": {\n      \"pre_grad\": [\n        [\n          -1.0829640838457826,\n          2.165928167691565\n        ],\n        [\n          -0.16592816769156515,\n          1.0829640838457826\n        ]\n      ],\n      \"ffn_skip\": [\n        [\n          1.0,\n          2.0\n        ],\n        [\n          3.0,\n          1.0\n        ]\n      ],\n      \"ffn_branch\": [\n        [\n          -0.812223062884337,\n          0.812223062884337\n        ],\n        [\n          -0.12444612576867387,\n          0.12444612576867387\n        ]\n      ],\n      \"attention_skip\": [\n        [\n          0.187776937115663,\n          2.812223062884337\n        ],\n        [\n          2.875553874231326,\n          1.124446125768674\n        ]\n      ],\n      \"attention_branch\": [\n        [\n          3.75,\n          -3.75\n        ],\n        [\n          1.5,\n          -1.5\n        ]\n      ]\n    },\n    \"gradients\": {\n      \"down_weight\": [\n        [\n          0.3647679624331069,\n          1.5235759718248303\n        ],\n        [\n          3.364767962433107,\n          2.5235759718248305\n        ]\n      ],\n      \"down_bias\": [\n        4.0,\n        3.0\n      ],\n      \"up_weight\": [\n        [\n          -0.9170359161542174,\n          1.0829640838457826\n        ],\n        [\n          0.9170359161542174,\n          -1.0829640838457826\n        ]\n      ],\n      \"up_bias\": [\n        -1.2488922515373477,\n        3.248892251537348\n      ],\n      \"ln2_gain\": [\n        -0.4585179580771087,\n        0.0\n      ],\n      \"ln2_bias\": [\n        -1.2488922515373477,\n        0.0\n      ],\n      \"value\": [\n        [\n          0.187776937115663,\n          2.812223062884337\n        ],\n        [\n          -0.187776937115663,\n          -2.812223062884337\n        ]\n      ],\n      \"ln1_gain\": [\n        1.5,\n        0.0\n      ],\n      \"ln1_bias\": [\n        7.0,\n        0.0\n      ],\n      \"x\": [\n        [\n          3.937776937115663,\n          -0.9377769371156628\n        ],\n        [\n          4.375553874231326,\n          -0.375553874231326\n        ]\n      ]\n    },\n    \"differenced\": 28,\n    \"difference_errors\": {\n      \"x\": 5.534583902289114e-11,\n      \"value\": 3.9330066980980405e-11,\n      \"up_weight\": 2.7201463304038498e-11,\n      \"up_bias\": 4.2298164970588914e-11,\n      \"down_weight\": 4.0178527171974565e-11,\n      \"down_bias\": 2.6204816094832495e-11,\n      \"ln1_gain\": 3.203104448346039e-11,\n      \"ln1_bias\": 1.4486190025309043e-12,\n      \"ln2_gain\": 3.080818933298701e-11,\n      \"ln2_bias\": 1.0990985899184125e-11\n    }\n  },\n  \"post_norm\": {\n    \"forward\": {\n      \"attention_input\": [\n        [\n          1.0,\n          0.0\n        ],\n        [\n          0.0,\n          1.0\n        ]\n      ],\n      \"values\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          0.0,\n          0.0\n        ]\n      ],\n      \"attention\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          0.5,\n          0.5\n        ]\n      ],\n      \"first_sum\": [\n        [\n          2.0,\n          1.0\n        ],\n        [\n          0.5,\n          1.5\n        ]\n      ],\n      \"ffn_input\": [\n        [\n          1.0,\n          -1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"pre\": [\n        [\n          1.0,\n          1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ],\n      \"hidden\": [\n        [\n          0.8411919906082768,\n          0.8411919906082768\n        ],\n        [\n          -0.1588080093917233,\n          0.8411919906082768\n        ]\n      ],\n      \"ffn_output\": [\n        [\n          1.8411919906082768,\n          -1.0\n        ],\n        [\n          0.8411919906082768,\n          0.0\n        ]\n      ],\n      \"second_sum\": [\n        [\n          2.8411919906082765,\n          -2.0\n        ],\n        [\n          -0.15880800939172324,\n          1.0\n        ]\n      ],\n      \"y\": [\n        [\n          1.883107301252516,\n          -1.883107301252516\n        ],\n        [\n          -1.1121279848359282,\n          1.1121279848359282\n        ]\n      ]\n    },\n    \"paths\": {\n      \"pre_grad\": [\n        [\n          -0.09560345689261704,\n          0.04780172844630852\n        ],\n        [\n          -0.2200093911414947,\n          -1.4359362369257882\n        ]\n      ],\n      \"ffn_skip\": [\n        [\n          -0.04413971724395214,\n          0.04413971724395214\n        ],\n        [\n          1.3259315413550412,\n          -1.3259315413550408\n        ]\n      ],\n      \"ffn_branch\": [\n        [\n          -0.09560345689261704,\n          0.0\n        ],\n        [\n          -0.2200093911414947,\n          0.0\n        ]\n      ],\n      \"attention_skip\": [\n        [\n          -0.13791216853539098,\n          0.13791216853539098\n        ],\n        [\n          1.8238902686764404,\n          -1.8238902686764404\n        ]\n      ],\n      \"attention_branch\": [\n        [\n          0.0,\n          0.0\n        ],\n        [\n          0.0,\n          0.0\n        ]\n      ]\n    },\n    \"gradients\": {\n      \"ln2_gain\": [\n        -0.7266383266276343,\n        -1.327043308834552\n      ],\n      \"ln2_bias\": [\n        4.0,\n        3.0\n      ],\n      \"down_weight\": [\n        [\n          -0.2476985252856201,\n          0.24769852528562003\n        ],\n        [\n          1.0782330160694211,\n          -1.078233016069421\n        ]\n      ],\n      \"down_bias\": [\n        1.281791824111089,\n        -1.2817918241110886\n      ],\n      \"up_weight\": [\n        [\n          0.12440593424887766,\n          1.4837379653720968\n        ],\n        [\n          -0.12440593424887766,\n          -1.4837379653720968\n        ]\n      ],\n      \"up_bias\": [\n        -0.3156128480341117,\n        -1.3881345084794796\n      ],\n      \"ln1_gain\": [\n        -0.6228326621750578,\n        -0.6850356292994965\n      ],\n      \"ln1_bias\": [\n        0.9661789760769774,\n        -1.2817918241110886\n      ],\n      \"value\": [\n        [\n          0.7740329658028292,\n          -0.7740329658028292\n        ],\n        [\n          0.9119451343382202,\n          -0.9119451343382202\n        ]\n      ],\n      \"x\": [\n        [\n          -0.13791216853539098,\n          0.13791216853539098\n        ],\n        [\n          1.8238902686764404,\n          -1.8238902686764404\n        ]\n      ]\n    },\n    \"differenced\": 28,\n    \"difference_errors\": {\n      \"x\": 1.3857981429055144e-10,\n      \"value\": 8.040279553256369e-11,\n      \"up_weight\": 6.085711101722069e-11,\n      \"up_bias\": 4.4460768400256256e-11,\n      \"down_weight\": 4.689360011411736e-11,\n      \"down_bias\": 3.7026604005063746e-11,\n      \"ln1_gain\": 1.9043544519092848e-11,\n      \"ln1_bias\": 3.7026604005063746e-11,\n      \"ln2_gain\": 3.700706407983034e-11,\n      \"ln2_bias\": 2.6204816094832495e-11\n    }\n  }\n}"
+    },
+    {
       "case": "M6-v1",
-      "seconds": 0.247,
+      "seconds": 0.285,
       "command": [
         "python",
         "-m",
@@ -1162,7 +1202,7 @@
     },
     {
       "case": "M6-v2",
-      "seconds": 1.689,
+      "seconds": 1.864,
       "command": [
         "python",
         "-m",
@@ -1173,7 +1213,7 @@
     },
     {
       "case": "M6-v3",
-      "seconds": 0.711,
+      "seconds": 0.629,
       "command": [
         "python",
         "-m",
@@ -1183,7 +1223,7 @@
     },
     {
       "case": "M7-v1",
-      "seconds": 2.695,
+      "seconds": 2.168,
       "command": [
         "python",
         "-m",
@@ -1193,7 +1233,7 @@
     },
     {
       "case": "M7-v2",
-      "seconds": 2.585,
+      "seconds": 2.219,
       "command": [
         "python",
         "-m",
@@ -1203,7 +1243,7 @@
     },
     {
       "case": "M7-v3",
-      "seconds": 1.728,
+      "seconds": 1.45,
       "command": [
         "python",
         "-m",
@@ -1213,7 +1253,7 @@
     },
     {
       "case": "M7-v4",
-      "seconds": 3.042,
+      "seconds": 2.329,
       "command": [
         "python",
         "-m",
@@ -1226,11 +1266,11 @@
         "3",
         "--skip-generation"
       ],
-      "stdout": "{\n  \"split_step\": 2,\n  \"final_step\": 3,\n  \"training_targets_per_update\": 64,\n  \"checkpoint_validation\": {\n    \"step\": 2,\n    \"validation_nll\": 4.782809204525417,\n    \"validation_ppl\": 119.4394089280755,\n    \"parameters\": 7776,\n    \"validation_tokens\": 1152\n  },\n  \"first_resume_log\": {\n    \"step\": 2,\n    \"validation_nll\": 4.782809204525417,\n    \"validation_ppl\": 119.4394089280755,\n    \"parameters\": 7776,\n    \"validation_tokens\": 1152\n  },\n  \"next_training_window_indices\": [\n    1511,\n    706,\n    3950,\n    7321\n  ],\n  \"continuous_log\": [\n    {\n      \"step\": 0,\n      \"validation_nll\": 4.826499382654826,\n      \"validation_ppl\": 124.77341128736616,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 2,\n      \"train_batch_nll\": 4.82963752746582,\n      \"gradient_norm\": 1.014825463294983\n    },\n    {\n      \"step\": 2,\n      \"validation_nll\": 4.782809204525417,\n      \"validation_ppl\": 119.4394089280755,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 3,\n      \"train_batch_nll\": 4.749230861663818,\n      \"gradient_norm\": 1.0501949787139893\n    },\n    {\n      \"step\": 3,\n      \"validation_nll\": 4.7567155096266,\n      \"validation_ppl\": 116.36310406071516,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    }\n  ],\n  \"resumed_log\": [\n    {\n      \"step\": 2,\n      \"validation_nll\": 4.782809204525417,\n      \"validation_ppl\": 119.4394089280755,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 3,\n      \"train_batch_nll\": 4.749230861663818,\n      \"gradient_norm\": 1.0501949787139893\n    },\n    {\n      \"step\": 3,\n      \"validation_nll\": 4.7567155096266,\n      \"validation_ppl\": 116.36310406071516,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    }\n  ],\n  \"same_state\": [\n    \"settings\",\n    \"step\",\n    \"parameters\",\n    \"optimizer\",\n    \"rng\",\n    \"tokenizer\"\n  ],\n  \"optimizer_steps\": [\n    3\n  ],\n  \"settings\": {\n    \"shape\": {\n      \"vocab\": 124,\n      \"context\": 16,\n      \"channels\": 16,\n      \"heads\": 4,\n      \"hidden\": 48,\n      \"layers\": 2\n    },\n    \"fingerprint\": \"a67115e7a327878a8d138b12b978cda3bfafa97131e54bc1ffcac4b2cd722962\",\n    \"batch_size\": 4,\n    \"lr\": 0.005,\n    \"dtype\": \"torch.float32\",\n    \"sdpa\": true,\n    \"format\": 1\n  },\n  \"seconds\": {\n    \"continuous\": 0.936850261001382,\n    \"before_resume\": 0.04064342500350904,\n    \"resume\": 0.05077228399750311\n  },\n  \"prompt\": \"今早我\",\n  \"generation\": null\n}"
+      "stdout": "{\n  \"split_step\": 2,\n  \"final_step\": 3,\n  \"training_targets_per_update\": 64,\n  \"checkpoint_validation\": {\n    \"step\": 2,\n    \"validation_nll\": 4.782809204525417,\n    \"validation_ppl\": 119.4394089280755,\n    \"parameters\": 7776,\n    \"validation_tokens\": 1152\n  },\n  \"first_resume_log\": {\n    \"step\": 2,\n    \"validation_nll\": 4.782809204525417,\n    \"validation_ppl\": 119.4394089280755,\n    \"parameters\": 7776,\n    \"validation_tokens\": 1152\n  },\n  \"next_training_window_indices\": [\n    1511,\n    706,\n    3950,\n    7321\n  ],\n  \"continuous_log\": [\n    {\n      \"step\": 0,\n      \"validation_nll\": 4.826499382654826,\n      \"validation_ppl\": 124.77341128736616,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 2,\n      \"train_batch_nll\": 4.82963752746582,\n      \"gradient_norm\": 1.014825463294983\n    },\n    {\n      \"step\": 2,\n      \"validation_nll\": 4.782809204525417,\n      \"validation_ppl\": 119.4394089280755,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 3,\n      \"train_batch_nll\": 4.749230861663818,\n      \"gradient_norm\": 1.0501949787139893\n    },\n    {\n      \"step\": 3,\n      \"validation_nll\": 4.7567155096266,\n      \"validation_ppl\": 116.36310406071516,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    }\n  ],\n  \"resumed_log\": [\n    {\n      \"step\": 2,\n      \"validation_nll\": 4.782809204525417,\n      \"validation_ppl\": 119.4394089280755,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    },\n    {\n      \"step\": 3,\n      \"train_batch_nll\": 4.749230861663818,\n      \"gradient_norm\": 1.0501949787139893\n    },\n    {\n      \"step\": 3,\n      \"validation_nll\": 4.7567155096266,\n      \"validation_ppl\": 116.36310406071516,\n      \"parameters\": 7776,\n      \"validation_tokens\": 1152\n    }\n  ],\n  \"same_state\": [\n    \"settings\",\n    \"step\",\n    \"parameters\",\n    \"optimizer\",\n    \"rng\",\n    \"tokenizer\"\n  ],\n  \"optimizer_steps\": [\n    3\n  ],\n  \"settings\": {\n    \"shape\": {\n      \"vocab\": 124,\n      \"context\": 16,\n      \"channels\": 16,\n      \"heads\": 4,\n      \"hidden\": 48,\n      \"layers\": 2\n    },\n    \"fingerprint\": \"a67115e7a327878a8d138b12b978cda3bfafa97131e54bc1ffcac4b2cd722962\",\n    \"batch_size\": 4,\n    \"lr\": 0.005,\n    \"dtype\": \"torch.float32\",\n    \"sdpa\": true,\n    \"format\": 1\n  },\n  \"seconds\": {\n    \"continuous\": 0.6041741429944523,\n    \"before_resume\": 0.032338233024347574,\n    \"resume\": 0.03915930198854767\n  },\n  \"prompt\": \"今早我\",\n  \"generation\": null\n}"
     },
     {
       "case": "M8-v1",
-      "seconds": 0.429,
+      "seconds": 0.318,
       "command": [
         "python",
         "-m",
@@ -1241,7 +1281,7 @@
     },
     {
       "case": "M8-v2",
-      "seconds": 1.776,
+      "seconds": 1.504,
       "command": [
         "python",
         "-m",
@@ -1252,7 +1292,7 @@
     },
     {
       "case": "M8-v3",
-      "seconds": 0.891,
+      "seconds": 0.824,
       "command": [
         "python",
         "-m",
@@ -1262,17 +1302,17 @@
     },
     {
       "case": "M8-v4",
-      "seconds": 0.278,
+      "seconds": 0.347,
       "command": [
         "python",
         "-m",
         "examples.kv_benchmark"
       ],
-      "stdout": "{\n  \"config\": {\n    \"vocab\": 32,\n    \"context\": 35,\n    \"channels\": 32,\n    \"heads\": 4,\n    \"hidden\": 96,\n    \"layers\": 2\n  },\n  \"batch\": 1,\n  \"dtype\": \"float64\",\n  \"seed\": 42,\n  \"decode_tokens\": 3,\n  \"warmups\": 1,\n  \"repetitions\": 2,\n  \"platform\": \"Linux-7.0.0-48-generic-x86_64-with-glibc2.43\",\n  \"python\": \"3.14.4\",\n  \"numpy\": \"2.3.5\",\n  \"openblas_num_threads\": \"1\",\n  \"omp_num_threads\": \"1\",\n  \"trace_calibration\": {\n    \"array_bytes\": 1048576,\n    \"observed_bytes\": 1048672\n  },\n  \"cases\": [\n    {\n      \"prompt_tokens\": 16,\n      \"max_logit_error\": 1.6653345369377348e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.124466,\n            \"p95_ms\": 1.1309721,\n            \"p99_ms\": 1.13155042\n          },\n          \"decode\": {\n            \"p50_ms\": 1.2103055,\n            \"p95_ms\": 1.28080425,\n            \"p99_ms\": 1.29506485\n          },\n          \"prefill_samples_ms\": [\n            1.117237,\n            1.131695\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.227327,\n              1.118787,\n              1.11039\n            ],\n            [\n              1.203896,\n              1.216715,\n              1.29863\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 102913,\n            \"decode_start_bytes\": 3977,\n            \"decode_peak_bytes\": 123862,\n            \"request_peak_bytes\": 123862,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.26024,\n            \"p95_ms\": 1.4037432,\n            \"p99_ms\": 1.4164990400000002\n          },\n          \"decode\": {\n            \"p50_ms\": 0.9250265,\n            \"p95_ms\": 1.01970775,\n            \"p99_ms\": 1.02618395\n          },\n          \"prefill_samples_ms\": [\n            1.419688,\n            1.100792\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.964084,\n              1.027803,\n              0.995422\n            ],\n            [\n              0.885969,\n              0.869683,\n              0.82328\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 100853,\n            \"decode_start_bytes\": 18845,\n            \"decode_peak_bytes\": 56763,\n            \"request_peak_bytes\": 100853,\n            \"prefill_kv_bytes\": 16384,\n            \"final_kv_bytes\": 19456,\n            \"transition_kv_lower_bound_bytes\": 37888\n          }\n        }\n      }\n    },\n    {\n      \"prompt_tokens\": 32,\n      \"max_logit_error\": 1.1102230246251565e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.728013,\n            \"p95_ms\": 1.8137605,\n            \"p99_ms\": 1.8213825000000001\n          },\n          \"decode\": {\n            \"p50_ms\": 1.7787160000000002,\n            \"p95_ms\": 2.1213117500000003,\n            \"p99_ms\": 2.12543675\n          },\n          \"prefill_samples_ms\": [\n            1.823288,\n            1.632738\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.75145,\n              1.793973,\n              1.754939\n            ],\n            [\n              1.763459,\n              2.105843,\n              2.126468\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235064,\n            \"decode_start_bytes\": 1405,\n            \"decode_peak_bytes\": 274829,\n            \"request_peak_bytes\": 274829,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 2.230769,\n            \"p95_ms\": 2.5880555,\n            \"p99_ms\": 2.6198143\n          },\n          \"decode\": {\n            \"p50_ms\": 1.2247085,\n            \"p95_ms\": 1.5829975,\n            \"p99_ms\": 1.6306043000000001\n          },\n          \"prefill_samples_ms\": [\n            1.833784,\n            2.627754\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.314119,\n              1.04872,\n              1.135298\n            ],\n            [\n              1.404472,\n              1.043295,\n              1.642506\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235336,\n            \"decode_start_bytes\": 35229,\n            \"decode_peak_bytes\": 89919,\n            \"request_peak_bytes\": 235336,\n            \"prefill_kv_bytes\": 32768,\n            \"final_kv_bytes\": 35840,\n            \"transition_kv_lower_bound_bytes\": 70656\n          }\n        }\n      }\n    }\n  ]\n}"
+      "stdout": "{\n  \"config\": {\n    \"vocab\": 32,\n    \"context\": 35,\n    \"channels\": 32,\n    \"heads\": 4,\n    \"hidden\": 96,\n    \"layers\": 2\n  },\n  \"batch\": 1,\n  \"dtype\": \"float64\",\n  \"seed\": 42,\n  \"decode_tokens\": 3,\n  \"warmups\": 1,\n  \"repetitions\": 2,\n  \"platform\": \"Linux-7.0.0-48-generic-x86_64-with-glibc2.43\",\n  \"python\": \"3.14.4\",\n  \"numpy\": \"2.3.5\",\n  \"openblas_num_threads\": \"1\",\n  \"omp_num_threads\": \"1\",\n  \"trace_calibration\": {\n    \"array_bytes\": 1048576,\n    \"observed_bytes\": 1048672\n  },\n  \"cases\": [\n    {\n      \"prompt_tokens\": 16,\n      \"max_logit_error\": 1.6653345369377348e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.0439525,\n            \"p95_ms\": 1.10304245,\n            \"p99_ms\": 1.10829489\n          },\n          \"decode\": {\n            \"p50_ms\": 1.103694,\n            \"p95_ms\": 1.354432,\n            \"p99_ms\": 1.4147264\n          },\n          \"prefill_samples_ms\": [\n            1.109608,\n            0.978297\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.049089,\n              0.997315,\n              1.10801\n            ],\n            [\n              1.099378,\n              1.128328,\n              1.4298\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 102958,\n            \"decode_start_bytes\": 4022,\n            \"decode_peak_bytes\": 124177,\n            \"request_peak_bytes\": 124177,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.215233,\n            \"p95_ms\": 1.290203,\n            \"p99_ms\": 1.296867\n          },\n          \"decode\": {\n            \"p50_ms\": 0.775957,\n            \"p95_ms\": 0.863515,\n            \"p99_ms\": 0.8806790000000001\n          },\n          \"prefill_samples_ms\": [\n            1.298533,\n            1.131933\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.88497,\n              0.765596,\n              0.762313\n            ],\n            [\n              0.79915,\n              0.786318,\n              0.749559\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 100898,\n            \"decode_start_bytes\": 18890,\n            \"decode_peak_bytes\": 57078,\n            \"request_peak_bytes\": 100898,\n            \"prefill_kv_bytes\": 16384,\n            \"final_kv_bytes\": 19456,\n            \"transition_kv_lower_bound_bytes\": 37888\n          }\n        }\n      }\n    },\n    {\n      \"prompt_tokens\": 32,\n      \"max_logit_error\": 1.1102230246251565e-16,\n      \"modes\": {\n        \"recompute\": {\n          \"prefill\": {\n            \"p50_ms\": 1.6286109999999998,\n            \"p95_ms\": 1.7128609,\n            \"p99_ms\": 1.7203497799999998\n          },\n          \"decode\": {\n            \"p50_ms\": 2.0050225,\n            \"p95_ms\": 2.4688957499999997,\n            \"p99_ms\": 2.48360155\n          },\n          \"prefill_samples_ms\": [\n            1.722222,\n            1.535\n          ],\n          \"decode_samples_ms\": [\n            [\n              1.801374,\n              1.753789,\n              2.068873\n            ],\n            [\n              1.941172,\n              2.487278,\n              2.413749\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235109,\n            \"decode_start_bytes\": 1450,\n            \"decode_peak_bytes\": 274964,\n            \"request_peak_bytes\": 274964,\n            \"prefill_kv_bytes\": 0,\n            \"final_kv_bytes\": 0,\n            \"transition_kv_lower_bound_bytes\": 0\n          }\n        },\n        \"cache\": {\n          \"prefill\": {\n            \"p50_ms\": 1.8582215,\n            \"p95_ms\": 2.1518343499999997,\n            \"p99_ms\": 2.1779332699999996\n          },\n          \"decode\": {\n            \"p50_ms\": 1.22142,\n            \"p95_ms\": 1.554446,\n            \"p99_ms\": 1.5745052000000002\n          },\n          \"prefill_samples_ms\": [\n            1.531985,\n            2.184458\n          ],\n          \"decode_samples_ms\": [\n            [\n              0.848915,\n              1.015007,\n              0.946909\n            ],\n            [\n              1.57952,\n              1.427833,\n              1.479224\n            ]\n          ],\n          \"memory\": {\n            \"prefill_peak_bytes\": 235381,\n            \"decode_start_bytes\": 35229,\n            \"decode_peak_bytes\": 89996,\n            \"request_peak_bytes\": 235381,\n            \"prefill_kv_bytes\": 32768,\n            \"final_kv_bytes\": 35840,\n            \"transition_kv_lower_bound_bytes\": 70656\n          }\n        }\n      }\n    }\n  ]\n}"
     },
     {
       "case": "M8-v5",
-      "seconds": 0.777,
+      "seconds": 0.742,
       "command": [
         "python",
         "-m",
@@ -1282,7 +1322,7 @@
     },
     {
       "case": "M8-v6",
-      "seconds": 0.15,
+      "seconds": 0.119,
       "command": [
         "python",
         "-m",
@@ -1292,13 +1332,23 @@
     },
     {
       "case": "M8-v7",
-      "seconds": 0.163,
+      "seconds": 0.181,
       "command": [
         "python",
         "-m",
         "examples.two_position_check"
       ],
       "stdout": "{\n  \"through\": \"nll\",\n  \"checked\": 22,\n  \"max_abs_error\": 4.440892098500626e-16,\n  \"trace\": {\n    \"token_rows\": [\n      [\n        [\n          1.0,\n          0.0\n        ],\n        [\n          0.0,\n          1.0\n        ]\n      ]\n    ],\n    \"position_rows\": [\n      [\n        0.0,\n        -1.0\n      ],\n      [\n        -1.0,\n        0.0\n      ]\n    ],\n    \"embedding\": [\n      [\n        [\n          1.0,\n          -1.0\n        ],\n        [\n          -1.0,\n          1.0\n        ]\n      ]\n    ],\n    \"norm1\": [\n      [\n        [\n          0.9999999999999999,\n          -0.9999999999999999\n        ],\n        [\n          -0.9999999999999999,\n          0.9999999999999999\n        ]\n      ]\n    ],\n    \"q\": [\n      [\n        [\n          [\n            0.3884180996060466,\n            -0.3884180996060466\n          ],\n          [\n            -0.3884180996060466,\n            0.3884180996060466\n          ]\n        ]\n      ]\n    ],\n    \"k\": [\n      [\n        [\n          [\n            0.9999999999999999,\n            -0.9999999999999999\n          ],\n          [\n            -0.9999999999999999,\n            0.9999999999999999\n          ]\n        ]\n      ]\n    ],\n    \"v\": [\n      [\n        [\n          [\n            0.9999999999999998,\n            -0.9999999999999998\n          ],\n          [\n            -1.6666666666666663,\n            1.6666666666666663\n          ]\n        ]\n      ]\n    ],\n    \"scores\": [\n      [\n        [\n          [\n            0.5493061443340548,\n            -0.5493061443340548\n          ],\n          [\n            -0.5493061443340548,\n            0.5493061443340548\n          ]\n        ]\n      ]\n    ],\n    \"weights\": [\n      [\n        [\n          [\n            1.0,\n            0.0\n          ],\n          [\n            0.25,\n            0.7499999999999999\n          ]\n        ]\n      ]\n    ],\n    \"mixed\": [\n      [\n        [\n          [\n            0.9999999999999998,\n            -0.9999999999999998\n          ],\n          [\n            -0.9999999999999996,\n            0.9999999999999996\n          ]\n        ]\n      ]\n    ],\n    \"attention_out\": [\n      [\n        [\n          0.9999999999999998,\n          -0.9999999999999998\n        ],\n        [\n          -0.9999999999999996,\n          0.9999999999999996\n        ]\n      ]\n    ],\n    \"residual1\": [\n      [\n        [\n          1.9999999999999998,\n          -1.9999999999999998\n        ],\n        [\n          -1.9999999999999996,\n          1.9999999999999996\n        ]\n      ]\n    ],\n    \"norm2\": [\n      [\n        [\n          1.0000000000000002,\n          -1.0000000000000002\n        ],\n        [\n          -1.0000000000000002,\n          1.0000000000000002\n        ]\n      ]\n    ],\n    \"ffn_pre\": [\n      [\n        [\n          1.0000000000000002,\n          -1.0000000000000002\n        ],\n        [\n          -1.0000000000000002,\n          1.0000000000000002\n        ]\n      ]\n    ],\n    \"ffn_gelu\": [\n      [\n        [\n          0.841191990608277,\n          -0.15880800939172326\n        ],\n        [\n          -0.15880800939172326,\n          0.841191990608277\n        ]\n      ]\n    ],\n    \"ffn_out\": [\n      [\n        [\n          1.0000000000000002,\n          -1.0000000000000002\n        ],\n        [\n          -1.0000000000000002,\n          1.0000000000000002\n        ]\n      ]\n    ],\n    \"block_out\": [\n      [\n        [\n          3.0,\n          -3.0\n        ],\n        [\n          -3.0,\n          3.0\n        ]\n      ]\n    ],\n    \"final_norm\": [\n      [\n        [\n          0.6931471805599453,\n          -0.6931471805599453\n        ],\n        [\n          -0.6931471805599453,\n          0.6931471805599453\n        ]\n      ]\n    ],\n    \"logits\": [\n      [\n        [\n          0.6931471805599453,\n          -0.6931471805599453,\n          0.0\n        ],\n        [\n          -0.6931471805599453,\n          0.6931471805599453,\n          0.0\n        ]\n      ]\n    ],\n    \"target_probs\": [\n      [\n        0.14285714285714285,\n        0.2857142857142857\n      ]\n    ],\n    \"token_nll\": [\n      [\n        1.9459101490553135,\n        1.252762968495368\n      ]\n    ],\n    \"nll\": 1.5993365587753408\n  }\n}"
+    },
+    {
+      "case": "M8-v8",
+      "seconds": 0.161,
+      "command": [
+        "python",
+        "-m",
+        "examples.paired_policy_update"
+      ],
+      "stdout": "{\n  \"beta\": 0.5,\n  \"learning_rate\": 0.6,\n  \"reference\": {\n    \"conditionals\": [\n      [\n        0.5,\n        0.5\n      ],\n      [\n        0.5,\n        0.5\n      ],\n      [\n        0.5,\n        0.5\n      ]\n    ],\n    \"token_log_probs\": [\n      [\n        -0.6931471805599453,\n        -0.6931471805599453\n      ],\n      [\n        -0.6931471805599453,\n        -0.6931471805599453\n      ],\n      [\n        -0.6931471805599453,\n        -0.6931471805599453\n      ],\n      [\n        -0.6931471805599453,\n        -0.6931471805599453\n      ]\n    ],\n    \"sequence_log_probs\": [\n      -1.3862943611198906,\n      -1.3862943611198906,\n      -1.3862943611198906,\n      -1.3862943611198906\n    ],\n    \"sequence_probs\": [\n      0.25,\n      0.25,\n      0.25,\n      0.25\n    ]\n  },\n  \"old\": {\n    \"conditionals\": [\n      [\n        0.5,\n        0.5\n      ],\n      [\n        0.7499999999999999,\n        0.25\n      ],\n      [\n        0.25,\n        0.7499999999999999\n      ]\n    ],\n    \"token_log_probs\": [\n      [\n        -0.6931471805599453,\n        -0.287682072451781\n      ],\n      [\n        -0.6931471805599453,\n        -1.3862943611198906\n      ],\n      [\n        -0.6931471805599453,\n        -1.3862943611198906\n      ],\n      [\n        -0.6931471805599453,\n        -0.287682072451781\n      ]\n    ],\n    \"sequence_log_probs\": [\n      -0.9808292530117263,\n      -2.0794415416798357,\n      -2.0794415416798357,\n      -0.9808292530117263\n    ],\n    \"sequence_probs\": [\n      0.375,\n      0.12500000000000003,\n      0.12500000000000003,\n      0.375\n    ]\n  },\n  \"current\": {\n    \"conditionals\": [\n      [\n        0.7499999999999999,\n        0.25\n      ],\n      [\n        0.6666666666666666,\n        0.3333333333333333\n      ],\n      [\n        0.5,\n        0.5\n      ]\n    ],\n    \"token_log_probs\": [\n      [\n        -0.287682072451781,\n        -0.4054651081081644\n      ],\n      [\n        -0.287682072451781,\n        -1.0986122886681098\n      ],\n      [\n        -1.3862943611198906,\n        -0.6931471805599453\n      ],\n      [\n        -1.3862943611198906,\n        -0.6931471805599453\n      ]\n    ],\n    \"sequence_log_probs\": [\n      -0.6931471805599454,\n      -1.3862943611198908,\n      -2.0794415416798357,\n      -2.0794415416798357\n    ],\n    \"sequence_probs\": [\n      0.49999999999999994,\n      0.24999999999999994,\n      0.12500000000000003,\n      0.12500000000000003\n    ]\n  },\n  \"updated\": {\n    \"conditionals\": [\n      [\n        0.7856013408596386,\n        0.2143986591403614\n      ],\n      [\n        0.6813133166428008,\n        0.31868668335719924\n      ],\n      [\n        0.47502081252106,\n        0.52497918747894\n      ]\n    ],\n    \"token_log_probs\": [\n      [\n        -0.24130581514644522,\n        -0.38373299546251843\n      ],\n      [\n        -0.24130581514644522,\n        -1.1435468426891304\n      ],\n      [\n        -1.5399181038145549,\n        -0.744396660073571\n      ],\n      [\n        -1.5399181038145549,\n        -0.6443966600735709\n      ]\n    ],\n    \"sequence_log_probs\": [\n      -0.6250388106089637,\n      -1.3848526578355758,\n      -2.284314763888126,\n      -2.1843147638881257\n    ],\n    \"sequence_probs\": [\n      0.5352406551001118,\n      0.25036068575952675,\n      0.10184382526828026,\n      0.11255483387208115\n    ]\n  },\n  \"old_ratio\": [\n    1.3333333333333333,\n    1.9999999999999993,\n    1.0,\n    0.33333333333333337\n  ],\n  \"ppo_terms\": [\n    1.2,\n    -1.0\n  ],\n  \"before_margin\": 1.3862943611198904,\n  \"after_margin\": 1.659275953279162,\n  \"loss_before\": 0.40546510810816444,\n  \"loss_after\": 0.36200573245338474,\n  \"gradient\": [\n    [\n      -0.16666666666666669,\n      0.16666666666666669\n    ],\n    [\n      -0.055555555555555566,\n      0.05555555555555556\n    ],\n    [\n      0.08333333333333334,\n      -0.08333333333333334\n    ]\n  ],\n  \"difference_error\": 2.2296331447790863e-12,\n  \"rlhf\": {\n    \"kl\": 0.17328679513998613,\n    \"reward\": [\n      0.6931471805599453,\n      0.0,\n      0.0,\n      0.0\n    ],\n    \"objective\": 0.2599301927099795,\n    \"partition\": 1.75,\n    \"optimal\": [\n      0.5714285714285714,\n      0.14285714285714285,\n      0.14285714285714285,\n      0.14285714285714285\n    ],\n    \"maximum\": 0.27980789396771133\n  }\n}"
     }
   ]
 }

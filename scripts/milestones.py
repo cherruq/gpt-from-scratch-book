@@ -48,8 +48,14 @@ FOLLOWUPS = {
         (("examples/tokenizer_embedding.py",), ("-m", "examples.tokenizer_embedding")),
         (("examples/language_pipeline.py",), ("-m", "examples.language_pipeline")),
     ),
-    "M4": ((("examples/retrieval_lab.py",), ("-m", "examples.retrieval_lab")),),
-    "M5": ((("examples/two_position_check.py",), ("-m", "examples.two_position_check")),),
+    "M4": (
+        (("examples/retrieval_lab.py",), ("-m", "examples.retrieval_lab")),
+        (("examples/block_gradient_trace.py",), ("-m", "examples.block_gradient_trace")),
+    ),
+    "M5": (
+        (("examples/two_position_check.py",), ("-m", "examples.two_position_check")),
+        (("examples/block_gradient_trace.py",), ("-m", "examples.block_gradient_trace")),
+    ),
     "M6": ((("examples/heldout_combinations.py",), ("-m", "examples.heldout_combinations")),),
     "M7": (
         (("examples/torch_runtime.py",), ("-m", "examples.torch_runtime")),
@@ -65,6 +71,7 @@ FOLLOWUPS = {
          ("-m", "examples.capstone_check")),
         (("examples/modern_objectives.py",), ("-m", "examples.modern_objectives")),
         (("examples/two_position_check.py",), ("-m", "examples.two_position_check")),
+        (("examples/paired_policy_update.py",), ("-m", "examples.paired_policy_update")),
     ),
 }
 

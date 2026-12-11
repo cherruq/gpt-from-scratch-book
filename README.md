@@ -40,6 +40,8 @@ OPENBLAS_NUM_THREADS=1 python -m src.numpy_gpt.train fit --config configs/quick.
 
 第 02、05–06、09 章共用 <code>python -m examples.shared_gpt_sample</code>，从错轴广播和非正交换基算到带偏置的 FFN 与三步条件概率。追加 <code>--tokens 0 2 1 2</code> 可更换四项记录。M0-v4 提供独立复跑源码。
 
+第 26–27 章用 <code>python -m examples.block_gradient_trace</code> 复算双位置 FFN 参数、两次残差和 LayerNorm 的前向与反向。第 38 章用 <code>python -m examples.paired_policy_update</code> 逐 Token 评分、复算 KL 并做一步 DPO 更新。
+
 ~~~bash
 python -m examples.gradient_labs 7
 python -m examples.attention_labs 25

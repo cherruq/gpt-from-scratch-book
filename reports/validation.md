@@ -251,3 +251,12 @@ Python 3.14.4、NumPy 2.3.5。用 float64 复算单块 GPT 的三个位置，测
 两条记录逐项复跑输出见 [算例 JSON](shared-gpt-sample.json)。另用独立的分数概率表逐条复核全部 81 个四项记录，每个起始 ID 的 27 个续写概率和均为 1。
 
 127 项 pytest、113 个章节及快照入口通过。M0-v4 在独立解压目录运行，既有 31 个快照逐字节一致。严格校验通过 42 个 HTML 文件和 2067 次公式渲染。Chromium 断网检查 42 个移动页面、15 个交互和 25 张实验表。证据见 [pytest](pytest.txt)、[章节复跑](examples.json) 和 [Chromium](browser.json)。
+
+## 2026-12-11 · 第 26–27、38 章跨算子与策略复算
+
+Python 3.14.4、NumPy 2.3.5，以下实验用 CPU float64。两组只用手设矩阵与 Token ID。
+
+- <code>python -m examples.block_gradient_trace</code> 在相同输入、权重、上游下复算带偏置 FFN 与 Pre-Norm、Post-Norm 两种布局。每种布局核对 28 个坐标，涵盖输入、Value 投影、FFN 两组权重与偏置、两处 LayerNorm 的增益与偏置。显式反传与 Tensor 自动微分在 \(10^{-12}\) 内对齐，中心差分最大误差分别为 \(5.53\times10^{-11}\) 与 \(1.39\times10^{-10}\)。Post-Norm 的注意力输入支路梯度为零，Value 投影的参数梯度非零。[前向、两条路径与梯度 JSON](block-gradient-trace.json)
+- <code>python -m examples.paired_policy_update</code> 对同一提示的两条两 Token 回答分别用当前、旧、参考策略评分。旧策略比值 \(4/3,1\)，完整分布对参考的 KL 为 \((\ln2)/4\)，独立奖励例的最优分布为 \((4/7,1/7,1/7,1/7)\)。DPO 更新的六个 logits 梯度与中心差分最大相差 \(2.23\times10^{-12}\)。一步后选中回答概率从 0.500000 升到 0.535241，拒绝回答概率从 0.125000 降到 0.101844，损失从 0.405465 降到 0.362006。实验只测固定提示的三行可学习条件概率。[对数概率、KL 和更新 JSON](paired-policy-update.json)
+
+131 项 pytest、118 个章节及快照入口通过。独立解压复跑 M4-v4、M5-v4、M8-v8，既有 32 个快照逐字节一致。严格校验通过 42 个 HTML 文件和 2328 次公式渲染。Chromium 断网检查 42 个移动页面、15 个交互及 31 张实验表。证据见 [pytest](pytest.txt)、[章节复跑](examples.json) 和 [Chromium](browser.json)。
