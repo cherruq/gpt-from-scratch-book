@@ -1,5 +1,9 @@
 # 附录：符号、公式与代码索引
 
+## 前置知识 {#prerequisites}
+
+**书内。** 需要查形状时从 [[02|第 2 章的轴与广播]] 开始，需查反向时先看 [[08|第 8 章的 VJP]]，需核对完整链路时回看 [[28|第 28 章的模型工作表]]。
+
 ## 数学符号
 
 本书采用行向量右乘 \(XW\)。若参考文献写列向量 \(W' x^\mathsf T\)，则同一线性映射的参数关系为 \(W'=W^\mathsf T\)。矩阵批维在最前面，最后两轴做乘法，偏置通常沿前缀轴广播。
@@ -148,3 +152,13 @@
 | M6 | [[29|29]]–[[32|32]] | <code>python -m src.numpy_gpt.train fit --config configs/quick.json</code>；<code>examples.training</code> |
 | M7 | [[33|33]]–[[34|34]] | <code>python -m examples.torch_alignment</code>；<code>python -m src.torch_gpt.train fit --config configs/larger.json --sdpa</code> |
 | M8 | [[35|35]]–[[40|40]] | <code>python -m examples.modern 35</code>（可换 35–40）；<code>src/modern/</code> 与基线缓存；39 需按该章训练 NumPy checkpoint |
+
+## 本章必须会 {#self-check}
+
+- 能通过符号和形状表找到一个张量的轴顺序、归约轴与首次推导位置。
+- 能给一个故障现象找出相应的排查顺序，并回到对应章节复现一个最小对照。
+- 能根据要复现的章节选出源码快照，从解压目录运行它的入口，并核对文件清单。
+
+## 小结
+
+遇到符号、算子或运行问题时，从附录找到首次推导和独立复现入口，再回到相应章节核对。

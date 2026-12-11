@@ -40,6 +40,7 @@
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>
@@ -47,7 +48,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>为两层网络逐节点推导反向，写出批量矩阵版本并用中心差分验证。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="08.html">第 8 章</a> 的 VJP、<a href="13.html">第 13 章</a> 的 MLP。</p>
+<p><strong>书内。</strong> <a href="08.html">第 8 章的链式法则和矩阵 VJP</a>、<a href="13.html">第 13 章的两层 MLP</a>、<a href="07.html">第 7 章的中心差分</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>GPT 的解码器块含有两层前馈子层。通过先手写两层反向，可以识别张量引擎替我们自动组合的局部规则。</p>
 <h2 id="_3">逆序沿图传递</h2>
@@ -159,6 +160,13 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.training_bridge
 <li>手写可减少保存中间量和分支开销，但每次改结构要维护规则；自动微分复用规则，仍需检查局部算子、广播和内存。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能把两层网络画成计算图并从损失逆推到两个权重、两个偏置和输入。</li>
+<li>能对一个两行批次分别算出两行贡献，再写出等价的批量矩阵乘法与偏置归约。</li>
+<li>能用中心差分核对一个选定坐标的解析梯度，保持其余数值固定。</li>
+<li>能说明为什么算完完整反向再更新权重，并据一组学习率比较更新后的损失。</li>
+</ul>
 <h2 id="_9">小结与下一章</h2>
 <p>网络反向是局部 VJP 按拓扑逆序的组合。<a href="15.html">第 15 章</a> 将这项工作交给一个可读的图引擎。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -176,6 +184,7 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.training_bridge
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>

@@ -52,6 +52,12 @@ async function main() {
         const pages = await page.evaluate(() => window.BOOK_INDEX.map(entry => entry.href));
         for (const name of pages) {
             await open(name);
+            const prose = page.locator('.prose');
+            assert.equal(await prose.getByRole('heading', {name: '前置知识', exact: true}).count(), 1, name);
+            assert.equal(await prose.getByRole('heading', {name: '本章必须会', exact: true})
+                .getAttribute('id'), 'self-check', name);
+            const selfCheck = await prose.locator('h2#self-check + ul > li').count();
+            assert(selfCheck >= 3 && selfCheck <= 5, name + ' must show 3–5 self-check items');
             for (const widget of await page.locator('figure[data-demo]').all()) {
                 const slider = widget.getByRole('slider');
                 await slider.waitFor();
@@ -65,6 +71,7 @@ async function main() {
                 checked++;
             }
         }
+        reports.checkedChapterGuides = pages.length;
         reports.desktopWidgets = checked;
         await open('02.html');
         const broadcastTable = page.getByRole('table').filter({hasText: '错轴给整行加同一个数'});

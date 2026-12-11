@@ -51,11 +51,19 @@ def check(destination, full):
                 errors.append(f"{name}: missing {label}")
         if chapter.number <= 40 and "::source" not in chapter.raw:
             errors.append(f"{name}: missing an executable snippet")
+        sections = re.split(r"^## (.+?)(?: \{#[\w-]+\})?$", chapter.raw, flags=re.M)
+        headings = sections[1::2]
+        prerequisite = dict(zip(headings, sections[2::2])).get("前置知识", "")
+        if not prerequisite.strip():
+            errors.append(f"{name}: missing prerequisites")
+        elif any(int(n) >= chapter.number for n in re.findall(r"\[\[(\d{2})", prerequisite)):
+            errors.append(f"{name}: prerequisite must precede this chapter")
+        summary = "小结与下一章" if chapter.number <= 40 else "小结"
+        if headings.count("本章必须会") != 1 or headings[-2:] != ["本章必须会", summary]:
+            errors.append(f"{name}: 本章必须会 must appear once, immediately before {summary}")
+        elif not 3 <= len(re.findall(r"^- \S", sections[-3], re.M)) <= 5:
+            errors.append(f"{name}: 本章必须会 requires 3–5 items")
         if chapter.number <= 40:
-            prerequisite = re.search(r"^## 前置知识\n(.*?)(?=^## |\Z)", chapter.raw, re.M | re.S)
-            if prerequisite and any(int(n) >= chapter.number
-                                    for n in re.findall(r"\[\[(\d{2})", prerequisite[1])):
-                errors.append(f"{name}: prerequisite must precede this chapter")
             for category in ("基础", "推导", "工程", "开放探索"):
                 if f"**{category}。" not in chapter.raw:
                     errors.append(f"{name}: missing exercise category {category}")

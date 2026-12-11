@@ -6,7 +6,9 @@
 
 ## 前置知识
 
-[[02|第 2 章]] 的整数索引、[[09|第 9 章]] 的序列。
+**书内。** [[01|第 1 章中 Token ID 的用途]]、[[02|第 2 章的整数索引和切片]]。
+
+**书外。** 能读 <code>0xE6</code> 这样的十六进制字节，认出二进制的高位前缀，用于核对 UTF-8 例子中的长度与续字节。搜索关键词 <code>十六进制 字节 二进制 前缀</code>。
 
 ## 本章在 GPT 中的位置
 
@@ -119,6 +121,13 @@ python -m examples.tokenizer_embedding --train ab --train ab --train ba --text '
 3. 在 Bash 中用 `sample=$'🐍\tA \r\n'`，分别传给 `--text "$sample" --train "$sample"`，让换行和制表符真正进入参数，并让合并在这段文本中发生。将 <code>--merges</code> 从 0 改到 2，对照 <code>token_spans</code> 的起止偏移与 <code>aligned_to_code_points</code>，比较 <code>decoded</code> 和 <code>text</code> 的完整字符串。
 4. 合并可能减少时间轴，但 LM Head 参数与逐行 Softmax 代价随词表增大。报告每字符平均 Token 数和实际吞吐。
 </details>
+
+## 本章必须会 {#self-check}
+
+- 能对一段含中文和多字节字符的文本标出码点边界、UTF-8 字节区间和 BPE Token 边界。
+- 能对 <code>aaaa</code> 手算重叠的相邻对计数和一轮合并实际替换的次数。
+- 能对两条已训练的 BPE 规则按优先级编码新文本，并解释修改合并上限后 ID 为什么会变。
+- 能验证带特殊标记、空白和多字节字符的编码解码往返，说明单个 Token 的字节为何可能不能单独解码。
 
 ## 小结与下一章
 

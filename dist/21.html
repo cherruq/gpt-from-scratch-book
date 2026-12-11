@@ -41,6 +41,7 @@
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>
@@ -48,7 +49,8 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>用置换解释无位置的注意力，理解学习式位置、正弦编码与旋转位置表示的差异。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="04.html">第 4 章</a> 的点积，<a href="18.html">第 18 章</a> 的查表，<a href="20.html">第 20 章</a> 的顺序依赖。</p>
+<p><strong>书内。</strong> <a href="04.html">第 4 章的点积</a>、<a href="18.html">第 18 章的查表与相加</a>、<a href="20.html">第 20 章用上下文区分序列顺序的例子</a>。</p>
+<p><strong>书外。</strong> 能按弧度读 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mo separator="true">,</mo><mi>cos</mi><mo>⁡</mo></mrow><annotation encoding="application/x-tex">\sin,\cos</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8623em;vertical-align:-0.1944em;"></span><span class="mop">sin</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">cos</span></span></span></span>，用余弦差角公式核对一对正弦位置通道的点积。搜索关键词 <code>弧度 单位圆 sin cos</code>、<code>余弦差角公式</code>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>基线先把学习式位置行加到 Token 行。现代变体可在每一层旋转对应位置的查询和键，见 <a href="36.html">第 36 章</a>。</p>
 <h2 id="_3">顺序信息从哪里来</h2>
@@ -211,6 +213,13 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 <li>固定同一任务与分布，在不同长度桶上评估，控制每种位置机制的参数与训练预算。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能指出同一个 Token 出现在两个位置时，应从哪些表取行并沿哪些轴相加。</li>
+<li>能判断何时共同重排一组可见键和值会保持输出，并举出可见集合发生变化的情况。</li>
+<li>能手算一对同频位置通道的点积，说明它为何只依赖相对位移。</li>
+<li>能用二维旋转说明 RoPE 在 Q、K 上做了什么，以及旋转后的点积怎样保留相对位置。</li>
+</ul>
 <h2 id="_9">小结与下一章</h2>
 <p>位置编码帮助模型辨别序列中的下标或距离。<a href="22.html">第 22 章</a> 从给定的权重开始，理解状态怎样从多个位置汇总信息。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -229,6 +238,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>

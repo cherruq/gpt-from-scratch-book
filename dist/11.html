@@ -40,6 +40,7 @@
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_5">常见错误</a></li>
 <li><a href="#_6">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_7">小结与下一章</a></li>
 </ul>
 </div>
@@ -47,7 +48,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>实现基于梯度的更新，从 SGD 到 Momentum、AdamW，解释学习率、裁剪、偏差纠正及不收敛实例。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="07.html">第 7 章</a> 的方向导数、<a href="10.html">第 10 章</a> 的交叉熵梯度。</p>
+<p><strong>书内。</strong> <a href="07.html">第 7 章的方向导数和梯度</a>、<a href="10.html">第 10 章的交叉熵梯度</a>、<a href="04.html">第 4 章的二范数</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>模型的反向返回梯度。优化器在这个梯度上维护状态并写回参数。数据管线负责采样 mini-batch，检查点负责保存优化状态和随机流。</p>
 <h2 id="_3">从下降方向到随机批次</h2>
@@ -191,6 +192,13 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 <li>对人工检查过的微型批次做过拟合实验，同时验证每个输入的目标偏移，数值检查反向后再扫学习率。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能根据参数、梯度与学习率写出一次 SGD 更新，并说明过大的学习率会怎样影响损失。</li>
+<li>能手算 AdamW 第一步的一阶矩、二阶矩、偏差纠正与解耦权重衰减。</li>
+<li>能从多组参数的梯度算出全局范数，并用同一缩放因子做裁剪。</li>
+<li>能把有效目标数不同的微批梯度按权合成全批梯度。</li>
+</ul>
 <h2 id="_7">小结与下一章</h2>
 <p>优化器需要明确的目标、梯度、状态和步长。<a href="12.html">第 12 章</a> 用单个神经元把这些环节组成短小训练循环。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -208,6 +216,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_5">常见错误</a></li>
 <li><a href="#_6">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_7">小结与下一章</a></li>
 </ul>
 </div>

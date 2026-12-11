@@ -30,6 +30,7 @@
 <h1>附录：符号、公式与代码索引</h1></header>
 <details class="mobile-outline"><summary>本章目录</summary><div class="toc">
 <ul>
+<li><a href="#prerequisites">前置知识</a></li>
 <li><a href="#_1">数学符号</a></li>
 <li><a href="#_2">张量形状速查</a></li>
 <li><a href="#_3">梯度速查</a></li>
@@ -38,10 +39,14 @@
 <li><a href="#_5">论文阅读路线</a></li>
 <li><a href="#_6">故障排查</a></li>
 <li><a href="#_7">全书源文件与版本入口</a></li>
+<li><a href="#self-check">本章必须会</a></li>
+<li><a href="#_8">小结</a></li>
 </ul>
 </div>
 </details>
-<div class="prose"><h2 id="_1">数学符号</h2>
+<div class="prose"><h2 id="prerequisites">前置知识</h2>
+<p><strong>书内。</strong> 需要查形状时从 <a href="02.html">第 2 章的轴与广播</a> 开始，需查反向时先看 <a href="08.html">第 8 章的 VJP</a>，需核对完整链路时回看 <a href="28.html">第 28 章的模型工作表</a>。</p>
+<h2 id="_1">数学符号</h2>
 <p>本书采用行向量右乘 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">XW</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07847em;">X</span><span class="mord mathnormal" style="margin-right:0.13889em;">W</span></span></span></span>。若参考文献写列向量 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>W</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><msup><mi>x</mi><mi mathvariant="sans-serif">T</mi></msup></mrow><annotation encoding="application/x-tex">W&#x27; x^\mathsf T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8491em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">W</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7519em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">′</span></span></span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathsf mtight">T</span></span></span></span></span></span></span></span></span></span></span>，则同一线性映射的参数关系为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>W</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo>=</mo><msup><mi>W</mi><mi mathvariant="sans-serif">T</mi></msup></mrow><annotation encoding="application/x-tex">W&#x27;=W^\mathsf T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7519em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">W</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7519em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">′</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8491em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">W</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathsf mtight">T</span></span></span></span></span></span></span></span></span></span></span>。矩阵批维在最前面，最后两轴做乘法，偏置通常沿前缀轴广播。</p>
 <table>
 <thead>
@@ -511,12 +516,21 @@
 <td><code>python -m examples.modern 35</code>（可换 35–40）；<code>src/modern/</code> 与基线缓存；39 需按该章训练 NumPy checkpoint</td>
 </tr>
 </tbody>
-</table></div>
+</table>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能通过符号和形状表找到一个张量的轴顺序、归约轴与首次推导位置。</li>
+<li>能给一个故障现象找出相应的排查顺序，并回到对应章节复现一个最小对照。</li>
+<li>能根据要复现的章节选出源码快照，从解压目录运行它的入口，并核对文件清单。</li>
+</ul>
+<h2 id="_8">小结</h2>
+<p>遇到符号、算子或运行问题时，从附录找到首次推导和独立复现入口，再回到相应章节核对。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
 <nav class="neighbors" aria-label="相邻章节"><a href="40.html"><small>上一篇</small>综合毕业项目：重建一个 GPT</a></nav>
 </article></main>
 <aside class="outline"><nav aria-label="本章目录"><p>本章目录</p><div class="toc">
 <ul>
+<li><a href="#prerequisites">前置知识</a></li>
 <li><a href="#_1">数学符号</a></li>
 <li><a href="#_2">张量形状速查</a></li>
 <li><a href="#_3">梯度速查</a></li>
@@ -525,6 +539,8 @@
 <li><a href="#_5">论文阅读路线</a></li>
 <li><a href="#_6">故障排查</a></li>
 <li><a href="#_7">全书源文件与版本入口</a></li>
+<li><a href="#self-check">本章必须会</a></li>
+<li><a href="#_8">小结</a></li>
 </ul>
 </div>
 </nav></aside>

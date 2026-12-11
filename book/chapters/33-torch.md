@@ -6,7 +6,9 @@
 
 ## 前置知识
 
-[[15|第 15 章]] 的自动微分、[[28|第 28 章]] 的参数表、[[32|第 32 章]] 的误差分析。
+**书内。** [[15|第 15 章的自动微分]]、[[16|第 16 章的 LayerNorm 与 epsilon]]、[[28|第 28 章的参数和共享权重]]、[[32|第 32 章的误差定位]]。
+
+**书外。** 运行本章实验前，能在项目的 Python 环境里按 README 安装 CPU 版 PyTorch，并验证当前解释器能导入它。搜索关键词 <code>pip --index-url PyTorch CPU wheel</code>、<code>python -c "import torch"</code>。
 
 ## 本章在 GPT 中的位置
 
@@ -124,6 +126,13 @@ M7，安装 PyTorch 2.10 CPU 环境后运行 `python -m examples.torch_alignment
 3. 先比对归一化输出，再看块和模型输出，恢复后用原测试验证。
 4. 指定设备、数值范围与用途，使用绝对加相对容差，先记录误差分位数与第一处漂移。
 </details>
+
+## 本章必须会 {#self-check}
+
+- 能将同一份 NumPy 参数载入 PyTorch，检查行向量投影、共享表、epsilon 和 GELU 近似是否一致。
+- 能在 CPU float64 上比较两份模型的 logits、损失、梯度和一次 AdamW 更新，并记录容差。
+- 能故意改动一处 LayerNorm epsilon，定位首个出现偏差的张量与坐标，再复算出错值。
+- 能区分 float32 和 bfloat16 对照中的 logits、损失、梯度及参数类型。
 
 ## 小结与下一章
 

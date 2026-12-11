@@ -45,6 +45,7 @@
 </li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>
@@ -52,7 +53,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>沿计算图传播梯度，推导矩阵乘法与广播的向量–Jacobian 乘积，理解共享参数的加和路径。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="05.html">第 5 章</a> 的转置与乘法、<a href="07.html">第 7 章</a> 的导数。</p>
+<p><strong>书内。</strong> <a href="05.html">第 5 章的矩阵乘法与转置</a>、<a href="07.html">第 7 章的局部线性近似与方向导数</a>、<a href="02.html">第 2 章的广播</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>每个仿射投影、位置偏置和输出权重共享都使用本章的反向规则。完整计算图在 <a href="15.html">第 15 章</a> 自动构建。</p>
 <h2 id="_3">局部线性近似怎样复合</h2>
@@ -135,6 +136,13 @@
 <li>先对两支分别反传，再对两支的标量损失总和反传。三次均清空梯度，比较总梯度与两支梯度之和。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能为一个小计算图标出局部导数，按反向顺序把上游梯度送回输入。</li>
+<li>能用扰动推导 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>X</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">Y=XW</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">Y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07847em;">X</span><span class="mord mathnormal" style="margin-right:0.13889em;">W</span></span></span></span> 对 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo separator="true">,</mo><mi>W</mi></mrow><annotation encoding="application/x-tex">X,W</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.07847em;">X</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">W</span></span></span></span> 的 VJP，并用形状检查每次乘法。</li>
+<li>能指出给 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>B</mi><mo separator="true">,</mo><mi>T</mi><mo separator="true">,</mo><mi>C</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[B,T,C]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mclose">]</span></span></span></span> 加 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>C</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[C]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mclose">]</span></span></span></span> 的偏置梯度应沿哪些轴求和。</li>
+<li>能给出一个参数被两条路径共享的算例，分别求贡献后相加。</li>
+</ul>
 <h2 id="_9">小结与下一章</h2>
 <p>链式法则把局部线性近似传回输入。为了确定梯度应降低的目标，<a href="09.html">第 9 章</a> 首先从概率拆解完整序列。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -157,6 +165,7 @@
 </li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>

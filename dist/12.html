@@ -39,6 +39,7 @@
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_6">常见错误</a></li>
 <li><a href="#_7">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_8">小结与下一章</a></li>
 </ul>
 </div>
@@ -46,7 +47,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>从随机权重出发训练一个神经元，亲自写完预测、损失、求导与更新四步。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="05.html">第 5 章</a> 的线性映射、<a href="07.html">第 7 章</a> 的导数、<a href="11.html">第 11 章</a> 的梯度下降。</p>
+<p><strong>书内。</strong> <a href="05.html">第 5 章的线性与仿射映射</a>、<a href="07.html">第 7 章的单参数导数</a>、<a href="11.html">第 11 章的梯度下降</a>。两类预测的概率可回看 <a href="10.html">第 10 章的 Softmax 与交叉熵</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>词表输出的一列是共享在所有位置上的线性神经元。这里先用均方损失观察单权重如何学习，完整词表输出再换成分类交叉熵。</p>
 <h2 id="_3">预测与平方损失</h2>
@@ -115,6 +116,13 @@
 <li>固定生成机制，使用独立样本与随机噪声比较 MSE，并与知道真实规则的预测器作基准。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能给定 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo separator="true">,</mo><mi>w</mi><mo separator="true">,</mo><mi>b</mi><mo separator="true">,</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">x,w,b,y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.02691em;">w</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span></span></span> 写出神经元预测、平方损失及权重和偏置的梯度。</li>
+<li>能从一组初值手算两次更新，并说出每次损失是在更新前还是更新后测得。</li>
+<li>能写出一个神经元的预测、求损失、求梯度和更新循环，复跑并解释损失变化。</li>
+<li>能在两行二分类 logits 上逐样本算出共享权重的梯度贡献，再按样本平均。</li>
+</ul>
 <h2 id="_8">小结与下一章</h2>
 <p>一个神经元已经包含训练循环的全部环节。<a href="13.html">第 13 章</a> 将多个神经元与非线性组织在一起。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -131,6 +139,7 @@
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_6">常见错误</a></li>
 <li><a href="#_7">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_8">小结与下一章</a></li>
 </ul>
 </div>

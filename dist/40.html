@@ -40,6 +40,7 @@
 <li><a href="#_6">用统一输入验收自己的实现</a></li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>
@@ -47,7 +48,8 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>从空目录搭建可训练、可核验、可复现的 Decoder-only GPT，提交实验日志、推理样例和性能分析。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="15.html">第 15 章</a> 的自动微分、<a href="17.html">第 17 章</a> 的分词、<a href="28.html">第 28 章</a> 的模型、<a href="30.html">第 30 章</a> 的训练、<a href="32.html">第 32 章</a> 的评估、<a href="35.html">第 35 章</a> 的 KV Cache。</p>
+<p><strong>书内。</strong> <a href="15.html">第 15 章的自动微分</a>、<a href="17.html">第 17 章的分词</a>、<a href="28.html">第 28 章的模型与工作表</a>、<a href="30.html">第 30 章的训练和恢复</a>、<a href="31.html">第 31 章的生成</a>、<a href="32.html">第 32 章的留出评估</a>、<a href="35.html">第 35 章的 KV Cache</a>。</p>
+<p><strong>书外。</strong> 能用 pytest 运行自己写的含 <code>assert</code> 的小测试。交付离线教材时，能用 Node 工具链安装锁定依赖并运行构建命令。搜索关键词 <code>pytest test function assert</code>、<code>Node.js npm ci package-lock.json</code>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>项目验收覆盖从文本到概率，再到优化、生成及可重现实证。可先独立实现，再以本仓库为参考对拍。</p>
 <h2 id="_3">从空目录开始的交付顺序</h2>
@@ -448,6 +450,13 @@ python<span class="w"> </span>capstone_check.py<span class="w"> </span>--candida
 <li>只改变待测因素，固定数据、随机流、形状和预算，报告质量与资源两个维度。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能从空目录组织分词、训练、生成、测试与配置入口，并让其他人用写明的依赖和命令复跑。</li>
+<li>能把自建模型接入两位置工作表和候选接口，定位首个数值偏差并保留一个有意失败的对照。</li>
+<li>能验证前缀因果性、共享参数梯度、续训状态一致性、EOS 和缓存与重算的 logits 一致性。</li>
+<li>能分别报告固定批、独立留出与推理实验的结果、分母和适用范围，并写清资源测量的条件。</li>
+</ul>
 <h2 id="_9">小结与下一章</h2>
 <p>独立复现需要同时交付公式、可执行代码和尺度明确的证据。RAG（检索增强生成）、工具调用和 Agent 是应用层扩展，可以在这个预测器之外试验。<a href="41.html">附录</a> 汇总阅读、符号和复核入口。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -465,6 +474,7 @@ python<span class="w"> </span>capstone_check.py<span class="w"> </span>--candida
 <li><a href="#_6">用统一输入验收自己的实现</a></li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>

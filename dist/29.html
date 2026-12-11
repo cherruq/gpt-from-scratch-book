@@ -41,6 +41,7 @@
 </li>
 <li><a href="#_6">常见错误</a></li>
 <li><a href="#_7">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_8">小结与下一章</a></li>
 </ul>
 </div>
@@ -48,7 +49,8 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>先划分独立记录再拟合分词器，构造滑动窗口与批次，逐项核对标签偏移和数据泄漏风险。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="17.html">第 17 章</a> 的分词、<a href="24.html">第 24 章</a> 的因果性、<a href="28.html">第 28 章</a> 的模型输入。</p>
+<p><strong>书内。</strong> <a href="17.html">第 17 章的分词、BOS、EOS 与 UNK</a>、<a href="24.html">第 24 章的因果约束</a>、<a href="28.html">第 28 章的模型输入和目标形状</a>。</p>
+<p><strong>书外。</strong> 能让 Python 按 UTF-8 读文本，再依记录分行。换用自己的语料时，能定位来源和许可说明，核对数据使用范围。搜索关键词 <code>Python Path.read_text encoding utf-8 splitlines</code>、<code>dataset license 数据集许可</code>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>数据管线为 GPT 提供等长整数输入和完全对齐的监督。训练频繁采样窗口；评估按固定顺序遍历，统计有效目标数。</p>
 <h2 id="_3">来源、划分和清洗</h2>
@@ -164,6 +166,13 @@
 <li>设计新句式、不同长度和语义角色，并将模板整体留作评估，另外报告未知词比例和窗口覆盖率。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能说明为何先按文档或记录划分，再只用训练集拟合词表和创建窗口。</li>
+<li>能从一条短记录手算 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">T+1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 项窗口，给出输入、右移目标和 EOS 所在位置。</li>
+<li>能分别数出训练、验证窗口与有效目标，并检查验证步长会遗漏哪些尾部目标。</li>
+<li>能检查完整记录、输入窗口或完整监督窗口的重合，并据此说明验证分数适用于什么范围。</li>
+</ul>
 <h2 id="_8">小结与下一章</h2>
 <p>每个窗口就是有监督的下一项预测，独立评估从划分和正确计数开始。<a href="30.html">第 30 章</a> 将窗口送入完整训练循环。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -182,6 +191,7 @@
 </li>
 <li><a href="#_6">常见错误</a></li>
 <li><a href="#_7">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_8">小结与下一章</a></li>
 </ul>
 </div>

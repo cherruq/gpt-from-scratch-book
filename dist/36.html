@@ -42,6 +42,7 @@
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_4">常见错误</a></li>
 <li><a href="#_5">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_6">小结与下一章</a></li>
 </ul>
 </div>
@@ -49,7 +50,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>把 RoPE、RMSNorm、SwiGLU、MQA/GQA 和 MoE 映射到基线，解释最小实现的范围。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="16.html">第 16 章</a> 的归一化、<a href="21.html">第 21 章</a> 的位置、<a href="25.html">第 25 章</a> 的 MHA、<a href="35.html">第 35 章</a> 的缓存。</p>
+<p><strong>书内。</strong> <a href="16.html">第 16 章的 LayerNorm 与 RMSNorm</a>、<a href="21.html">第 21 章的二维旋转</a>、<a href="25.html">第 25 章的 MHA</a>、<a href="26.html">第 26 章的 SwiGLU</a>、<a href="35.html">第 35 章的缓存字节公式</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>基线使用学习式绝对位置、LayerNorm、GELU FFN 与标准 MHA。现代变体仍可使用因果下一项预测，但改写块内表示与存储。</p>
 <h2 id="rope-rmsnorm">RoPE 与 RMSNorm</h2>
@@ -256,6 +257,13 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 <li>固定数据与计算预算，分开报告验证 NLL、首项与单项延迟、峰值缓存和后端。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能用二维旋转的乘积说明 RoPE 的点积怎样依赖相对位移，并指出基线中哪些张量被旋转。</li>
+<li>能对照基线说明 RMSNorm 与 SwiGLU 各替换哪步，写出对应的归约或逐元素乘积。</li>
+<li>能分配查询头与键值头，算出 MHA、GQA、MQA 的投影权重和同配置下的 KV 字节。</li>
+<li>能手算一个 MoE 路由例子的 Top-k、归一化权重和专家加权输出，解释辅助损失如何鼓励负载平衡。</li>
+</ul>
 <h2 id="_6">小结与下一章</h2>
 <p>架构替换改变参数布局、激活与缓存。<a href="37.html">第 37 章</a> 用 FLOPs、带宽和数值实验分析代价。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -275,6 +283,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_4">常见错误</a></li>
 <li><a href="#_5">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_6">小结与下一章</a></li>
 </ul>
 </div>
