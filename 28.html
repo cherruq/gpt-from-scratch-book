@@ -49,6 +49,7 @@
 </li>
 <li><a href="#_9">常见错误</a></li>
 <li><a href="#_10">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_11">小结与下一章</a></li>
 </ul>
 </div>
@@ -56,7 +57,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>从参数表解释完整的 Decoder-only GPT，追踪前向形状、反向路径和共享权重计数。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="18.html">第 18 章</a> 的嵌入和共享，<a href="21.html">第 21 章</a> 的位置表示，<a href="27.html">第 27 章</a> 的块。</p>
+<p><strong>书内。</strong> <a href="18.html">第 18 章的嵌入与权重共享</a>、<a href="21.html">第 21 章的位置表</a>、<a href="27.html">第 27 章的残差块</a>、<a href="10.html">第 10 章的交叉熵</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>此前的组件在这里组成固定架构。训练阶段只增加数据、优化和记录，无需改变前向模型。</p>
 <h2 id="_3">主路径与所有参数</h2>
@@ -725,6 +726,13 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.two_position_ch
 <li>固定训练预算，分别评估纯局部和距离敏感样本，记录缺少 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>max</mi><mo>⁡</mo></msub><mi>C</mi></mrow><annotation encoding="application/x-tex">T_{\max}C</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mop mtight"><span class="mtight">m</span><span class="mtight">a</span><span class="mtight">x</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span></span></span></span> 参数的差异。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能从 ID 与位置表写出完整 GPT 的前向顺序，逐层标出形状直到 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>B</mi><mo separator="true">,</mo><mi>T</mi><mo separator="true">,</mo><mi>V</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[B,T,V]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="mclose">]</span></span></span></span>。</li>
+<li>能按嵌入、各块与最终归一化统计参数，并解释共享表在 LM Head 处的用法和计数。</li>
+<li>能用本章两位置工作表从查表算到目标概率与平均 NLL，并能缩短验收范围以定位第一处中间量偏差。</li>
+<li>能解释输入查表和输出投影的两条梯度路径，并用一次拆表对照核对它们的和。</li>
+</ul>
 <h2 id="_11">小结与下一章</h2>
 <p>前后向已能运行。<a href="29.html">第 29 章</a> 准备无跨记录串接、按正确位置偏移的训练数据。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -751,6 +759,7 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.two_position_ch
 </li>
 <li><a href="#_9">常见错误</a></li>
 <li><a href="#_10">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_11">小结与下一章</a></li>
 </ul>
 </div>

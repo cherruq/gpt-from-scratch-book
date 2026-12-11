@@ -39,6 +39,7 @@
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_6">常见错误</a></li>
 <li><a href="#_7">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_8">小结与下一章</a></li>
 </ul>
 </div>
@@ -46,7 +47,8 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>区分张量的逻辑坐标和内存步长，能按轴解释 GPT 的数据，并预测索引、广播、形状变换的结果。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="01.html">第 1 章</a> 的 Token ID、位置与输出分数。Python 下标从零开始，区间右端不包含。</p>
+<p><strong>书内。</strong> <a href="01.html">第 1 章的 Token ID、预测位置和输出分数</a>。</p>
+<p><strong>书外。</strong> 能按从零开始的下标与左闭右开的区间读 Python 切片，例如说出 <code>a[1:4:2]</code> 取哪两项。搜索关键词 <code>Python 切片 start stop step</code>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>GPT 接收整数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>B</mi><mo separator="true">,</mo><mi>T</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[B,T]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mclose">]</span></span></span></span>，查表后得到浮点状态 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>B</mi><mo separator="true">,</mo><mi>T</mi><mo separator="true">,</mo><mi>C</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[B,T,C]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mclose">]</span></span></span></span>，最终生成 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>B</mi><mo separator="true">,</mo><mi>T</mi><mo separator="true">,</mo><mi>V</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[B,T,V]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="mclose">]</span></span></span></span> 的输出。位置轴负责掩码，通道轴负责投影，词表轴负责概率归一化。</p>
 <h2 id="_3">形状、数据类型与布局</h2>
@@ -159,6 +161,13 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.shared_gpt_samp
 <li>使用同样数据与运算，构造连续和非连续布局各一份，混合顺序重复计时，分开报告复制开销与算子耗时。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能给 GPT 的 ID、隐藏状态与 logits 写出各轴的名称，并由形状、元素大小算出连续数组的步长和某项的字节偏移。</li>
+<li>能按右对齐规则推断广播结果，并举出 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">T=C</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span></span></span></span> 时成功执行却加错轴的坐标。</li>
+<li>能说明基本切片和整数数组索引对共享内存的影响，并用 <code>np.shares_memory</code> 核对。</li>
+<li>能把 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>B</mi><mo separator="true">,</mo><mi>T</mi><mo separator="true">,</mo><mi>C</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[B,T,C]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mclose">]</span></span></span></span> 拆成 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>B</mi><mo separator="true">,</mo><mi>H</mi><mo separator="true">,</mo><mi>T</mi><mo separator="true">,</mo><mi>D</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[B,H,T,D]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.08125em;">H</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span><span class="mclose">]</span></span></span></span>，指出 reshape 与 transpose 分别做了什么。</li>
+</ul>
 <h2 id="_8">小结与下一章</h2>
 <p>数组的轴定义操作对象，步长描述数据怎样落在内存。先沿最后一轴取出一个 Token 的表示，<a href="03.html">第 3 章</a> 从这条向量开始。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -175,6 +184,7 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.shared_gpt_samp
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_6">常见错误</a></li>
 <li><a href="#_7">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_8">小结与下一章</a></li>
 </ul>
 </div>

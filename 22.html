@@ -40,6 +40,7 @@
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>
@@ -47,7 +48,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>从固定加权和推导内容相关读取，说明查询、键和值的计算职责。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="04.html">第 4 章</a> 的点积、<a href="05.html">第 5 章</a> 的投影、<a href="10.html">第 10 章</a> 的 Softmax、<a href="21.html">第 21 章</a> 的两行位置对照。</p>
+<p><strong>书内。</strong> <a href="04.html">第 4 章的点积</a>、<a href="05.html">第 5 章的投影</a>、<a href="10.html">第 10 章的 Softmax</a>、<a href="21.html">第 21 章的可见位置对照</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>注意力（attention）是解码器块中跨位置传递信息的子层。FFN 只在各自位置加工通道，二者交替。</p>
 <h2 id="_3">加权检索</h2>
@@ -216,6 +217,13 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.retrieval_lab<s
 <li>固定头宽、数据和步数，报告验证 NLL、参数与缓存大小及共享方式。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能手算一组固定权重的值向量加权和，并用查询和键的点积构造内容相关的权重。</li>
+<li>能从相同状态行算出 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo separator="true">,</mo><mi>K</mi><mo separator="true">,</mo><mi>V</mi></mrow><annotation encoding="application/x-tex">Q,K,V</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">Q</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">K</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span></span></span>，说明各投影在读出过程中的职责与形状。</li>
+<li>能预测只改查询、只改键和只改值时哪些中间量会变，并用独立对照核对。</li>
+<li>能说明为什么同步交换键和值的配对后输出保持一致。</li>
+</ul>
 <h2 id="_9">小结与下一章</h2>
 <p>权重由查询与键决定，值提供加权载荷。<a href="23.html">第 23 章</a> 把三步改写成可求导的矩阵计算。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -233,6 +241,7 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.retrieval_lab<s
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>

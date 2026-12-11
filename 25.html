@@ -43,6 +43,7 @@
 </li>
 <li><a href="#_8">常见错误</a></li>
 <li><a href="#_9">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_10">小结与下一章</a></li>
 </ul>
 </div>
@@ -50,7 +51,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>追踪拆头到合并的轴，计算参数与复杂度，推导注意力梯度并做差分验证。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="02.html">第 2 章</a> 的 reshape 与 transpose、<a href="08.html">第 8 章</a> 的 VJP、<a href="24.html">第 24 章</a> 的掩码。</p>
+<p><strong>书内。</strong> <a href="02.html">第 2 章的 reshape、transpose 和广播</a>、<a href="08.html">第 8 章的矩阵 VJP</a>、<a href="23.html">第 23 章的单头计算</a>、<a href="24.html">第 24 章的掩码</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>多头注意力（multi-head attention，MHA）让同一位置并行查询多个关系，再混合各头结果。</p>
 <h2 id="_3">前向与开销</h2>
@@ -250,6 +251,13 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 <li>每头仍有一张 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>×</mo><mi>T</mi></mrow><annotation encoding="application/x-tex">T\times T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span></span></span></span> 的权重表，只是每项匹配使用更短的向量。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能手算拆头、转轴、合头的坐标映射，并写出每一步的形状。</li>
+<li>能从通道宽度与头数算出四个注意力投影的参数量，并给出分数矩阵的存储规模。</li>
+<li>能沿 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>V</mi></mrow><annotation encoding="application/x-tex">AV</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span></span></span>、Softmax 和缩放点积的逆序写出 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>Q</mi></msub><mo separator="true">,</mo><msub><mi>G</mi><mi>K</mi></msub><mo separator="true">,</mo><msub><mi>G</mi><mi>V</mi></msub></mrow><annotation encoding="application/x-tex">G_Q,G_K,G_V</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">G</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">Q</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">G</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.07153em;">K</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">G</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.22222em;">V</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>，说明掩码梯度在哪儿归零。</li>
+<li>能把各头的梯度还原到四个共享投影的权重、偏置与输入，并挑一个坐标做中心差分。</li>
+</ul>
 <h2 id="_10">小结与下一章</h2>
 <p>MHA 在各头汇总历史并混合通道。<a href="26.html">第 26 章</a> 使用 FFN 重组汇总后的状态。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -270,6 +278,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 </li>
 <li><a href="#_8">常见错误</a></li>
 <li><a href="#_9">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_10">小结与下一章</a></li>
 </ul>
 </div>

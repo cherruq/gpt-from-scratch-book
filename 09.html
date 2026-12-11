@@ -39,6 +39,7 @@
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_5">常见错误</a></li>
 <li><a href="#_6">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_7">小结与下一章</a></li>
 </ul>
 </div>
@@ -46,7 +47,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>从联合分布推导条件概率和语言模型的链式分解，计算离散变量的期望与方差。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="01.html">第 1 章</a> 的下一项预测与<a href="06.html">第 6 章</a>的函数复合。</p>
+<p><strong>书内。</strong> <a href="01.html">第 1 章的前缀与下一项预测</a>、<a href="06.html">第 6 章的指数和对数</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>GPT 每个位置输出词表上的分类分布。序列似然是这些条件分布在实际观察项上的乘积。</p>
 <h2 id="_3">联合概率、边缘概率与条件概率</h2>
@@ -197,6 +198,13 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.shared_gpt_samp
 <li>每一项独立等概率取两类，与先随机选择第一项随后严格交替。边缘均匀，条件分布不同。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能从小型联合表求边缘概率和一个指定条件概率，指出分母是哪项。</li>
+<li>能写出给定开始标记的三步链式分解，并为每步匹配输入前缀和目标 ID。</li>
+<li>能从三行候选概率中分别选出目标概率，算出整段概率、对数概率和平均 NLL。</li>
+<li>能计算一个二值事件的期望与方差，并给出一个适合对 Token 分布取期望的数值量。</li>
+</ul>
 <h2 id="_7">小结与下一章</h2>
 <p>序列概率由条件分布连乘。<a href="10.html">第 10 章</a> 构造稳定概率与平均负对数损失，并推导输出梯度。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -213,6 +221,7 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.shared_gpt_samp
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_5">常见错误</a></li>
 <li><a href="#_6">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_7">小结与下一章</a></li>
 </ul>
 </div>

@@ -38,6 +38,7 @@
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_5">常见错误</a></li>
 <li><a href="#_6">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_7">小结与下一章</a></li>
 </ul>
 </div>
@@ -45,7 +46,8 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>从代数与几何两种方式计算点积，区分向量长度、角度、距离，解释分数为何能作为查询与键的匹配量。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="03.html">第 3 章</a> 的向量、二范数和子空间。</p>
+<p><strong>书内。</strong> <a href="03.html">第 3 章的向量、二范数和子空间</a>。</p>
+<p><strong>书外。</strong> 能用勾股定理求二维距离，知道余弦在直角和零角处的取值。搜索关键词 <code>勾股定理 二维欧氏距离</code>、<code>单位圆 cos 0 π/2</code>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>注意力权重由查询向量（query）和键向量（key）的点积产生。检索嵌入时，也可使用余弦相似度比较方向。两种操作对向量长度的敏感度不同。</p>
 <h2 id="_3">点积与几何意义</h2>
@@ -115,6 +117,13 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 <li>查询 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>1</mn><mo separator="true">,</mo><mn>0</mn><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[1,0]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">]</span></span></span></span>，两键为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>1</mn><mo separator="true">,</mo><mn>0</mn><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[1,0]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">]</span></span></span></span> 和 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>2</mn><mo separator="true">,</mo><mn>2</mn><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[2,2]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mclose">]</span></span></span></span>；后者点积大，前者余弦大。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能从两条非零向量的坐标分别算出点积、余弦相似度和距离。</li>
+<li>能判断何时可以用点积排序代替余弦排序，并指出零向量使哪项无定义。</li>
+<li>能推导一条向量在非零方向上的投影系数，并用点积验证去掉投影后的残差正交。</li>
+<li>能用一组查询与键说明，改变向量长度会怎样影响点积匹配分数。</li>
+</ul>
 <h2 id="_7">小结与下一章</h2>
 <p>点积将通道上的乘积归约成匹配分数。<a href="05.html">第 5 章</a> 把多个这样的求和组合为矩阵乘法，用于制造 Q、K、V。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -130,6 +139,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_5">常见错误</a></li>
 <li><a href="#_6">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_7">小结与下一章</a></li>
 </ul>
 </div>

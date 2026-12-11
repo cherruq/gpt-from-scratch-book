@@ -42,6 +42,7 @@
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>
@@ -49,7 +50,8 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>区分可见字符、Unicode 码点、UTF-8 字节和 Token。逐轮计算字节级 BPE 的相邻对计数与合并结果，用保存的顺序编码新文本，并核对边界标记和解码往返。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="02.html">第 2 章</a> 的整数索引、<a href="09.html">第 9 章</a> 的序列。</p>
+<p><strong>书内。</strong> <a href="01.html">第 1 章中 Token ID 的用途</a>、<a href="02.html">第 2 章的整数索引和切片</a>。</p>
+<p><strong>书外。</strong> 能读 <code>0xE6</code> 这样的十六进制字节，认出二进制的高位前缀，用于核对 UTF-8 例子中的长度与续字节。搜索关键词 <code>十六进制 字节 二进制 前缀</code>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>分词器（tokenizer）确定模型的类别空间。训练目标中的每个整数都代表某个 Token；推理则把生成的整数解码回文本。</p>
 <h2 id="token">码点、字节和 Token 的边界</h2>
@@ -320,6 +322,13 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.tokenizer_embed
 <li>合并可能减少时间轴，但 LM Head 参数与逐行 Softmax 代价随词表增大。报告每字符平均 Token 数和实际吞吐。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能对一段含中文和多字节字符的文本标出码点边界、UTF-8 字节区间和 BPE Token 边界。</li>
+<li>能对 <code>aaaa</code> 手算重叠的相邻对计数和一轮合并实际替换的次数。</li>
+<li>能对两条已训练的 BPE 规则按优先级编码新文本，并解释修改合并上限后 ID 为什么会变。</li>
+<li>能验证带特殊标记、空白和多字节字符的编码解码往返，说明单个 Token 的字节为何可能不能单独解码。</li>
+</ul>
 <h2 id="_9">小结与下一章</h2>
 <p>分词器将连续文本变成可逆整数路径。<a href="18.html">第 18 章</a> 讨论模型如何把这些 ID 变成浮点行并学习它们。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -339,6 +348,7 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.tokenizer_embed
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>

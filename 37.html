@@ -43,6 +43,7 @@
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_6">常见错误</a></li>
 <li><a href="#_7">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_8">小结与下一章</a></li>
 </ul>
 </div>
@@ -50,7 +51,8 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>估算计算、显存与带宽，推导在线 Softmax 和推测解码，选择能区分瓶颈的测量方法。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="25.html">第 25 章</a> 的注意力复杂度、<a href="34.html">第 34 章</a> 的训练预算、<a href="35.html">第 35 章</a> 的缓存和推理阶段。</p>
+<p><strong>书内。</strong> <a href="25.html">第 25 章的注意力复杂度</a>、<a href="34.html">第 34 章的训练预算</a>、<a href="35.html">第 35 章的缓存与计时口径</a>、<a href="11.html">第 11 章按有效目标合并梯度</a>。</p>
+<p><strong>书外。</strong> 复跑双进程对照时，能确认已安装的 PyTorch 构建支持 CPU 的 Gloo 后端。搜索关键词 <code>PyTorch distributed Gloo backend availability</code>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>模型结构决定理论计算，硬件布局、精度与调度决定时间。以下 CPU 例验证算法数学，GPU 内核需另测。</p>
 <h2 id="flops">FLOPs 与存储</h2>
@@ -253,6 +255,14 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.torch_runtime<s
 <li>能提高共享用量，也可能增加排队、显存压力和单请求延迟。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能由矩阵形状估计 FLOPs，分别列出权重、激活、优化器与缓存的字节来源，并用带宽估算耗时下界。</li>
+<li>能手算一列对称 int8 量化与反量化，并说明 FP16 梯度应在哪一步撤销缩放。</li>
+<li>能重算在线 Softmax 换最大值时旧分母和分子的缩放，核对与稠密结果一致。</li>
+<li>能对各进程有效目标数不同的小批算出全局平均梯度，解释等权平均局部均值的偏差。</li>
+<li>能手算推测解码的接受质量、拒绝补样与合并后的目标分布。</li>
+</ul>
 <h2 id="_8">小结与下一章</h2>
 <p>性能比较同时需要理论计算、访存和实测边界。<a href="38.html">第 38 章</a> 讨论何时改变训练监督、何时增加推理计算。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -273,6 +283,7 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.torch_runtime<s
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_6">常见错误</a></li>
 <li><a href="#_7">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_8">小结与下一章</a></li>
 </ul>
 </div>

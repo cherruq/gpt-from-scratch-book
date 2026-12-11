@@ -43,6 +43,7 @@
 </li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>
@@ -50,7 +51,8 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>实现标量和张量的反向模式自动微分，能解释拓扑、分支累加、广播还原和重复索引。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="08.html">第 8 章</a> 的 VJP 与<a href="14.html">第 14 章</a>的手写反传。</p>
+<p><strong>书内。</strong> <a href="08.html">第 8 章的 VJP 与分支累加</a>、<a href="14.html">第 14 章的手写反传</a>、<a href="02.html">第 2 章的张量索引与广播</a>。</p>
+<p><strong>书外。</strong> 能读 Python 对象的属性和 <code><strong>add</strong></code>，知道内嵌函数怎样引用外层变量，以便跟踪算子重载与反向闭包。搜索关键词 <code>Python <strong>add</strong> 运算符重载</code>、<code>Python 闭包 捕获变量</code>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>NumPy GPT 的前向每做一次运算，引擎就记录从结果到活跃输入的反向规则。训练目标调用一次 <code>backward</code>，所有模型参数收到对应梯度。</p>
 <h2 id="_3">计算图与调度</h2>
@@ -388,6 +390,13 @@ M347 1759 V0 H263 V1759 v0 v1759 h84z"/></svg></span></span></span><span class="
 <li>Python 递归深度有限。显式栈为节点存储进入和退出两种状态，在处理完其父节点后加入拓扑序，见张量版。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能为一个含共享节点的计算图写出反向调度顺序，区分按节点调度与按输入槽位累加。</li>
+<li>能给非标量输出提供同形的反传种子，并说明连续两次反传时叶子梯度怎样累加和清空。</li>
+<li>能为加法广播、求和和重复索引分别写出还原输入梯度的规则。</li>
+<li>能独立实现一个带局部 VJP 的张量算子，用手算或有限差分核对它的前向和梯度。</li>
+</ul>
 <h2 id="_9">小结与下一章</h2>
 <p>自动微分组织并执行已知的局部梯度规则。<a href="16.html">第 16 章</a> 推导模型中对训练稳定性尤其重要的归一化。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -408,6 +417,7 @@ M347 1759 V0 H263 V1759 v0 v1759 h84z"/></svg></span></span></span><span class="
 </li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>

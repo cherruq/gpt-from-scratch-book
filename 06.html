@@ -42,6 +42,7 @@
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>
@@ -49,7 +50,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>解释函数、复合、指数和对数，计算常见激活函数并推导线性层连续堆叠的局限。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="05.html">第 5 章</a> 的矩阵乘法、复合变换。</p>
+<p><strong>书内。</strong> <a href="05.html">第 5 章的矩阵乘法与复合映射</a>、<a href="02.html">第 2 章的通道偏置广播</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>前馈网络（feed-forward network，FFN）在每个 Token 上独立做一次扩维、逐元素激活和压回。交叉熵用 log，注意力权重用 exp。</p>
 <h2 id="_3">复合函数和定义域</h2>
@@ -193,6 +194,13 @@ M347 1759 V0 H263 V1759 v0 v1759 h84z"/></svg></span></span></span><span class="
 <li>固定模型宽深、数据顺序、初始化种子、学习率和步数，记录损失、吞吐和梯度；用多个种子检查方差。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能展开两个带偏置的投影，写出合并后的矩阵与偏置，并举一个激活打破该合并关系的例子。</li>
+<li>能给 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>1</mn><mo separator="true">,</mo><mn>0</mn><mo separator="true">,</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1,0,1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">−</span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">1</span></span></span></span> 分别计算或估算 ReLU、Sigmoid、GELU 与 SiLU 的输出。</li>
+<li>能沿一行输入手算带偏置的上投影、逐元素 GELU、下投影和残差。</li>
+<li>能把 Sigmoid 改写为大幅负输入也无需计算巨大正指数的形式，并解释为什么稳定。</li>
+</ul>
 <h2 id="_9">小结与下一章</h2>
 <p>非线性提供额外表达能力。<a href="07.html">第 7 章</a> 研究当一个权重微调时，这些复合操作的结果如何变化。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -212,6 +220,7 @@ M347 1759 V0 H263 V1759 v0 v1759 h84z"/></svg></span></span></span><span class="
 <li><a href="#python">Python 实验</a></li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>

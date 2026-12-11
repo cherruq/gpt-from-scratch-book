@@ -42,6 +42,7 @@
 <li><a href="#_5">两个位置怎样给同一组参数累加梯度</a></li>
 <li><a href="#_6">常见错误</a></li>
 <li><a href="#_7">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_8">小结与下一章</a></li>
 </ul>
 </div>
@@ -49,7 +50,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>推导逐位置 FFN，计算 GELU 与 SwiGLU 参数量，说明它们与注意力的职责差异。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="06.html">第 6 章</a> 的激活、<a href="13.html">第 13 章</a> 的 MLP、<a href="25.html">第 25 章</a> 的多头输出。</p>
+<p><strong>书内。</strong> <a href="06.html">第 6 章的激活与带偏置前馈</a>、<a href="08.html">第 8 章的 VJP 与广播反传</a>、<a href="25.html">第 25 章的多头输出</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>注意力把可见前缀信息汇入当前位置，FFN 用跨位置共享的权重加工这条表示。上下文改变输入，从而影响 FFN 激活。</p>
 <h2 id="_3">扩维、激活、收缩</h2>
@@ -204,6 +205,13 @@ G_Z=\begin{bmatrix}-d_+&amp;0\\2d_-&amp;0\end{bmatrix}.</annotation></semantics>
 <li>预设反例和因果干预，对照随机消融，并检查效果在不同前缀中是否稳定。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能沿两个位置写出上投影、GELU、下投影的形状和数值，并指出两组偏置各自的广播轴。</li>
+<li>能由本书使用的 tanh 近似求 GELU 斜率，并用它手算小矩阵的输入梯度。</li>
+<li>能写出两组权重的外积累加和两组偏置的跨位置求和，用差分核对一个参数坐标。</li>
+<li>能由 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo separator="true">,</mo><mi>F</mi></mrow><annotation encoding="application/x-tex">C,F</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span></span></span></span> 计算 GELU FFN 参数量。只计投影权重时，能求等参数量的 SwiGLU 宽度并写出乘法门的反向路径。</li>
+</ul>
 <h2 id="_8">小结与下一章</h2>
 <p>FFN 逐位置加工通道，注意力跨位置汇总。<a href="27.html">第 27 章</a> 用两条残差支路将它们组成块。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -223,6 +231,7 @@ G_Z=\begin{bmatrix}-d_+&amp;0\\2d_-&amp;0\end{bmatrix}.</annotation></semantics>
 <li><a href="#_5">两个位置怎样给同一组参数累加梯度</a></li>
 <li><a href="#_6">常见错误</a></li>
 <li><a href="#_7">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_8">小结与下一章</a></li>
 </ul>
 </div>

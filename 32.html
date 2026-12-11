@@ -40,6 +40,7 @@
 <li><a href="#_6">用未见组合测试泛化</a></li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>
@@ -47,7 +48,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>读懂训练曲线，按有效 Token 计算验证 NLL 与困惑度，从定位梯度问题到辨别记忆与泛化。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="07.html">第 7 章</a> 的差分、<a href="10.html">第 10 章</a> 的困惑度、<a href="24.html">第 24 章</a> 的因果性和<a href="31.html">第 31 章</a>的采样。</p>
+<p><strong>书内。</strong> <a href="07.html">第 7 章的中心差分</a>、<a href="10.html">第 10 章的有效目标 NLL 与困惑度</a>、<a href="24.html">第 24 章的因果性检查</a>、<a href="29.html">第 29 章的窗口重合审计</a>、<a href="30.html">第 30 章的固定批训练</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>检查应分层进行。让单个算子正确，再让同批优化正确，最后才看留出验证。单次生成只是一种行为观察。</p>
 <h2 id="_3">诊断顺序</h2>
@@ -395,6 +396,13 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.heldout_combina
 <li>让每个首项和中间项都至少见于一条训练样本，保留若干未出现的配对。在训练与留出样本上分别算末位 NLL 和准确率。调整训练配对会改变位置 0 的经验条件分布，因此末位指标更直接衡量任务规则。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能按各批的有效目标数合并 NLL，再算困惑度，并说明直接平均批损失的偏差。</li>
+<li>能为一次异常训练列出诊断顺序，实际检查标签、前缀不变性、梯度和参数更新。</li>
+<li>能在末位当前 ID 一样的成对输入上，算出当前位置基线的损失下界。</li>
+<li>能验证训练与留出组合的窗口交集，并用同一目标上的 NLL 和准确率解释记忆与迁移的差别。</li>
+</ul>
 <h2 id="_9">小结与下一章</h2>
 <p>评估从可以解释的局部检查走向边界明确的留出测量。<a href="33.html">第 33 章</a> 用独立 PyTorch 运算验证完整参考实现。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -412,6 +420,7 @@ python<span class="w"> </span>-m<span class="w"> </span>examples.heldout_combina
 <li><a href="#_6">用未见组合测试泛化</a></li>
 <li><a href="#_7">常见错误</a></li>
 <li><a href="#_8">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_9">小结与下一章</a></li>
 </ul>
 </div>

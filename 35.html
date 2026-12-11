@@ -46,6 +46,7 @@
 </li>
 <li><a href="#_8">常见错误</a></li>
 <li><a href="#_9">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_10">小结与下一章</a></li>
 </ul>
 </div>
@@ -53,7 +54,7 @@
 <div class="prose"><h2 id="_1">学习目标</h2>
 <p>实现分段缓存前向，正确使用绝对位置和掩码，验证缓存与重算 logits 等价。用较长序列分别测量缓存负载、前向分配峰值和解码尾延迟。</p>
 <h2 id="_2">前置知识</h2>
-<p><a href="21.html">第 21 章</a> 的位置表、<a href="24.html">第 24 章</a> 的因果性、<a href="31.html">第 31 章</a> 的生成循环。</p>
+<p><strong>书内。</strong> <a href="21.html">第 21 章的绝对位置表</a>、<a href="24.html">第 24 章的因果性</a>、<a href="25.html">第 25 章的头轴和时间轴</a>、<a href="30.html">第 30 章的单命令线程设置</a>、<a href="31.html">第 31 章的生成与翻窗</a>。</p>
 <h2 id="gpt">本章在 GPT 中的位置</h2>
 <p>推理分为提示的预填充（prefill）与逐项解码（decode）。缓存记录每层已经计算过的键和值，之后只需投影新增位置。</p>
 <h2 id="_3">为什么可以复用</h2>
@@ -425,6 +426,13 @@
 <li>若原地写入预分配的槽位，缓存无需在同一步分配另一整代。预填充的分数矩阵、输出与其他临时数组仍可能决定全程峰值。用相同的长度、批量、精度和后端分别重测内存与尾延迟。</li>
 </ol>
 </details>
+<h2 id="self-check">本章必须会</h2>
+<ul>
+<li>能说明 Prefill 保存哪些张量、Decode 为什么只需追加新的 K/V。</li>
+<li>能给多项追加写出绝对位置、拼接后 K/V 的形状和因果掩码，并验证 logits 与整段重算一致。</li>
+<li>能计算缓存净负载，说明翻窗为何需要重建，并区分净负载和拼接时峰值。</li>
+<li>能设计配对测量，分别报告 Prefill、Decode 尾延迟和跟踪分配峰值，注明采样范围与内存口径。</li>
+</ul>
 <h2 id="_10">小结与下一章</h2>
 <p>复用依赖相同位置与可见集合。<a href="36.html">第 36 章</a> 替换位置机制、归一化、FFN 和 KV 投影。</p></div>
 <label class="progress" hidden><input type="checkbox" id="completed"> 标记为已读</label>
@@ -448,6 +456,7 @@
 </li>
 <li><a href="#_8">常见错误</a></li>
 <li><a href="#_9">练习</a></li>
+<li><a href="#self-check">本章必须会</a></li>
 <li><a href="#_10">小结与下一章</a></li>
 </ul>
 </div>
